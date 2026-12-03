@@ -1,0 +1,64 @@
+[
+  {
+    "id": "oka-feb25",
+    "city": "오키나와",
+    "airport": "OKA",
+    "zone": "Asia/Tokyo",
+    "start": "2027-02-25",
+    "end": "2027-02-28",
+    "out": [
+      "13:20",
+      "15:50",
+      150
+    ],
+    "back": [
+      "13:35",
+      "15:55",
+      140
+    ],
+    "fare": 967048,
+    "bag": "가는 편 위탁 유료, 오는 편 포함. 15kg 추가 금액 미확인.",
+    "stay": "나하 시내를 숙박 거점으로 비교. 북부 해안은 하루에 묶어 왕복하는 안입니다.",
+    "why": "목요일과 금요일만 쉬면 됩니다. 일요일 귀국편이 오후라 마지막 날 새벽에 움직이지 않아도 됩니다.",
+    "loss": "가는 편 수하물 요금을 더하면 항공료 차이가 줄어듭니다.",
+    "days": [
+      "나하 도착 후 숙소로 이동",
+      "온나 해안에서 만자모 산책",
+      "모토부 해안과 북부 드라이브",
+      "오전 체크아웃 후 나하공항 이동"
+    ],
+    "seen": "2026-12-03 KST, 분 단위 미확인",
+    "url": "https://www.google.com/travel/flights/search?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhogEgoyMDI3LTAyLTI1KABqBwgBEgNJQ05yBwgBEgNPS0EaIBIKMjAyNy0wMi0yOCgAagcIARIDT0tBcgcIARIDSUNOQAFAAUgBmAEB"
+  },
+  {
+    "id": "khh-feb12",
+    "city": "가오슝",
+    "airport": "KHH",
+    "zone": "Asia/Taipei",
+    "start": "2027-02-12",
+    "end": "2027-02-15",
+    "out": [
+      "12:00",
+      "14:15",
+      195
+    ],
+    "back": [
+      "07:05",
+      "10:55",
+      170
+    ],
+    "fare": 1170400,
+    "bag": "양방향 첫 위탁 1개 무료 표시. 선택 운임의 허용 중량 미확인.",
+    "stay": "중앙공원역 주변을 비교하되 마지막 날 새벽 택시를 예약할 수 있는 숙소를 우선합니다.",
+    "why": "금요일과 월요일만 쉬고 토요일과 일요일을 온전히 씁니다. 항구와 섬을 걸어서 둘러보는 안입니다.",
+    "loss": "월요일 07:05 귀국편입니다. 중앙공원역 첫차로는 공항에 여유 있게 도착할 수 없습니다.",
+    "days": [
+      "가오슝 도착 후 중앙공원역 숙소 권역으로 이동",
+      "구산 선착장에서 배로 치진 이동 후 해안 산책",
+      "항구 주변 산책과 다음 날 새벽 택시 확인",
+      "새벽 택시로 공항 이동. 07:05 출발"
+    ],
+    "seen": "2026-12-03 13:12:07 KST",
+    "url": "https://www.google.com/travel/flights/search?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhogEgoyMDI3LTAyLTEyKABqBwgBEgNJQ05yBwgBEgNLSEgaIBIKMjAyNy0wMi0xNSgAagcIARIDS0hIcgcIARIDSUNOQAFAAUgBmAEB"
+  }
+]
