@@ -151,6 +151,14 @@ function Recommendation(date) {
   </aside>`;
 }
 
+function StayBudget(date, stay) {
+  const b = stay.ledger;
+  const rows = b ? b.items : [['항공 / 두 사람 왕복', won(date.flight.fare), 'Google 항공편 왕복 선택 화면 표시가'], ...stay.costs.map(p=>[p.label, range(p.range), '두 사람의 일정 전체 계획 예산'])];
+  const total = b ? b.total : '2인 예상 합계 '+range(cost(date,stay));
+  const lines = rows.map(([label,value,note])=>`<div class="budget-line"><dt>${escape(label)}</dt><dd><b>${escape(value)}</b><small>${escape(note)}</small></dd></div>`).join('');
+  return `<div class="metric cost stay-budget"><span>${b?'두 사람 숙박비':'두 사람 예상 총액'}</span><strong>${b?escape(b.head):stay.costSummary}</strong><small>${b?escape(b.sub):'항공 표시가 + 현지 비용 추정'}</small><details class="budget-open"><summary>비용 항목 보기</summary><div><dl>${lines}</dl><p class="budget-total">${escape(total)}</p><p class="quiet">${b?'원화와 현지 통화는 합산하지 않았습니다. 미확인 항목은 0원이 아닙니다.':'위탁수하물 예비비를 포함한 계획 범위입니다. 예약 견적이 아닙니다.'}</p><p class="quiet">항공 조회: 2026년 12월 3일</p>${b?`<p class="quiet">${escape(stay.cost)}</p>`:''}</div></details></div>`;
+}
+
 function StayCompare(date, stays, selected) {
   return `<section aria-labelledby="compare-title" class="stay-comparison">
     <div class="section-heading"><h2 id="compare-title">숙박 방식 비교</h2><p>2인 예상 예산</p></div>
@@ -159,7 +167,7 @@ function StayCompare(date, stays, selected) {
         <header><h3>${escape(stay.title)}</h3>
           <p>${escape([stay.subtitle, selected === stay ? '선택됨' : ''].filter(Boolean).join(' / '))}</p>
         </header>
-        ${Metric('예상 비용', stay.costSummary, 'cost', stay.cost)}
+        ${StayBudget(date, stay)}
         ${Metric(stay.transportLabel, escape(stay.transportSummary), '', stay.transport)}
         ${Metric('숙소 이동', `${stay.moves}회`)}
         <div class="tradeoff">${stay.tradeoffDetail
@@ -642,7 +650,7 @@ function regionalData(raw) {
         stays: date.stays.map((stay, j) => {
           const stayLegacy = `${legacy}-stay-${j + 1}`;
           return {
-            ...stay, legacy: stayLegacy, title: stay.name, costSummary: '비용 항목 보기',
+            ...stay, legacy: stayLegacy, title: stay.name, ledger: raw.uiCopy.budgets[date.id][stay.id],
             transportLabel: '이동 부담',
             transportSummary: '이동 방식 보기',
             tradeoffDetail: true,

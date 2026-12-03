@@ -3,6 +3,7 @@ from html import escape
 import json
 from pathlib import Path
 import subprocess
+from stay_budget import attach
 
 ROOT = Path(__file__).resolve().parent
 
@@ -13,6 +14,8 @@ def load(filename):
 
 def write_destination(code, source, title, subtitle):
     copy = load('guides/short-copy.json').get(code, {})
+    if code not in ('oka', 'demo'):
+        copy['budgets'] = attach(load(source), code)
     fallback = subprocess.check_output(
         ['node', '-e', '''
 const [code, source] = process.argv.slice(1);
