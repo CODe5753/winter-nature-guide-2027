@@ -1,0 +1,1239 @@
+{
+  "city": "가오슝",
+  "country": "대만",
+  "intro": "인천에서 성인 두 사람이 출발해 3박 동안 치진의 해안과 가오슝 항구 또는 청칭호를 걷는 일정입니다. 연차는 실제 인천 도착일까지 한국의 평일 근무 기준으로 셉니다.",
+  "recommendation": "왕복 선택 화면 기록이 남아 있는 2월 12일 중앙공원역 연박을 먼저 비교하세요. 07:05 귀국편에 맞춰 새벽 택시를 확보할 수 있어야 합니다. 귀국일 아침도 쓰고 싶다면 2월 25일 후보의 저녁 귀국편과 운임을 다시 확인하세요. 두 날짜 모두 성인 2인 총액 400만 원 미만은 아직 확인되지 않았습니다.",
+  "dates": [
+    {
+      "id": "khh-feb12",
+      "label": "2월 12일 금요일~15일 월요일 / 새벽 귀국 후보",
+      "nights": 3,
+      "leave": 2,
+      "fullDays": 2,
+      "fare": "성인 2인 왕복 1,170,400원 / 선택 여정 표시가",
+      "flight": "가는 날 인천 12:00 → 가오슝 14:15. 돌아오는 날 가오슝 07:05 → 인천 10:55. 양방향 직항으로 기록됐으며 시각은 각 공항 현지 기준입니다. 현지 도착일 밤부터 3박이며 귀국편의 한국 도착일은 현지 출발일과 같습니다.",
+      "evidence": "2026년 12월 3일 구글 항공편에서 성인 2인 왕복 선택 화면의 시각과 표시가를 확인했습니다. 양방향 첫 위탁 가방 무료 표시가 있었으나 판매처 결제 견적과 허용 중량은 미확인입니다. 금, 월 연차 2일입니다. 성인 두 사람이 함께 부치는 15킬로그램 한 개의 조건과 숙박, 식사, 교통, 체험 포함 총액 400만 원 미만 여부는 미확인입니다.",
+      "source": "https://www.google.com/travel/flights/search?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhogEgoyMDI3LTAyLTEyKABqBwgBEgNJQ05yBwgBEgNLSEgaIBIKMjAyNy0wMi0xNSgAagcIARIDS0hIcgcIARIDSUNOQAFAAUgBmAEB",
+      "stays": [
+        {
+          "id": "central-park",
+          "name": "중앙공원역 주변 연박",
+          "cost": "성인 2인 1실 3박과 별도 식사, 교통비. 중앙공원역 인근 해당 날짜의 세금 포함 객실료 미확인. 새벽 택시 요금도 별도입니다.",
+          "transport": "입국은 공항 지하철, 관광은 지하철, 도보, 페리. 귀국은 예약 택시.",
+          "moves": 0,
+          "tradeoff": "숙소 가까이서 식사와 도심 산책이 편합니다. 새벽 지하철이 늦어 택시 배차를 확보해야 합니다.",
+          "days": [
+            {
+              "title": "도착과 중앙공원",
+              "date": "2027-02-12",
+              "target": "체크인 뒤 중앙공원과 신쥐장 일대에서 가볍게 걷습니다.",
+              "first": "입국과 짐 수령을 마치면 국제선 터미널에서 빨간선 지하철을 이용합니다.",
+              "legs": [
+                {
+                  "from": "가오슝 공항 국제선 터미널",
+                  "to": "중앙공원역 숙소 권역",
+                  "mode": "지하철",
+                  "time": "전동차는 약 15분, 터미널 보행과 대기 별도",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=%E9%AB%98%E9%9B%84%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4%E5%9C%8B%E9%9A%9B%E8%88%AA%E5%BB%88&destination=%E9%AB%98%E9%9B%84%E6%8D%B7%E9%81%8B%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92%E7%AB%99&travelmode=transit"
+                },
+                {
+                  "from": "중앙공원역 숙소 권역",
+                  "to": "중앙공원",
+                  "mode": "도보",
+                  "time": "소요 시간은 출발 전 경로에서 확인",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=%E9%AB%98%E9%9B%84%E6%8D%B7%E9%81%8B%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92%E7%AB%99&destination=%E9%AB%98%E9%9B%84%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92&travelmode=walking"
+                },
+                {
+                  "from": "중앙공원",
+                  "to": "중앙공원역 숙소 권역",
+                  "mode": "도보",
+                  "time": "소요 시간은 출발 전 경로에서 확인",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=%E9%AB%98%E9%9B%84%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92&destination=%E9%AB%98%E9%9B%84%E6%8D%B7%E9%81%8B%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92%E7%AB%99&travelmode=walking"
+                }
+              ],
+              "timeline": [
+                {
+                  "time": "14:15",
+                  "title": "가오슝 도착",
+                  "note": "입국과 수하물 수령 뒤 중앙공원역으로 이동합니다."
+                },
+                {
+                  "time": "체크인 후",
+                  "title": "공원 산책",
+                  "note": "숙소 근처에서 20~30분만 걷습니다."
+                },
+                {
+                  "time": "18:30 이후",
+                  "title": "신쥐장 일대 저녁",
+                  "note": "국수나 덮밥으로 간단히 먹고 숙소에 돌아옵니다."
+                }
+              ],
+              "alternative": "18:00 이후 체크인하거나 비가 오면 공원 산책을 빼고 숙소 근처 실내 식당만 들릅니다.",
+              "pins": [
+                {
+                  "name": "가오슝 공항 국제선 터미널",
+                  "lat": 22.57226,
+                  "lng": 120.34046
+                },
+                {
+                  "name": "중앙공원",
+                  "lat": 22.6242,
+                  "lng": 120.30185
+                }
+              ]
+            },
+            {
+              "title": "치진 페리와 옛거리",
+              "date": "2027-02-13",
+              "target": "구산에서 배를 타고 치진 옛거리와 해안 산책로를 둘러봅니다.",
+              "first": "아침 식사 후 양방향 페리 운항 공지를 확인합니다.",
+              "legs": [
+                {
+                  "from": "중앙공원역 숙소 권역",
+                  "to": "구산 선착장",
+                  "mode": "지하철과 도보",
+                  "time": "소요 시간은 출발 전 경로에서 확인",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=%E9%AB%98%E9%9B%84%E6%8D%B7%E9%81%8B%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92%E7%AB%99&destination=%E9%BC%93%E5%B1%B1%E8%BC%AA%E6%B8%A1%E7%AB%99&travelmode=transit"
+                },
+                {
+                  "from": "구산 선착장",
+                  "to": "치진 선착장",
+                  "mode": "페리",
+                  "time": "약 5분 탑승, 대기 별도",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=%E9%BC%93%E5%B1%B1%E8%BC%AA%E6%B8%A1%E7%AB%99&destination=%E6%97%97%E6%B4%A5%E8%BC%AA%E6%B8%A1%E7%AB%99&travelmode=transit"
+                },
+                {
+                  "from": "치진 선착장",
+                  "to": "치진 옛거리 일대",
+                  "mode": "도보",
+                  "time": "소요 시간은 출발 전 경로에서 확인",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%97%E6%B4%A5%E8%BC%AA%E6%B8%A1%E7%AB%99&destination=%E6%97%97%E6%B4%A5%E8%80%81%E8%A1%97&travelmode=walking"
+                },
+                {
+                  "from": "치진 옛거리 일대",
+                  "to": "치진 선착장",
+                  "mode": "도보",
+                  "time": "소요 시간은 출발 전 경로에서 확인",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%97%E6%B4%A5%E8%80%81%E8%A1%97&destination=%E6%97%97%E6%B4%A5%E8%BC%AA%E6%B8%A1%E7%AB%99&travelmode=walking"
+                },
+                {
+                  "from": "치진 선착장",
+                  "to": "구산 선착장",
+                  "mode": "페리",
+                  "time": "약 5분 탑승, 대기 별도",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%97%E6%B4%A5%E8%BC%AA%E6%B8%A1%E7%AB%99&destination=%E9%BC%93%E5%B1%B1%E8%BC%AA%E6%B8%A1%E7%AB%99&travelmode=transit"
+                },
+                {
+                  "from": "구산 선착장",
+                  "to": "중앙공원역 숙소 권역",
+                  "mode": "지하철과 도보",
+                  "time": "소요 시간은 출발 전 경로에서 확인",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=%E9%BC%93%E5%B1%B1%E8%BC%AA%E6%B8%A1%E7%AB%99&destination=%E9%AB%98%E9%9B%84%E6%8D%B7%E9%81%8B%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92%E7%AB%99&travelmode=transit"
+                }
+              ],
+              "timeline": [
+                {
+                  "time": "08:30",
+                  "title": "숙소 인근에서 아침",
+                  "note": "시내에서는 두유와 달걀전병, 호숫가에서는 숙소 조식을 이용합니다."
+                },
+                {
+                  "time": "10:00 목표",
+                  "title": "구산 선착장 출발",
+                  "note": "시내에서는 미려도역에서 주황선으로 갈아탄 뒤 하마싱역에서 선착장까지 걷습니다. 호숫가에서는 택시를 탑니다."
+                },
+                {
+                  "time": "11:00~13:00",
+                  "title": "옛거리와 해산물 점심",
+                  "note": "옛거리에서 해산물이나 생선탕을 먹고, 개방된 해안 산책로를 30~45분 걷습니다. 겨울 해수욕장은 닫습니다."
+                },
+                {
+                  "time": "14:30 목표",
+                  "title": "구산으로 돌아오는 배",
+                  "note": "바람이 세지면 산책을 줄이고 일찍 돌아옵니다. 해안 공사 우회 표지가 남아 있으면 옛거리 위주로 봅니다."
+                },
+                {
+                  "time": "17:30 이후",
+                  "title": "숙소 쪽에서 저녁",
+                  "note": "시내에서는 우육면이나 덮밥을 고르고, 숙박권을 쓴다면 호텔 저녁 예약 시간에 맞춥니다."
+                }
+              ],
+              "alternative": "10:30까지 운항이 불투명하거나 비바람이 강하면 섬 방문을 접고, 개방한 보얼 전시 창고 한 곳과 주변 점심으로 바꿉니다.",
+              "pins": [
+                {
+                  "name": "치진 선착장",
+                  "lat": 22.61396,
+                  "lng": 120.26967
+                },
+                {
+                  "name": "치진 관광 안내 지점",
+                  "lat": 22.614086,
+                  "lng": 120.2697
+                },
+                {
+                  "name": "중앙공원",
+                  "lat": 22.6242,
+                  "lng": 120.30185
+                }
+              ]
+            },
+            {
+              "title": "보얼 창고와 아이허 하구",
+              "date": "2027-02-14",
+              "target": "옌청에서 점심을 먹고 항구 산책을 한 번만 이어 갑니다.",
+              "first": "오전에는 보얼 전시 한 곳을 골라 관람합니다.",
+              "legs": [
+                {
+                  "from": "중앙공원역 숙소 권역",
+                  "to": "보얼 예술특구",
+                  "mode": "지하철과 도보",
+                  "time": "소요 시간은 출발 전 경로에서 확인",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=%E9%AB%98%E9%9B%84%E6%8D%B7%E9%81%8B%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92%E7%AB%99&destination=%E9%A7%81%E4%BA%8C%E8%97%9D%E8%A1%93%E7%89%B9%E5%8D%80+%E5%A4%A7%E5%8B%87%E8%B7%AF1%E8%99%9F&travelmode=transit"
+                },
+                {
+                  "from": "보얼 예술특구",
+                  "to": "가오슝 음악센터",
+                  "mode": "도보",
+                  "time": "약 15~25분 계획, 산책 정차 별도",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=%E9%A7%81%E4%BA%8C%E8%97%9D%E8%A1%93%E7%89%B9%E5%8D%80+%E5%A4%A7%E5%8B%87%E8%B7%AF1%E8%99%9F&destination=%E9%AB%98%E9%9B%84%E6%B5%81%E8%A1%8C%E9%9F%B3%E6%A8%82%E4%B8%AD%E5%BF%83&travelmode=walking"
+                },
+                {
+                  "from": "가오슝 음악센터",
+                  "to": "중앙공원역 숙소 권역",
+                  "mode": "도보",
+                  "time": "소요 시간은 출발 전 경로에서 확인",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=%E9%AB%98%E9%9B%84%E6%B5%81%E8%A1%8C%E9%9F%B3%E6%A8%82%E4%B8%AD%E5%BF%83&destination=%E9%AB%98%E9%9B%84%E6%8D%B7%E9%81%8B%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92%E7%AB%99&travelmode=walking"
+                }
+              ],
+              "timeline": [
+                {
+                  "time": "09:00",
+                  "title": "신쥐장 근처 아침",
+                  "note": "두유와 전병 또는 토스트를 먹고 미려도역을 거쳐 옌청푸역으로 갑니다."
+                },
+                {
+                  "time": "10:30~13:00",
+                  "title": "보얼과 옌청 점심",
+                  "note": "보얼 창고 한 곳을 본 뒤 옌청에서 오리고기밥이나 우육면을 먹습니다."
+                },
+                {
+                  "time": "14:00~16:00",
+                  "title": "아이허 하구 산책",
+                  "note": "음악센터 쪽으로 걸으며 수변을 보고, 체력이 남으면 항구 쪽에서 차를 마십니다."
+                },
+                {
+                  "time": "17:30",
+                  "title": "숙소 인근 저녁",
+                  "note": "가볍게 저녁을 먹고 짐을 정리합니다. 택시 배차와 새벽 체크아웃을 19:00까지 확인합니다."
+                }
+              ],
+              "alternative": "13:30까지 점심이 끝나지 않거나 비가 강하면 하구 산책을 빼고 보얼 실내 한 곳에서 마칩니다.",
+              "pins": [
+                {
+                  "name": "중앙공원",
+                  "lat": 22.6242,
+                  "lng": 120.30185
+                },
+                {
+                  "name": "보얼 예술특구",
+                  "lat": 22.620005,
+                  "lng": 120.2816
+                },
+                {
+                  "name": "가오슝 음악센터",
+                  "lat": 22.61841,
+                  "lng": 120.28889
+                }
+              ]
+            },
+            {
+              "title": "새벽 택시로 귀국",
+              "date": "2027-02-15",
+              "target": "07:05 가오슝 출발에 맞춰 국제선 수속 시간을 확보합니다.",
+              "first": "전날 밤 택시 배차, 픽업 장소, 요금과 체크아웃을 확인합니다.",
+              "legs": [
+                {
+                  "from": "중앙공원역 숙소 권역",
+                  "to": "가오슝 공항 국제선 터미널",
+                  "mode": "택시",
+                  "time": "소요 시간은 출발 전 경로에서 확인",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=%E9%AB%98%E9%9B%84%E6%8D%B7%E9%81%8B%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92%E7%AB%99&destination=%E9%AB%98%E9%9B%84%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4%E5%9C%8B%E9%9A%9B%E8%88%AA%E5%BB%88&travelmode=driving"
+                }
+              ],
+              "timeline": [
+                {
+                  "time": "03:50 목표",
+                  "title": "체크아웃과 택시 탑승",
+                  "note": "기사 연락처와 차량을 확인하고 프런트의 대체 배차를 준비합니다. 간단한 아침은 전날 마련합니다."
+                },
+                {
+                  "time": "04:30 목표",
+                  "title": "국제선 터미널 도착",
+                  "note": "공항 공개 안내상 국제선 터미널은 04:20에 열립니다. 항공사 카운터 시간은 전날 확인합니다."
+                },
+                {
+                  "time": "07:05 → 10:55",
+                  "title": "인천 귀국",
+                  "note": "출발과 도착은 각 공항 현지 시각이며, 한국 도착일은 월요일입니다."
+                }
+              ],
+              "alternative": "픽업 시각에 차량 위치가 확인되지 않으면 즉시 숙소에 대체 택시를 요청합니다. 중앙공원역 공항 방면 첫차 06:14는 수속 시간이 부족합니다.",
+              "pins": [
+                {
+                  "name": "중앙공원",
+                  "lat": 22.6242,
+                  "lng": 120.30185
+                },
+                {
+                  "name": "가오슝 공항 국제선 터미널",
+                  "lat": 22.57226,
+                  "lng": 120.34046
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chengqing-lake",
+          "name": "청칭호 옆 가오슝 그랜드 호텔 연박",
+          "cost": "호텔 공개 숙박권 기준 성인 2인 1실 시내 전망 객실 3박 조, 석식 포함 15,670대만달러. 1박 4,890대만달러 3장과 2월 13일 추가금 1,000대만달러를 합산했습니다. 숙박권 판매, 객실 재고, 세금 포함 최종가와 택시비 미확인. 새벽 귀국일 조식 이용 여부는 확인이 필요합니다.",
+          "transport": "공항과 구산 선착장은 택시, 호숫가는 도보, 치진은 페리.",
+          "moves": 0,
+          "tradeoff": "호수 산책과 호텔 식사를 한곳에서 해결할 수 있습니다. 항구 이동과 새벽 또는 공휴일 공항 이동은 택시 배차에 의존합니다.",
+          "days": [
+            {
+              "title": "공항에서 호숫가로",
+              "date": "2027-02-12",
+              "target": "가오슝 그랜드 호텔에 체크인하고 가까운 곳에서 저녁을 먹습니다.",
+              "first": "입국 후 국제선 도착층 택시 승강장을 이용합니다.",
+              "legs": [
+                {
+                  "from": "가오슝 공항 국제선 터미널",
+                  "to": "가오슝 그랜드 호텔",
+                  "mode": "택시",
+                  "time": "소요 시간은 출발 전 경로에서 확인",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=%E9%AB%98%E9%9B%84%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4%E5%9C%8B%E9%9A%9B%E8%88%AA%E5%BB%88&destination=%E9%AB%98%E9%9B%84%E5%9C%93%E5%B1%B1%E5%A4%A7%E9%A3%AF%E5%BA%97&travelmode=driving"
+                }
+              ],
+              "timeline": [
+                {
+                  "time": "14:15",
+                  "title": "가오슝 도착",
+                  "note": "짐을 찾고 국제선 도착층 택시 승강장으로 갑니다."
+                },
+                {
+                  "time": "16:00 이후",
+                  "title": "호텔 체크인",
+                  "note": "숙박권 이용 시 석식 시간과 위치를 확인합니다."
+                },
+                {
+                  "time": "18:30 목표",
+                  "title": "호텔 저녁",
+                  "note": "늦어지면 석식 가능 여부를 호텔에 먼저 확인합니다."
+                }
+              ],
+              "alternative": "날이 저물거나 비가 오면 호숫가 외출을 다음 날로 미루고 호텔에서 쉽니다.",
+              "pins": [
+                {
+                  "name": "가오슝 공항 국제선 터미널",
+                  "lat": 22.57226,
+                  "lng": 120.34046
+                },
+                {
+                  "name": "가오슝 그랜드 호텔",
+                  "lat": 22.65494,
+                  "lng": 120.34648
+                }
+              ]
+            },
+            {
+              "title": "청칭호와 호숫가 휴식",
+              "date": "2027-02-13",
+              "target": "청칭호의 다리와 호수 둘레 일부를 걷습니다.",
+              "first": "아침을 먹고 풍경구 출입구와 당일 개방 공지를 확인합니다.",
+              "legs": [
+                {
+                  "from": "가오슝 그랜드 호텔",
+                  "to": "청칭호 풍경구",
+                  "mode": "도보",
+                  "time": "소요 시간은 출발 전 경로에서 확인",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=%E9%AB%98%E9%9B%84%E5%9C%93%E5%B1%B1%E5%A4%A7%E9%A3%AF%E5%BA%97&destination=%E6%BE%84%E6%B8%85%E6%B9%96%E9%A2%A8%E6%99%AF%E5%8D%80+%E5%A4%A7%E5%9F%A4%E8%B7%AF32%E8%99%9F&travelmode=walking"
+                },
+                {
+                  "from": "청칭호 풍경구",
+                  "to": "가오슝 그랜드 호텔",
+                  "mode": "도보",
+                  "time": "소요 시간은 출발 전 경로에서 확인",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=%E6%BE%84%E6%B8%85%E6%B9%96%E9%A2%A8%E6%99%AF%E5%8D%80+%E5%A4%A7%E5%9F%A4%E8%B7%AF32%E8%99%9F&destination=%E9%AB%98%E9%9B%84%E5%9C%93%E5%B1%B1%E5%A4%A7%E9%A3%AF%E5%BA%97&travelmode=walking"
+                }
+              ],
+              "timeline": [
+                {
+                  "time": "08:30",
+                  "title": "호텔 아침",
+                  "note": "물과 우산을 챙깁니다."
+                },
+                {
+                  "time": "10:00~12:00",
+                  "title": "청칭호 산책",
+                  "note": "개방된 출입구로 들어가 구곡교 쪽을 왕복합니다. 걷는 시간은 45~75분을 잡습니다."
+                },
+                {
+                  "time": "12:30",
+                  "title": "호텔 또는 대피루 주변 점심",
+                  "note": "국수나 덮밥을 먹고 오후 일정을 정합니다."
+                },
+                {
+                  "time": "14:00~16:00",
+                  "title": "짧은 산책 또는 휴식",
+                  "note": "날이 좋으면 가까운 호숫가 구간만 더 걷습니다."
+                },
+                {
+                  "time": "18:00 목표",
+                  "title": "호텔 저녁",
+                  "note": "다음 날 구산행 택시와 페리 공지 확인 방법을 알아둡니다."
+                }
+              ],
+              "alternative": "정오까지 비가 계속되거나 풍경구가 닫으면 호숫가 산책을 빼고 호텔 카페와 실내 휴식으로 바꿉니다.",
+              "pins": [
+                {
+                  "name": "가오슝 그랜드 호텔",
+                  "lat": 22.65494,
+                  "lng": 120.34648
+                },
+                {
+                  "name": "청칭호 풍경구",
+                  "lat": 22.66036,
+                  "lng": 120.3538
+                }
+              ]
+            },
+            {
+              "title": "치진 페리와 옛거리",
+              "date": "2027-02-14",
+              "target": "구산에서 배를 타고 치진 옛거리와 해안 산책로를 둘러봅니다.",
+              "first": "아침 식사 후 양방향 페리 운항 공지를 확인합니다.",
+              "legs": [
+                {
+                  "from": "가오슝 그랜드 호텔",
+                  "to": "구산 선착장",
+                  "mode": "택시",
+                  "time": "소요 시간은 출발 전 경로에서 확인",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=%E9%AB%98%E9%9B%84%E5%9C%93%E5%B1%B1%E5%A4%A7%E9%A3%AF%E5%BA%97&destination=%E9%BC%93%E5%B1%B1%E8%BC%AA%E6%B8%A1%E7%AB%99&travelmode=driving"
+                },
+                {
+                  "from": "구산 선착장",
+                  "to": "치진 선착장",
+                  "mode": "페리",
+                  "time": "약 5분 탑승, 대기 별도",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=%E9%BC%93%E5%B1%B1%E8%BC%AA%E6%B8%A1%E7%AB%99&destination=%E6%97%97%E6%B4%A5%E8%BC%AA%E6%B8%A1%E7%AB%99&travelmode=transit"
+                },
+                {
+                  "from": "치진 선착장",
+                  "to": "치진 옛거리 일대",
+                  "mode": "도보",
+                  "time": "소요 시간은 출발 전 경로에서 확인",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%97%E6%B4%A5%E8%BC%AA%E6%B8%A1%E7%AB%99&destination=%E6%97%97%E6%B4%A5%E8%80%81%E8%A1%97&travelmode=walking"
+                },
+                {
+                  "from": "치진 옛거리 일대",
+                  "to": "치진 선착장",
+                  "mode": "도보",
+                  "time": "소요 시간은 출발 전 경로에서 확인",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%97%E6%B4%A5%E8%80%81%E8%A1%97&destination=%E6%97%97%E6%B4%A5%E8%BC%AA%E6%B8%A1%E7%AB%99&travelmode=walking"
+                },
+                {
+                  "from": "치진 선착장",
+                  "to": "구산 선착장",
+                  "mode": "페리",
+                  "time": "약 5분 탑승, 대기 별도",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%97%E6%B4%A5%E8%BC%AA%E6%B8%A1%E7%AB%99&destination=%E9%BC%93%E5%B1%B1%E8%BC%AA%E6%B8%A1%E7%AB%99&travelmode=transit"
+                },
+                {
+                  "from": "구산 선착장",
+                  "to": "가오슝 그랜드 호텔",
+                  "mode": "택시",
+                  "time": "소요 시간은 출발 전 경로에서 확인",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=%E9%BC%93%E5%B1%B1%E8%BC%AA%E6%B8%A1%E7%AB%99&destination=%E9%AB%98%E9%9B%84%E5%9C%93%E5%B1%B1%E5%A4%A7%E9%A3%AF%E5%BA%97&travelmode=driving"
+                }
+              ],
+              "timeline": [
+                {
+                  "time": "08:30",
+                  "title": "숙소 인근에서 아침",
+                  "note": "시내에서는 두유와 달걀전병, 호숫가에서는 숙소 조식을 이용합니다."
+                },
+                {
+                  "time": "10:00 목표",
+                  "title": "구산 선착장 출발",
+                  "note": "시내에서는 미려도역에서 주황선으로 갈아탄 뒤 하마싱역에서 선착장까지 걷습니다. 호숫가에서는 택시를 탑니다."
+                },
+                {
+                  "time": "11:00~13:00",
+                  "title": "옛거리와 해산물 점심",
+                  "note": "옛거리에서 해산물이나 생선탕을 먹고, 개방된 해안 산책로를 30~45분 걷습니다. 겨울 해수욕장은 닫습니다."
+                },
+                {
+                  "time": "14:30 목표",
+                  "title": "구산으로 돌아오는 배",
+                  "note": "바람이 세지면 산책을 줄이고 일찍 돌아옵니다. 해안 공사 우회 표지가 남아 있으면 옛거리 위주로 봅니다."
+                },
+                {
+                  "time": "17:30 이후",
+                  "title": "숙소 쪽에서 저녁",
+                  "note": "시내에서는 우육면이나 덮밥을 고르고, 숙박권을 쓴다면 호텔 저녁 예약 시간에 맞춥니다."
+                }
+              ],
+              "alternative": "10:30까지 운항이 불투명하거나 비바람이 강하면 섬 방문을 접고, 개방한 보얼 전시 창고 한 곳과 주변 점심으로 바꿉니다. 출발 전날이라 18:30까지 숙소로 돌아와 새벽 차량과 체크아웃을 확인합니다.",
+              "pins": [
+                {
+                  "name": "치진 선착장",
+                  "lat": 22.61396,
+                  "lng": 120.26967
+                },
+                {
+                  "name": "치진 관광 안내 지점",
+                  "lat": 22.614086,
+                  "lng": 120.2697
+                },
+                {
+                  "name": "가오슝 그랜드 호텔",
+                  "lat": 22.65494,
+                  "lng": 120.34648
+                }
+              ]
+            },
+            {
+              "title": "새벽 택시로 귀국",
+              "date": "2027-02-15",
+              "target": "07:05 가오슝 출발에 맞춰 국제선 수속 시간을 확보합니다.",
+              "first": "전날 밤 택시 배차, 픽업 장소, 요금과 체크아웃을 확인합니다.",
+              "legs": [
+                {
+                  "from": "가오슝 그랜드 호텔",
+                  "to": "가오슝 공항 국제선 터미널",
+                  "mode": "택시",
+                  "time": "소요 시간은 출발 전 경로에서 확인",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=%E9%AB%98%E9%9B%84%E5%9C%93%E5%B1%B1%E5%A4%A7%E9%A3%AF%E5%BA%97&destination=%E9%AB%98%E9%9B%84%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4%E5%9C%8B%E9%9A%9B%E8%88%AA%E5%BB%88&travelmode=driving"
+                }
+              ],
+              "timeline": [
+                {
+                  "time": "03:35 목표",
+                  "title": "체크아웃과 택시 탑승",
+                  "note": "기사 연락처와 차량을 확인하고 프런트의 대체 배차를 준비합니다. 간단한 아침은 전날 마련합니다."
+                },
+                {
+                  "time": "04:30 목표",
+                  "title": "국제선 터미널 도착",
+                  "note": "공항 공개 안내상 국제선 터미널은 04:20에 열립니다. 항공사 카운터 시간은 전날 확인합니다."
+                },
+                {
+                  "time": "07:05 → 10:55",
+                  "title": "인천 귀국",
+                  "note": "출발과 도착은 각 공항 현지 시각이며, 한국 도착일은 월요일입니다."
+                }
+              ],
+              "alternative": "픽업 시각에 차량 위치가 확인되지 않으면 즉시 숙소에 대체 택시를 요청합니다. 중앙공원역 공항 방면 첫차 06:14는 수속 시간이 부족합니다.",
+              "pins": [
+                {
+                  "name": "가오슝 그랜드 호텔",
+                  "lat": 22.65494,
+                  "lng": 120.34648
+                },
+                {
+                  "name": "가오슝 공항 국제선 터미널",
+                  "lat": 22.57226,
+                  "lng": 120.34046
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "khh-feb25",
+      "label": "2월 25일 목요일~28일 일요일 / 저녁 귀국 잠정안",
+      "nights": 3,
+      "leave": 2,
+      "fullDays": 2,
+      "fare": "성인 2인 왕복 1,131,000원 / 과거 기록의 참고 표시가",
+      "flight": "가는 날 인천 13:25 → 가오슝 15:55. 돌아오는 날 가오슝 17:00 → 인천 20:45로 기록됐습니다. 양방향 직항으로 기록됐으며 시각은 각 공항 현지 기준입니다. 현지 도착일 밤부터 3박이며 귀국편의 한국 도착일은 현지 출발일과 같습니다.",
+      "evidence": "2026년 12월 3일 구글 항공편 조회 요약에 왕복 시각과 표시가가 남아 있습니다. 일괄 조회에서는 가격을 읽지 못했고 선택 화면 원본, 판매처, 위탁 허용 중량은 미확인입니다. 기록대로 일요일 인천에 도착하면 목, 금 연차 2일입니다. 성인 두 사람이 함께 부치는 15킬로그램 한 개의 조건과 숙박, 식사, 교통, 체험 포함 총액 400만 원 미만 여부는 미확인입니다.",
+      "source": "https://www.google.com/travel/flights/search?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhogEgoyMDI3LTAyLTI1KABqBwgBEgNJQ05yBwgBEgNLSEgaIBIKMjAyNy0wMi0yOCgAagcIARIDS0hIcgcIARIDSUNOQAFAAUgBmAEB",
+      "stays": [
+        {
+          "id": "central-park",
+          "name": "중앙공원역 주변 연박",
+          "cost": "성인 2인 1실 3박과 별도 식사, 교통비. 중앙공원역 인근 해당 날짜의 세금 포함 객실료 미확인. 입출국 지하철과 치진 페리 요금도 별도입니다.",
+          "transport": "입국은 공항 지하철, 관광은 지하철, 도보, 페리. 귀국은 공항 지하철 위주.",
+          "moves": 0,
+          "tradeoff": "숙소 가까이서 식사와 도심 산책이 편합니다. 도심 숙박이어서 호숫가 아침 산책을 하려면 별도 이동이 필요합니다.",
+          "days": [
+            {
+              "title": "도착과 중앙공원",
+              "date": "2027-02-25",
+              "target": "체크인 뒤 중앙공원과 신쥐장 일대에서 가볍게 걷습니다.",
+              "first": "입국과 짐 수령을 마치면 국제선 터미널에서 빨간선 지하철을 이용합니다.",
+              "legs": [
+                {
+                  "from": "가오슝 공항 국제선 터미널",
+                  "to": "중앙공원역 숙소 권역",
+                  "mode": "지하철",
+                  "time": "전동차는 약 15분, 터미널 보행과 대기 별도",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=%E9%AB%98%E9%9B%84%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4%E5%9C%8B%E9%9A%9B%E8%88%AA%E5%BB%88&destination=%E9%AB%98%E9%9B%84%E6%8D%B7%E9%81%8B%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92%E7%AB%99&travelmode=transit"
+                },
+                {
+                  "from": "중앙공원역 숙소 권역",
+                  "to": "중앙공원",
+                  "mode": "도보",
+                  "time": "소요 시간은 출발 전 경로에서 확인",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=%E9%AB%98%E9%9B%84%E6%8D%B7%E9%81%8B%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92%E7%AB%99&destination=%E9%AB%98%E9%9B%84%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92&travelmode=walking"
+                },
+                {
+                  "from": "중앙공원",
+                  "to": "중앙공원역 숙소 권역",
+                  "mode": "도보",
+                  "time": "소요 시간은 출발 전 경로에서 확인",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=%E9%AB%98%E9%9B%84%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92&destination=%E9%AB%98%E9%9B%84%E6%8D%B7%E9%81%8B%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92%E7%AB%99&travelmode=walking"
+                }
+              ],
+              "timeline": [
+                {
+                  "time": "15:55 예정",
+                  "title": "가오슝 도착",
+                  "note": "입국과 수하물 수령 뒤 중앙공원역으로 이동합니다."
+                },
+                {
+                  "time": "체크인 후",
+                  "title": "공원 산책",
+                  "note": "숙소 근처에서 20~30분만 걷습니다."
+                },
+                {
+                  "time": "18:30 이후",
+                  "title": "신쥐장 일대 저녁",
+                  "note": "국수나 덮밥으로 간단히 먹고 숙소에 돌아옵니다."
+                }
+              ],
+              "alternative": "18:00 이후 체크인하거나 비가 오면 공원 산책을 빼고 숙소 근처 실내 식당만 들릅니다.",
+              "pins": [
+                {
+                  "name": "가오슝 공항 국제선 터미널",
+                  "lat": 22.57226,
+                  "lng": 120.34046
+                },
+                {
+                  "name": "중앙공원",
+                  "lat": 22.6242,
+                  "lng": 120.30185
+                }
+              ]
+            },
+            {
+              "title": "치진 페리와 옛거리",
+              "date": "2027-02-26",
+              "target": "구산에서 배를 타고 치진 옛거리와 해안 산책로를 둘러봅니다.",
+              "first": "아침 식사 후 양방향 페리 운항 공지를 확인합니다.",
+              "legs": [
+                {
+                  "from": "중앙공원역 숙소 권역",
+                  "to": "구산 선착장",
+                  "mode": "지하철과 도보",
+                  "time": "소요 시간은 출발 전 경로에서 확인",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=%E9%AB%98%E9%9B%84%E6%8D%B7%E9%81%8B%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92%E7%AB%99&destination=%E9%BC%93%E5%B1%B1%E8%BC%AA%E6%B8%A1%E7%AB%99&travelmode=transit"
+                },
+                {
+                  "from": "구산 선착장",
+                  "to": "치진 선착장",
+                  "mode": "페리",
+                  "time": "약 5분 탑승, 대기 별도",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=%E9%BC%93%E5%B1%B1%E8%BC%AA%E6%B8%A1%E7%AB%99&destination=%E6%97%97%E6%B4%A5%E8%BC%AA%E6%B8%A1%E7%AB%99&travelmode=transit"
+                },
+                {
+                  "from": "치진 선착장",
+                  "to": "치진 옛거리 일대",
+                  "mode": "도보",
+                  "time": "소요 시간은 출발 전 경로에서 확인",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%97%E6%B4%A5%E8%BC%AA%E6%B8%A1%E7%AB%99&destination=%E6%97%97%E6%B4%A5%E8%80%81%E8%A1%97&travelmode=walking"
+                },
+                {
+                  "from": "치진 옛거리 일대",
+                  "to": "치진 선착장",
+                  "mode": "도보",
+                  "time": "소요 시간은 출발 전 경로에서 확인",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%97%E6%B4%A5%E8%80%81%E8%A1%97&destination=%E6%97%97%E6%B4%A5%E8%BC%AA%E6%B8%A1%E7%AB%99&travelmode=walking"
+                },
+                {
+                  "from": "치진 선착장",
+                  "to": "구산 선착장",
+                  "mode": "페리",
+                  "time": "약 5분 탑승, 대기 별도",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%97%E6%B4%A5%E8%BC%AA%E6%B8%A1%E7%AB%99&destination=%E9%BC%93%E5%B1%B1%E8%BC%AA%E6%B8%A1%E7%AB%99&travelmode=transit"
+                },
+                {
+                  "from": "구산 선착장",
+                  "to": "중앙공원역 숙소 권역",
+                  "mode": "지하철과 도보",
+                  "time": "소요 시간은 출발 전 경로에서 확인",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=%E9%BC%93%E5%B1%B1%E8%BC%AA%E6%B8%A1%E7%AB%99&destination=%E9%AB%98%E9%9B%84%E6%8D%B7%E9%81%8B%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92%E7%AB%99&travelmode=transit"
+                }
+              ],
+              "timeline": [
+                {
+                  "time": "08:30",
+                  "title": "숙소 인근에서 아침",
+                  "note": "시내에서는 두유와 달걀전병, 호숫가에서는 숙소 조식을 이용합니다."
+                },
+                {
+                  "time": "10:00 목표",
+                  "title": "구산 선착장 출발",
+                  "note": "시내에서는 미려도역에서 주황선으로 갈아탄 뒤 하마싱역에서 선착장까지 걷습니다. 호숫가에서는 택시를 탑니다."
+                },
+                {
+                  "time": "11:00~13:00",
+                  "title": "옛거리와 해산물 점심",
+                  "note": "옛거리에서 해산물이나 생선탕을 먹고, 개방된 해안 산책로를 30~45분 걷습니다. 겨울 해수욕장은 닫습니다."
+                },
+                {
+                  "time": "14:30 목표",
+                  "title": "구산으로 돌아오는 배",
+                  "note": "바람이 세지면 산책을 줄이고 일찍 돌아옵니다. 해안 공사 우회 표지가 남아 있으면 옛거리 위주로 봅니다."
+                },
+                {
+                  "time": "17:30 이후",
+                  "title": "숙소 쪽에서 저녁",
+                  "note": "시내에서는 우육면이나 덮밥을 고르고, 숙박권을 쓴다면 호텔 저녁 예약 시간에 맞춥니다."
+                }
+              ],
+              "alternative": "10:30까지 운항이 불투명하거나 비바람이 강하면 섬 방문을 접고, 개방한 보얼 전시 창고 한 곳과 주변 점심으로 바꿉니다.",
+              "pins": [
+                {
+                  "name": "치진 선착장",
+                  "lat": 22.61396,
+                  "lng": 120.26967
+                },
+                {
+                  "name": "치진 관광 안내 지점",
+                  "lat": 22.614086,
+                  "lng": 120.2697
+                },
+                {
+                  "name": "중앙공원",
+                  "lat": 22.6242,
+                  "lng": 120.30185
+                }
+              ]
+            },
+            {
+              "title": "보얼 창고와 아이허 하구",
+              "date": "2027-02-27",
+              "target": "옌청에서 점심을 먹고 항구 산책을 한 번만 이어 갑니다.",
+              "first": "오전에는 보얼 전시 한 곳을 골라 관람합니다.",
+              "legs": [
+                {
+                  "from": "중앙공원역 숙소 권역",
+                  "to": "보얼 예술특구",
+                  "mode": "지하철과 도보",
+                  "time": "소요 시간은 출발 전 경로에서 확인",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=%E9%AB%98%E9%9B%84%E6%8D%B7%E9%81%8B%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92%E7%AB%99&destination=%E9%A7%81%E4%BA%8C%E8%97%9D%E8%A1%93%E7%89%B9%E5%8D%80+%E5%A4%A7%E5%8B%87%E8%B7%AF1%E8%99%9F&travelmode=transit"
+                },
+                {
+                  "from": "보얼 예술특구",
+                  "to": "가오슝 음악센터",
+                  "mode": "도보",
+                  "time": "약 15~25분 계획, 산책 정차 별도",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=%E9%A7%81%E4%BA%8C%E8%97%9D%E8%A1%93%E7%89%B9%E5%8D%80+%E5%A4%A7%E5%8B%87%E8%B7%AF1%E8%99%9F&destination=%E9%AB%98%E9%9B%84%E6%B5%81%E8%A1%8C%E9%9F%B3%E6%A8%82%E4%B8%AD%E5%BF%83&travelmode=walking"
+                },
+                {
+                  "from": "가오슝 음악센터",
+                  "to": "중앙공원역 숙소 권역",
+                  "mode": "도보",
+                  "time": "소요 시간은 출발 전 경로에서 확인",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=%E9%AB%98%E9%9B%84%E6%B5%81%E8%A1%8C%E9%9F%B3%E6%A8%82%E4%B8%AD%E5%BF%83&destination=%E9%AB%98%E9%9B%84%E6%8D%B7%E9%81%8B%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92%E7%AB%99&travelmode=walking"
+                }
+              ],
+              "timeline": [
+                {
+                  "time": "09:00",
+                  "title": "신쥐장 근처 아침",
+                  "note": "두유와 전병 또는 토스트를 먹고 미려도역을 거쳐 옌청푸역으로 갑니다."
+                },
+                {
+                  "time": "10:30~13:00",
+                  "title": "보얼과 옌청 점심",
+                  "note": "보얼 창고 한 곳을 본 뒤 옌청에서 오리고기밥이나 우육면을 먹습니다."
+                },
+                {
+                  "time": "14:00~16:00",
+                  "title": "아이허 하구 산책",
+                  "note": "음악센터 쪽으로 걸으며 수변을 보고, 체력이 남으면 항구 쪽에서 차를 마십니다."
+                },
+                {
+                  "time": "17:30",
+                  "title": "숙소 인근 저녁",
+                  "note": "가볍게 저녁을 먹고 짐을 정리합니다. 다음 날 공항행 지하철과 숙소 짐 보관을 확인합니다."
+                }
+              ],
+              "alternative": "13:30까지 점심이 끝나지 않거나 비가 강하면 하구 산책을 빼고 보얼 실내 한 곳에서 마칩니다.",
+              "pins": [
+                {
+                  "name": "중앙공원",
+                  "lat": 22.6242,
+                  "lng": 120.30185
+                },
+                {
+                  "name": "보얼 예술특구",
+                  "lat": 22.620005,
+                  "lng": 120.2816
+                },
+                {
+                  "name": "가오슝 음악센터",
+                  "lat": 22.61841,
+                  "lng": 120.28889
+                }
+              ]
+            },
+            {
+              "title": "오전 산책 뒤 저녁 귀국",
+              "date": "2027-02-28",
+              "target": "17:00 가오슝 출발 기록을 기준으로 14:00 공항 도착을 목표로 합니다.",
+              "first": "아침에 귀국편 운항과 짐 보관을 확인하고 숙소 근처만 걷습니다.",
+              "legs": [
+                {
+                  "from": "중앙공원역 숙소 권역",
+                  "to": "중앙공원",
+                  "mode": "도보",
+                  "time": "소요 시간은 출발 전 경로에서 확인",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=%E9%AB%98%E9%9B%84%E6%8D%B7%E9%81%8B%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92%E7%AB%99&destination=%E9%AB%98%E9%9B%84%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92&travelmode=walking"
+                },
+                {
+                  "from": "중앙공원",
+                  "to": "중앙공원역 숙소 권역",
+                  "mode": "도보",
+                  "time": "소요 시간은 출발 전 경로에서 확인",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=%E9%AB%98%E9%9B%84%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92&destination=%E9%AB%98%E9%9B%84%E6%8D%B7%E9%81%8B%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92%E7%AB%99&travelmode=walking"
+                },
+                {
+                  "from": "중앙공원역 숙소 권역",
+                  "to": "가오슝 공항 국제선 터미널",
+                  "mode": "지하철",
+                  "time": "전동차는 약 15분, 터미널 보행과 대기 별도",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=%E9%AB%98%E9%9B%84%E6%8D%B7%E9%81%8B%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92%E7%AB%99&destination=%E9%AB%98%E9%9B%84%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4%E5%9C%8B%E9%9A%9B%E8%88%AA%E5%BB%88&travelmode=transit"
+                }
+              ],
+              "timeline": [
+                {
+                  "time": "09:00",
+                  "title": "아침과 가까운 산책",
+                  "note": "호텔 조식 뒤 호숫가 또는 시내 아침 식사 뒤 중앙공원을 20~30분 걷습니다."
+                },
+                {
+                  "time": "11:00~12:15",
+                  "title": "체크아웃과 이른 점심",
+                  "note": "짐을 회수하기 쉬운 곳에서 간단히 먹습니다."
+                },
+                {
+                  "time": "13:00 목표",
+                  "title": "숙소에서 공항으로",
+                  "note": "대만 공휴일 주말이라 공항 이동을 늦추지 않습니다."
+                },
+                {
+                  "time": "14:00 목표",
+                  "title": "국제선 터미널 도착",
+                  "note": "위탁 가방을 맡기고 보안검색으로 이동합니다."
+                },
+                {
+                  "time": "17:00 → 20:45 기록",
+                  "title": "인천 귀국",
+                  "note": "출발과 도착은 각 공항 현지 시각이며, 기록상 한국 도착일은 일요일입니다."
+                }
+              ],
+              "alternative": "11:30까지 산책과 체크아웃을 마치기 어렵거나 비가 오면 산책을 빼고 이동을 앞당깁니다. 지하철 장애가 있으면 택시로 전환합니다.",
+              "pins": [
+                {
+                  "name": "중앙공원",
+                  "lat": 22.6242,
+                  "lng": 120.30185
+                },
+                {
+                  "name": "가오슝 공항 국제선 터미널",
+                  "lat": 22.57226,
+                  "lng": 120.34046
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chengqing-lake",
+          "name": "청칭호 옆 가오슝 그랜드 호텔 연박",
+          "cost": "호텔 공개 숙박권 기준 성인 2인 1실 시내 전망 객실 3박 조, 석식 포함 15,670대만달러. 1박 4,890대만달러 3장과 2월 27일 추가금 1,000대만달러를 합산했습니다. 숙박권 판매, 객실 재고, 세금 포함 최종가와 택시비 미확인.",
+          "transport": "공항과 구산 선착장은 택시, 호숫가는 도보, 치진은 페리.",
+          "moves": 0,
+          "tradeoff": "호수 산책과 호텔 식사를 한곳에서 해결할 수 있습니다. 항구 이동과 새벽 또는 공휴일 공항 이동은 택시 배차에 의존합니다.",
+          "days": [
+            {
+              "title": "공항에서 호숫가로",
+              "date": "2027-02-25",
+              "target": "가오슝 그랜드 호텔에 체크인하고 가까운 곳에서 저녁을 먹습니다.",
+              "first": "입국 후 국제선 도착층 택시 승강장을 이용합니다.",
+              "legs": [
+                {
+                  "from": "가오슝 공항 국제선 터미널",
+                  "to": "가오슝 그랜드 호텔",
+                  "mode": "택시",
+                  "time": "소요 시간은 출발 전 경로에서 확인",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=%E9%AB%98%E9%9B%84%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4%E5%9C%8B%E9%9A%9B%E8%88%AA%E5%BB%88&destination=%E9%AB%98%E9%9B%84%E5%9C%93%E5%B1%B1%E5%A4%A7%E9%A3%AF%E5%BA%97&travelmode=driving"
+                }
+              ],
+              "timeline": [
+                {
+                  "time": "15:55 예정",
+                  "title": "가오슝 도착",
+                  "note": "짐을 찾고 국제선 도착층 택시 승강장으로 갑니다."
+                },
+                {
+                  "time": "16:00 이후",
+                  "title": "호텔 체크인",
+                  "note": "숙박권 이용 시 석식 시간과 위치를 확인합니다."
+                },
+                {
+                  "time": "18:30 목표",
+                  "title": "호텔 저녁",
+                  "note": "늦어지면 석식 가능 여부를 호텔에 먼저 확인합니다."
+                }
+              ],
+              "alternative": "날이 저물거나 비가 오면 호숫가 외출을 다음 날로 미루고 호텔에서 쉽니다.",
+              "pins": [
+                {
+                  "name": "가오슝 공항 국제선 터미널",
+                  "lat": 22.57226,
+                  "lng": 120.34046
+                },
+                {
+                  "name": "가오슝 그랜드 호텔",
+                  "lat": 22.65494,
+                  "lng": 120.34648
+                }
+              ]
+            },
+            {
+              "title": "청칭호와 호숫가 휴식",
+              "date": "2027-02-26",
+              "target": "청칭호의 다리와 호수 둘레 일부를 걷습니다.",
+              "first": "아침을 먹고 풍경구 출입구와 당일 개방 공지를 확인합니다.",
+              "legs": [
+                {
+                  "from": "가오슝 그랜드 호텔",
+                  "to": "청칭호 풍경구",
+                  "mode": "도보",
+                  "time": "소요 시간은 출발 전 경로에서 확인",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=%E9%AB%98%E9%9B%84%E5%9C%93%E5%B1%B1%E5%A4%A7%E9%A3%AF%E5%BA%97&destination=%E6%BE%84%E6%B8%85%E6%B9%96%E9%A2%A8%E6%99%AF%E5%8D%80+%E5%A4%A7%E5%9F%A4%E8%B7%AF32%E8%99%9F&travelmode=walking"
+                },
+                {
+                  "from": "청칭호 풍경구",
+                  "to": "가오슝 그랜드 호텔",
+                  "mode": "도보",
+                  "time": "소요 시간은 출발 전 경로에서 확인",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=%E6%BE%84%E6%B8%85%E6%B9%96%E9%A2%A8%E6%99%AF%E5%8D%80+%E5%A4%A7%E5%9F%A4%E8%B7%AF32%E8%99%9F&destination=%E9%AB%98%E9%9B%84%E5%9C%93%E5%B1%B1%E5%A4%A7%E9%A3%AF%E5%BA%97&travelmode=walking"
+                }
+              ],
+              "timeline": [
+                {
+                  "time": "08:30",
+                  "title": "호텔 아침",
+                  "note": "물과 우산을 챙깁니다."
+                },
+                {
+                  "time": "10:00~12:00",
+                  "title": "청칭호 산책",
+                  "note": "개방된 출입구로 들어가 구곡교 쪽을 왕복합니다. 걷는 시간은 45~75분을 잡습니다."
+                },
+                {
+                  "time": "12:30",
+                  "title": "호텔 또는 대피루 주변 점심",
+                  "note": "국수나 덮밥을 먹고 오후 일정을 정합니다."
+                },
+                {
+                  "time": "14:00~16:00",
+                  "title": "짧은 산책 또는 휴식",
+                  "note": "날이 좋으면 가까운 호숫가 구간만 더 걷습니다."
+                },
+                {
+                  "time": "18:00 목표",
+                  "title": "호텔 저녁",
+                  "note": "다음 날 구산행 택시와 페리 공지 확인 방법을 알아둡니다."
+                }
+              ],
+              "alternative": "정오까지 비가 계속되거나 풍경구가 닫으면 호숫가 산책을 빼고 호텔 카페와 실내 휴식으로 바꿉니다.",
+              "pins": [
+                {
+                  "name": "가오슝 그랜드 호텔",
+                  "lat": 22.65494,
+                  "lng": 120.34648
+                },
+                {
+                  "name": "청칭호 풍경구",
+                  "lat": 22.66036,
+                  "lng": 120.3538
+                }
+              ]
+            },
+            {
+              "title": "치진 페리와 옛거리",
+              "date": "2027-02-27",
+              "target": "구산에서 배를 타고 치진 옛거리와 해안 산책로를 둘러봅니다.",
+              "first": "아침 식사 후 양방향 페리 운항 공지를 확인합니다.",
+              "legs": [
+                {
+                  "from": "가오슝 그랜드 호텔",
+                  "to": "구산 선착장",
+                  "mode": "택시",
+                  "time": "소요 시간은 출발 전 경로에서 확인",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=%E9%AB%98%E9%9B%84%E5%9C%93%E5%B1%B1%E5%A4%A7%E9%A3%AF%E5%BA%97&destination=%E9%BC%93%E5%B1%B1%E8%BC%AA%E6%B8%A1%E7%AB%99&travelmode=driving"
+                },
+                {
+                  "from": "구산 선착장",
+                  "to": "치진 선착장",
+                  "mode": "페리",
+                  "time": "약 5분 탑승, 대기 별도",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=%E9%BC%93%E5%B1%B1%E8%BC%AA%E6%B8%A1%E7%AB%99&destination=%E6%97%97%E6%B4%A5%E8%BC%AA%E6%B8%A1%E7%AB%99&travelmode=transit"
+                },
+                {
+                  "from": "치진 선착장",
+                  "to": "치진 옛거리 일대",
+                  "mode": "도보",
+                  "time": "소요 시간은 출발 전 경로에서 확인",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%97%E6%B4%A5%E8%BC%AA%E6%B8%A1%E7%AB%99&destination=%E6%97%97%E6%B4%A5%E8%80%81%E8%A1%97&travelmode=walking"
+                },
+                {
+                  "from": "치진 옛거리 일대",
+                  "to": "치진 선착장",
+                  "mode": "도보",
+                  "time": "소요 시간은 출발 전 경로에서 확인",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%97%E6%B4%A5%E8%80%81%E8%A1%97&destination=%E6%97%97%E6%B4%A5%E8%BC%AA%E6%B8%A1%E7%AB%99&travelmode=walking"
+                },
+                {
+                  "from": "치진 선착장",
+                  "to": "구산 선착장",
+                  "mode": "페리",
+                  "time": "약 5분 탑승, 대기 별도",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%97%E6%B4%A5%E8%BC%AA%E6%B8%A1%E7%AB%99&destination=%E9%BC%93%E5%B1%B1%E8%BC%AA%E6%B8%A1%E7%AB%99&travelmode=transit"
+                },
+                {
+                  "from": "구산 선착장",
+                  "to": "가오슝 그랜드 호텔",
+                  "mode": "택시",
+                  "time": "소요 시간은 출발 전 경로에서 확인",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=%E9%BC%93%E5%B1%B1%E8%BC%AA%E6%B8%A1%E7%AB%99&destination=%E9%AB%98%E9%9B%84%E5%9C%93%E5%B1%B1%E5%A4%A7%E9%A3%AF%E5%BA%97&travelmode=driving"
+                }
+              ],
+              "timeline": [
+                {
+                  "time": "08:30",
+                  "title": "숙소 인근에서 아침",
+                  "note": "시내에서는 두유와 달걀전병, 호숫가에서는 숙소 조식을 이용합니다."
+                },
+                {
+                  "time": "10:00 목표",
+                  "title": "구산 선착장 출발",
+                  "note": "시내에서는 미려도역에서 주황선으로 갈아탄 뒤 하마싱역에서 선착장까지 걷습니다. 호숫가에서는 택시를 탑니다."
+                },
+                {
+                  "time": "11:00~13:00",
+                  "title": "옛거리와 해산물 점심",
+                  "note": "옛거리에서 해산물이나 생선탕을 먹고, 개방된 해안 산책로를 30~45분 걷습니다. 겨울 해수욕장은 닫습니다."
+                },
+                {
+                  "time": "14:30 목표",
+                  "title": "구산으로 돌아오는 배",
+                  "note": "바람이 세지면 산책을 줄이고 일찍 돌아옵니다. 해안 공사 우회 표지가 남아 있으면 옛거리 위주로 봅니다."
+                },
+                {
+                  "time": "17:30 이후",
+                  "title": "숙소 쪽에서 저녁",
+                  "note": "시내에서는 우육면이나 덮밥을 고르고, 숙박권을 쓴다면 호텔 저녁 예약 시간에 맞춥니다."
+                }
+              ],
+              "alternative": "10:30까지 운항이 불투명하거나 비바람이 강하면 섬 방문을 접고, 개방한 보얼 전시 창고 한 곳과 주변 점심으로 바꿉니다.",
+              "pins": [
+                {
+                  "name": "치진 선착장",
+                  "lat": 22.61396,
+                  "lng": 120.26967
+                },
+                {
+                  "name": "치진 관광 안내 지점",
+                  "lat": 22.614086,
+                  "lng": 120.2697
+                },
+                {
+                  "name": "가오슝 그랜드 호텔",
+                  "lat": 22.65494,
+                  "lng": 120.34648
+                }
+              ]
+            },
+            {
+              "title": "오전 산책 뒤 저녁 귀국",
+              "date": "2027-02-28",
+              "target": "17:00 가오슝 출발 기록을 기준으로 14:00 공항 도착을 목표로 합니다.",
+              "first": "아침에 귀국편 운항과 짐 보관을 확인하고 숙소 근처만 걷습니다.",
+              "legs": [
+                {
+                  "from": "가오슝 그랜드 호텔",
+                  "to": "청칭호 풍경구",
+                  "mode": "도보",
+                  "time": "소요 시간은 출발 전 경로에서 확인",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=%E9%AB%98%E9%9B%84%E5%9C%93%E5%B1%B1%E5%A4%A7%E9%A3%AF%E5%BA%97&destination=%E6%BE%84%E6%B8%85%E6%B9%96%E9%A2%A8%E6%99%AF%E5%8D%80+%E5%A4%A7%E5%9F%A4%E8%B7%AF32%E8%99%9F&travelmode=walking"
+                },
+                {
+                  "from": "청칭호 풍경구",
+                  "to": "가오슝 그랜드 호텔",
+                  "mode": "도보",
+                  "time": "소요 시간은 출발 전 경로에서 확인",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=%E6%BE%84%E6%B8%85%E6%B9%96%E9%A2%A8%E6%99%AF%E5%8D%80+%E5%A4%A7%E5%9F%A4%E8%B7%AF32%E8%99%9F&destination=%E9%AB%98%E9%9B%84%E5%9C%93%E5%B1%B1%E5%A4%A7%E9%A3%AF%E5%BA%97&travelmode=walking"
+                },
+                {
+                  "from": "가오슝 그랜드 호텔",
+                  "to": "가오슝 공항 국제선 터미널",
+                  "mode": "택시",
+                  "time": "소요 시간은 출발 전 경로에서 확인",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=%E9%AB%98%E9%9B%84%E5%9C%93%E5%B1%B1%E5%A4%A7%E9%A3%AF%E5%BA%97&destination=%E9%AB%98%E9%9B%84%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4%E5%9C%8B%E9%9A%9B%E8%88%AA%E5%BB%88&travelmode=driving"
+                }
+              ],
+              "timeline": [
+                {
+                  "time": "09:00",
+                  "title": "아침과 가까운 산책",
+                  "note": "호텔 조식 뒤 호숫가 또는 시내 아침 식사 뒤 중앙공원을 20~30분 걷습니다."
+                },
+                {
+                  "time": "11:00~12:15",
+                  "title": "체크아웃과 이른 점심",
+                  "note": "짐을 회수하기 쉬운 곳에서 간단히 먹습니다."
+                },
+                {
+                  "time": "12:45 목표",
+                  "title": "숙소에서 공항으로",
+                  "note": "대만 공휴일 주말이라 공항 이동을 늦추지 않습니다."
+                },
+                {
+                  "time": "14:00 목표",
+                  "title": "국제선 터미널 도착",
+                  "note": "위탁 가방을 맡기고 보안검색으로 이동합니다."
+                },
+                {
+                  "time": "17:00 → 20:45 기록",
+                  "title": "인천 귀국",
+                  "note": "출발과 도착은 각 공항 현지 시각이며, 기록상 한국 도착일은 일요일입니다."
+                }
+              ],
+              "alternative": "11:30까지 산책과 체크아웃을 마치기 어렵거나 비가 오면 산책을 빼고 이동을 앞당깁니다. 지하철 장애가 있으면 택시로 전환합니다.",
+              "pins": [
+                {
+                  "name": "가오슝 그랜드 호텔",
+                  "lat": 22.65494,
+                  "lng": 120.34648
+                },
+                {
+                  "name": "청칭호 풍경구",
+                  "lat": 22.66036,
+                  "lng": 120.3538
+                },
+                {
+                  "name": "가오슝 공항 국제선 터미널",
+                  "lat": 22.57226,
+                  "lng": 120.34046
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "가오슝 공항 교통과 국제선 터미널 안내",
+      "url": "https://www.kia.gov.tw/en/TRANS.html"
+    },
+    {
+      "label": "가오슝 공항 국제선 터미널 개방 시간",
+      "url": "https://www.kia.gov.tw/en/FACNSER.html"
+    },
+    {
+      "label": "국제선 터미널 지도 좌표",
+      "url": "https://www.openstreetmap.org/way/102245161"
+    },
+    {
+      "label": "가오슝 지하철 중앙공원역 첫차",
+      "url": "https://www.krtc.com.tw/eng/Guide/first_and_last_train?KRTCSLLine=R&KRTCStation=R9"
+    },
+    {
+      "label": "가오슝 지하철 운임표",
+      "url": "https://www.krtc.com.tw/eng/Ticket/ticket_more?id=4a269a933f384976bd8bc1125871a20a"
+    },
+    {
+      "label": "구산과 치진 페리 운영사 안내",
+      "url": "https://kcs.kcg.gov.tw/en/Content_List.aspx?n=832C80D391F0764A"
+    },
+    {
+      "label": "가오슝 관광청 페리 소요 시간과 선착장",
+      "url": "https://khh.travel/en/traffic/local-transport/"
+    },
+    {
+      "label": "대만 관광청 치진 안내와 좌표",
+      "url": "https://eng.taiwan.net.tw/m1.aspx?id=a12-00072&sno=0002016"
+    },
+    {
+      "label": "가오슝 관광청 치진 해수욕장 운영과 공사 안내",
+      "url": "https://khh.travel/en/attractions/detail/504/"
+    },
+    {
+      "label": "가오슝 관광청 중앙공원 안내와 지도",
+      "url": "https://khh.travel/zh-tw/attractions/detail/336/"
+    },
+    {
+      "label": "대만 관광청 보얼 예술특구 안내와 좌표",
+      "url": "https://eng.taiwan.net.tw/m1.aspx?id=A12-00330&sNo=0002121"
+    },
+    {
+      "label": "가오슝 관광청 음악센터와 아이허 하구 지도",
+      "url": "https://khh.travel/en/attractions/detail/1180/"
+    },
+    {
+      "label": "대만 관광청 청칭호 지도와 좌표",
+      "url": "https://eng.taiwan.net.tw/m1.aspx?id=627&sNo=0002016"
+    },
+    {
+      "label": "가오슝 관광청 청칭호 개방과 입장 안내",
+      "url": "https://khh.travel/zh-tw/attractions/detail/9/"
+    },
+    {
+      "label": "가오슝 그랜드 호텔 교통과 위치",
+      "url": "https://www.grand-hotel.org/EN/official/about-traffic.aspx?gh=KH"
+    },
+    {
+      "label": "가오슝 그랜드 호텔 지도 좌표",
+      "url": "https://www.openstreetmap.org/way/120683728"
+    },
+    {
+      "label": "가오슝 그랜드 호텔 숙박권 조건 6쪽 13항",
+      "url": "https://grand-hotel.org/FileUpload/Pdf/2026ITF%E6%97%85%E5%B1%95%E5%9C%93%E5%B1%B1%E7%A5%A8%E5%88%B8%E4%BD%BF%E7%94%A8%E8%A6%8F%E7%AF%841002_docx.pdf#page=6"
+    },
+    {
+      "label": "대만 정부 2027년 근무 달력",
+      "url": "https://www.dgpa.gov.tw/en/information?pid=13028&uid=353"
+    },
+    {
+      "label": "중화항공 공식 위탁 수하물 규정",
+      "url": "https://www.china-airlines.com/us/en/prepare-for-the-fly/information/baggage/checked-baggage"
+    },
+    {
+      "label": "치진 선착장 지도 좌표",
+      "url": "https://www.openstreetmap.org/way/255744758"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>가오슝 | 여행 컴포넌트 데모</title>
+  <link rel="stylesheet" href="travel-ui.css">
+  <script defer src="travel-ui.js"></script>
+</head>
+<body data-demo="true">
+  <header class="site-header"><div class="site-header-inner">
+    <a href="index.html">겨울 여행 비교</a><span>컴포넌트 데모</span>
+  </div></header>
+  <main id="top">
+    <nav class="demo-links" aria-label="컴포넌트 상태"><a href="travel-demo.html">기본</a> <a href="?empty">빈 결과</a> <a href="?failure">불러오기 실패</a></nav>
+    <div id="travel-app" hidden></div>
+    <div id="travel-fallback" class="fallback">
+      <p id="travel-error" class="empty" role="status" hidden>비교 화면을 불러오지 못했어요. 아래에서 항공편과 일정을 볼 수 있어요.</p>
+      <h1>가오슝 항구와 치진을 천천히 걷는 겨울 여행</h1><p>금요일과 월요일만 쉬고 토요일과 일요일을 온전히 씁니다. 항구와 섬을 걸어서 둘러보는 안입니다.</p><p>중앙공원역 주변을 비교하되 마지막 날 새벽 택시를 예약할 수 있는 숙소를 우선합니다.</p><p>2027-02-12 인천 12:00 출발, 가오슝 14:15 도착<br>2027-02-15 가오슝 07:05 출발, 인천 10:55 도착</p><p>2인 왕복 1,170,400원. 조회일 2026-12-03 13:12:07 KST. 양방향 첫 위탁 1개 무료 표시. 선택 운임의 허용 중량 미확인.</p><a href="https://www.google.com/travel/flights/search?hl=ko&amp;gl=kr&amp;curr=KRW&amp;tfs=CBwQAhogEgoyMDI3LTAyLTEyKABqBwgBEgNJQ05yBwgBEgNLSEgaIBIKMjAyNy0wMi0xNSgAagcIARIDS0hIcgcIARIDSUNOQAFAAUgBmAEB">같은 날짜 Google 항공편 조회</a><ol><li>가오슝 도착 후 중앙공원역 숙소 권역으로 이동</li><li>구산 선착장에서 배로 치진 이동 후 해안 산책</li><li>항구 주변 산책과 다음 날 새벽 택시 확인</li><li>새벽 택시로 공항 이동. 07:05 출발</li></ol>
+    </div>
+  </main>
+  <footer class="site-footer">2027년 겨울 여행 / 성인 2명 기준</footer>
+</body>
+</html>

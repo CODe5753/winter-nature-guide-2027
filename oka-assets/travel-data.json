@@ -1,0 +1,1029 @@
+{
+  "city": "오키나와",
+  "dates": [
+    {
+      "legacy": "F1",
+      "start": "2027-02-25",
+      "end": "2027-02-28",
+      "leave": [
+        "2027-02-25",
+        "2027-02-26"
+      ],
+      "flight": {
+        "fare": 967048,
+        "out": [
+          "13:20",
+          "15:50"
+        ],
+        "back": [
+          "13:35",
+          "15:55"
+        ],
+        "bag": "가는 편 위탁 유료, 오는 편 포함. 중량과 추가금 미확인.",
+        "url": "https://www.google.com/travel/flights/search?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhogEgoyMDI3LTAyLTI1KABqBwgBEgNJQ05yBwgBEgNPS0EaIBIKMjAyNy0wMi0yOCgAagcIARIDT0tBcgcIARIDSUNOQAFAAUgBmAEB",
+        "seen": "2026-12-03"
+      },
+      "stays": [
+        {
+          "id": "naha",
+          "name": "나하",
+          "legacy": "F1-1",
+          "northNights": 0,
+          "description": "짐을 다시 싸지 않는 대신 해안에서 나하까지 돌아옵니다.",
+          "costs": [
+            {
+              "label": "숙박",
+              "range": [
+                375000,
+                630000
+              ]
+            },
+            {
+              "label": "차량 대여와 보험",
+              "range": [
+                260000,
+                460000
+              ]
+            },
+            {
+              "label": "기름값, 통행료와 주차비",
+              "range": [
+                71786,
+                155695
+              ]
+            },
+            {
+              "label": "두 사람 식사",
+              "range": [
+                220000,
+                380000
+              ]
+            },
+            {
+              "label": "입장료와 체험비",
+              "range": [
+                35000,
+                100000
+              ]
+            },
+            {
+              "label": "위탁수하물 예비비",
+              "range": [
+                0,
+                130000
+              ]
+            }
+          ],
+          "days": [
+            {
+              "date": "2027-02-25",
+              "stops": [
+                0,
+                1
+              ],
+              "legs": [
+                "0-1"
+              ],
+              "notes": "15:50 나하 착륙. 입국과 차량 인수에 90분을 남겨 두고 숙소로 이동합니다.",
+              "google": [
+                "https://www.google.com/maps/dir/?api=1&origin=26.2066,127.6461&destination=26.2133,127.6791&travelmode=driving"
+              ],
+              "localProgram": [
+                {
+                  "time": "18:05 목표",
+                  "title": "차는 나하 숙소에 두고 걸어서 출발",
+                  "text": "착륙 뒤 입국과 렌터카 인수에 90분, 숙소까지 차량 약 15분, 주차와 체크인에 30분을 잡았습니다. 숙소는 아직 정해지지 않아 아래 길찾기는 나하 시내 기준점에서 시작합니다.",
+                  "walk": ""
+                },
+                {
+                  "time": "18:30~19:40 목표",
+                  "title": "마키시 시장에서 저녁",
+                  "text": "오늘은 도자기 골목을 빼고 시장으로 바로 갑니다. 2층에서 식사할 시간을 먼저 확보하세요.",
+                  "walk": "https://www.google.com/maps/dir/?api=1&origin=26.2133%2C127.6791&destination=First+Makishi+Public+Market%2C+Naha&travelmode=walking"
+                },
+                {
+                  "time": "저녁 식사 후",
+                  "title": "국제거리로 돌아 숙소까지",
+                  "text": "쇼핑 대신 거리 분위기만 20~30분 즐기는 선택 코스입니다. 시장 2층 주문은 20:00까지입니다. 입국이 늦어 19:30까지 시장에 닿기 어렵다면 숙소 근처에서 저녁만 먹으세요.",
+                  "walk": "https://www.google.com/maps/dir/?api=1&origin=First+Makishi+Public+Market%2C+Naha&destination=Kokusai+Dori%2C+Naha&travelmode=walking"
+                }
+              ]
+            },
+            {
+              "date": "2027-02-26",
+              "stops": [
+                1,
+                2,
+                1
+              ],
+              "legs": [
+                "1-2",
+                "2-1"
+              ],
+              "notes": "09:00 숙소 출발 목표. 만자모에서 절벽을 바라보며 60분 산책합니다. 점심 1시간과 주차 여유 30분을 별도로 둡니다.",
+              "google": [
+                "https://www.google.com/maps/dir/?api=1&origin=26.2133,127.6791&destination=26.5031,127.8515&travelmode=driving",
+                "https://www.google.com/maps/dir/?api=1&origin=26.5031,127.8515&destination=26.2133,127.6791&travelmode=driving"
+              ],
+              "localProgram": [
+                {
+                  "time": "절벽 산책 뒤",
+                  "title": "만자모에서 해안 전망을 보며 점심",
+                  "text": "방문센터 2층 식당과 바깥 데크에 60~75분을 둡니다. 바람이 세면 절벽에 오래 머무르지 말고 실내 식당에서 쉬세요.",
+                  "walk": ""
+                },
+                {
+                  "time": "오후 선택",
+                  "title": "해안에서 더 쉴지, 숙소로 갈지",
+                  "text": "북부 숙박이면 다음 숙소까지 가는 날이라 따로 전망대를 더 넣지 않았습니다. 나하 연박이면 돌아온 뒤 저녁은 숙소 근처에서 여유 있게 드세요.",
+                  "walk": ""
+                }
+              ]
+            },
+            {
+              "date": "2027-02-27",
+              "stops": [
+                1,
+                4,
+                5,
+                1
+              ],
+              "legs": [
+                "1-4",
+                "4-5",
+                "5-1"
+              ],
+              "notes": "09:00 숙소 출발을 기준으로 잡았습니다. 지도 순서대로 수족관 관람에 2~3시간, 비세 가로수길에 30~60분을 둡니다. 비세는 주민이 사는 마을이니 입구에 차를 두고 걸으세요. 비가 세면 산책을 줄이고 수족관에 더 머무세요.",
+              "google": [
+                "https://www.google.com/maps/dir/?api=1&origin=26.2133,127.6791&destination=26.6955,127.8795&travelmode=driving",
+                "https://www.google.com/maps/dir/?api=1&origin=26.6955,127.8795&destination=26.7034,127.8805&travelmode=driving",
+                "https://www.google.com/maps/dir/?api=1&origin=26.7034,127.8805&destination=26.2133,127.6791&travelmode=driving"
+              ],
+              "localProgram": [
+                {
+                  "time": "공원에서 점심",
+                  "title": "식사와 휴식 60분",
+                  "text": "북문에서 수족관까지 걷는 시간과 주차 시간을 따로 남기세요. 식사는 수족관 방문 전후로 조정해도 됩니다.",
+                  "walk": ""
+                },
+                {
+                  "time": "관람 뒤 선택",
+                  "title": "에메랄드 해변에서 30~45분 걷기",
+                  "text": "수영 일정이 아닙니다. 해변 이용 공지를 확인한 뒤 맑은 날만 걷고, 비가 오거나 나하 복귀가 늦어지면 이 산책을 먼저 빼세요. 비세가 같은 날이면 비세와 해변 중 한 곳만 길게 걷는 편을 추천합니다.",
+                  "walk": "https://www.google.com/maps/dir/?api=1&origin=Okinawa+Churaumi+Aquarium&destination=Emerald+Beach%2C+Motobu&travelmode=walking"
+                }
+              ]
+            },
+            {
+              "date": "2027-02-28",
+              "stops": [
+                1,
+                0
+              ],
+              "legs": [
+                "1-0"
+              ],
+              "notes": "13:35 나하 출발. 차량 반납과 셔틀 시간을 별도로 확보하고 출발 2시간 전 터미널 도착을 목표로 합니다.",
+              "google": [
+                "https://www.google.com/maps/dir/?api=1&origin=26.2133,127.6791&destination=26.2066,127.6461&travelmode=driving"
+              ],
+              "localProgram": [
+                {
+                  "time": "체크아웃 전",
+                  "title": "아침 식사와 짐 정리",
+                  "text": "새 관광지는 넣지 않았습니다. 주유, 차량 반납, 셔틀 대기는 운전 시간과 별도입니다. 렌터카 업체의 반납 장소와 셔틀 첫차를 전날 확인하세요.",
+                  "walk": ""
+                },
+                {
+                  "time": "11:35 목표",
+                  "title": "나하공항 터미널 도착",
+                  "text": "실제 항공 출발 2시간 전을 기준으로 한 목표입니다. 아침 식사가 늦어지면 공항에서 드세요.",
+                  "walk": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "motobu",
+          "name": "모토부",
+          "legacy": "F1-2",
+          "northNights": 1,
+          "description": "북부에서 자고 비세를 가까이서 보는 대신 숙소를 두 번 옮깁니다.",
+          "costs": [
+            {
+              "label": "숙박",
+              "range": [
+                435000,
+                720000
+              ]
+            },
+            {
+              "label": "차량 대여와 보험",
+              "range": [
+                260000,
+                460000
+              ]
+            },
+            {
+              "label": "기름값, 통행료와 주차비",
+              "range": [
+                55064,
+                123180
+              ]
+            },
+            {
+              "label": "두 사람 식사",
+              "range": [
+                220000,
+                380000
+              ]
+            },
+            {
+              "label": "입장료와 체험비",
+              "range": [
+                35000,
+                100000
+              ]
+            },
+            {
+              "label": "위탁수하물 예비비",
+              "range": [
+                0,
+                130000
+              ]
+            }
+          ],
+          "days": [
+            {
+              "date": "2027-02-25",
+              "stops": [
+                0,
+                1
+              ],
+              "legs": [
+                "0-1"
+              ],
+              "notes": "15:50 나하 착륙. 입국과 차량 인수에 90분을 남겨 두고 숙소로 이동합니다.",
+              "google": [
+                "https://www.google.com/maps/dir/?api=1&origin=26.2066,127.6461&destination=26.2133,127.6791&travelmode=driving"
+              ],
+              "localProgram": [
+                {
+                  "time": "18:05 목표",
+                  "title": "차는 나하 숙소에 두고 걸어서 출발",
+                  "text": "착륙 뒤 입국과 렌터카 인수에 90분, 숙소까지 차량 약 15분, 주차와 체크인에 30분을 잡았습니다. 숙소는 아직 정해지지 않아 아래 길찾기는 나하 시내 기준점에서 시작합니다.",
+                  "walk": ""
+                },
+                {
+                  "time": "18:30~19:40 목표",
+                  "title": "마키시 시장에서 저녁",
+                  "text": "오늘은 도자기 골목을 빼고 시장으로 바로 갑니다. 2층에서 식사할 시간을 먼저 확보하세요.",
+                  "walk": "https://www.google.com/maps/dir/?api=1&origin=26.2133%2C127.6791&destination=First+Makishi+Public+Market%2C+Naha&travelmode=walking"
+                },
+                {
+                  "time": "저녁 식사 후",
+                  "title": "국제거리로 돌아 숙소까지",
+                  "text": "쇼핑 대신 거리 분위기만 20~30분 즐기는 선택 코스입니다. 시장 2층 주문은 20:00까지입니다. 입국이 늦어 19:30까지 시장에 닿기 어렵다면 숙소 근처에서 저녁만 먹으세요.",
+                  "walk": "https://www.google.com/maps/dir/?api=1&origin=First+Makishi+Public+Market%2C+Naha&destination=Kokusai+Dori%2C+Naha&travelmode=walking"
+                }
+              ]
+            },
+            {
+              "date": "2027-02-26",
+              "stops": [
+                1,
+                2,
+                3
+              ],
+              "legs": [
+                "1-2",
+                "2-3"
+              ],
+              "notes": "09:00 숙소 출발 목표. 만자모에서 절벽을 바라보며 60분 산책합니다. 점심 1시간과 주차 여유 30분을 별도로 둡니다.",
+              "google": [
+                "https://www.google.com/maps/dir/?api=1&origin=26.2133,127.6791&destination=26.5031,127.8515&travelmode=driving",
+                "https://www.google.com/maps/dir/?api=1&origin=26.5031,127.8515&destination=26.686,127.882&travelmode=driving"
+              ],
+              "localProgram": [
+                {
+                  "time": "절벽 산책 뒤",
+                  "title": "만자모에서 해안 전망을 보며 점심",
+                  "text": "방문센터 2층 식당과 바깥 데크에 60~75분을 둡니다. 바람이 세면 절벽에 오래 머무르지 말고 실내 식당에서 쉬세요.",
+                  "walk": ""
+                },
+                {
+                  "time": "오후 선택",
+                  "title": "해안에서 더 쉴지, 숙소로 갈지",
+                  "text": "북부 숙박이면 다음 숙소까지 가는 날이라 따로 전망대를 더 넣지 않았습니다. 나하 연박이면 돌아온 뒤 저녁은 숙소 근처에서 여유 있게 드세요.",
+                  "walk": ""
+                }
+              ]
+            },
+            {
+              "date": "2027-02-27",
+              "stops": [
+                3,
+                5,
+                4,
+                1
+              ],
+              "legs": [
+                "3-5",
+                "5-4",
+                "4-1"
+              ],
+              "notes": "09:00 숙소 출발을 기준으로 잡았습니다. 지도 순서대로 수족관 관람에 2~3시간, 비세 가로수길에 30~60분을 둡니다. 비세는 주민이 사는 마을이니 입구에 차를 두고 걸으세요. 비가 세면 산책을 줄이고 수족관에 더 머무세요.",
+              "google": [
+                "https://www.google.com/maps/dir/?api=1&origin=26.686,127.882&destination=26.7034,127.8805&travelmode=driving",
+                "https://www.google.com/maps/dir/?api=1&origin=26.7034,127.8805&destination=26.6955,127.8795&travelmode=driving",
+                "https://www.google.com/maps/dir/?api=1&origin=26.6955,127.8795&destination=26.2133,127.6791&travelmode=driving"
+              ],
+              "localProgram": [
+                {
+                  "time": "공원에서 점심",
+                  "title": "식사와 휴식 60분",
+                  "text": "북문에서 수족관까지 걷는 시간과 주차 시간을 따로 남기세요. 식사는 수족관 방문 전후로 조정해도 됩니다.",
+                  "walk": ""
+                },
+                {
+                  "time": "관람 뒤 선택",
+                  "title": "에메랄드 해변에서 30~45분 걷기",
+                  "text": "수영 일정이 아닙니다. 해변 이용 공지를 확인한 뒤 맑은 날만 걷고, 비가 오거나 나하 복귀가 늦어지면 이 산책을 먼저 빼세요. 비세가 같은 날이면 비세와 해변 중 한 곳만 길게 걷는 편을 추천합니다.",
+                  "walk": "https://www.google.com/maps/dir/?api=1&origin=Okinawa+Churaumi+Aquarium&destination=Emerald+Beach%2C+Motobu&travelmode=walking"
+                }
+              ]
+            },
+            {
+              "date": "2027-02-28",
+              "stops": [
+                1,
+                0
+              ],
+              "legs": [
+                "1-0"
+              ],
+              "notes": "13:35 나하 출발. 차량 반납과 셔틀 시간을 별도로 확보하고 출발 2시간 전 터미널 도착을 목표로 합니다.",
+              "google": [
+                "https://www.google.com/maps/dir/?api=1&origin=26.2133,127.6791&destination=26.2066,127.6461&travelmode=driving"
+              ],
+              "localProgram": [
+                {
+                  "time": "체크아웃 전",
+                  "title": "아침 식사와 짐 정리",
+                  "text": "새 관광지는 넣지 않았습니다. 주유, 차량 반납, 셔틀 대기는 운전 시간과 별도입니다. 렌터카 업체의 반납 장소와 셔틀 첫차를 전날 확인하세요.",
+                  "walk": ""
+                },
+                {
+                  "time": "11:35 목표",
+                  "title": "나하공항 터미널 도착",
+                  "text": "실제 항공 출발 2시간 전을 기준으로 한 목표입니다. 아침 식사가 늦어지면 공항에서 드세요.",
+                  "walk": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "legacy": "F2",
+      "start": "2027-01-20",
+      "end": "2027-01-24",
+      "leave": [
+        "2027-01-20",
+        "2027-01-21",
+        "2027-01-22"
+      ],
+      "flight": {
+        "fare": 1011800,
+        "out": [
+          "11:50",
+          "14:25"
+        ],
+        "back": [
+          "12:40",
+          "14:55"
+        ],
+        "bag": "가는 편 위탁 2개 표시. 중량과 귀국편 위탁 조건 미확인.",
+        "url": "https://www.google.com/travel/flights/search?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhogEgoyMDI3LTAxLTIwKABqBwgBEgNJQ05yBwgBEgNPS0EaIBIKMjAyNy0wMS0yNCgAagcIARIDT0tBcgcIARIDSUNOQAFAAUgBmAEB",
+        "seen": "2026-12-03"
+      },
+      "stays": [
+        {
+          "id": "naha",
+          "name": "나하",
+          "legacy": "F2-1",
+          "northNights": 0,
+          "description": "짐을 다시 싸지 않는 대신 해안에서 나하까지 돌아옵니다.",
+          "costs": [
+            {
+              "label": "숙박",
+              "range": [
+                500000,
+                840000
+              ]
+            },
+            {
+              "label": "차량 대여와 보험",
+              "range": [
+                325000,
+                575000
+              ]
+            },
+            {
+              "label": "기름값, 통행료와 주차비",
+              "range": [
+                72074,
+                156255
+              ]
+            },
+            {
+              "label": "두 사람 식사",
+              "range": [
+                275000,
+                475000
+              ]
+            },
+            {
+              "label": "입장료와 체험비",
+              "range": [
+                35000,
+                100000
+              ]
+            },
+            {
+              "label": "위탁수하물 예비비",
+              "range": [
+                0,
+                130000
+              ]
+            }
+          ],
+          "days": [
+            {
+              "date": "2027-01-20",
+              "stops": [
+                0,
+                1
+              ],
+              "legs": [
+                "0-1"
+              ],
+              "notes": "14:25 나하 착륙. 입국과 차량 인수에 90분을 남겨 두고 숙소로 이동합니다.",
+              "google": [
+                "https://www.google.com/maps/dir/?api=1&origin=26.2066,127.6461&destination=26.2133,127.6791&travelmode=driving"
+              ],
+              "localProgram": [
+                {
+                  "time": "16:40 목표",
+                  "title": "차는 나하 숙소에 두고 걸어서 출발",
+                  "text": "착륙 뒤 입국과 렌터카 인수에 90분, 숙소까지 차량 약 15분, 주차와 체크인에 30분을 잡았습니다. 숙소는 아직 정해지지 않아 아래 길찾기는 나하 시내 기준점에서 시작합니다.",
+                  "walk": ""
+                },
+                {
+                  "time": "17:10~17:45 목표",
+                  "title": "쓰보야 도자기 골목 산책",
+                  "text": "숙소에서 걸어가는 데 약 30분을 잡고, 상점에 들어가기보다 도자기 공방이 모인 골목을 한 바퀴 걷습니다. 가게 영업은 보장되지 않습니다.",
+                  "walk": "https://www.google.com/maps/dir/?api=1&origin=26.2133%2C127.6791&destination=Tsuboya+Yachimun+Street%2C+Naha&travelmode=walking"
+                },
+                {
+                  "time": "18:00~19:15 목표",
+                  "title": "마키시 시장에서 저녁",
+                  "text": "골목에서 시장까지 이동 여유 15분. 1층 생선가게를 구경하고 2층 식당에서 저녁을 먹습니다.",
+                  "walk": "https://www.google.com/maps/dir/?api=1&origin=Tsuboya+Yachimun+Street%2C+Naha&destination=First+Makishi+Public+Market%2C+Naha&travelmode=walking"
+                },
+                {
+                  "time": "저녁 식사 후",
+                  "title": "국제거리로 돌아 숙소까지",
+                  "text": "쇼핑 대신 거리 분위기만 20~30분 즐기는 선택 코스입니다. 시장 2층 주문은 20:00까지입니다. 입국이 늦어 19:30까지 시장에 닿기 어렵다면 숙소 근처에서 저녁만 먹으세요.",
+                  "walk": "https://www.google.com/maps/dir/?api=1&origin=First+Makishi+Public+Market%2C+Naha&destination=Kokusai+Dori%2C+Naha&travelmode=walking"
+                }
+              ]
+            },
+            {
+              "date": "2027-01-21",
+              "stops": [
+                1,
+                2,
+                1
+              ],
+              "legs": [
+                "1-2",
+                "2-1"
+              ],
+              "notes": "09:00 숙소 출발 목표. 만자모에서 절벽을 바라보며 60분 산책합니다. 점심 1시간과 주차 여유 30분을 별도로 둡니다.",
+              "google": [
+                "https://www.google.com/maps/dir/?api=1&origin=26.2133,127.6791&destination=26.5031,127.8515&travelmode=driving",
+                "https://www.google.com/maps/dir/?api=1&origin=26.5031,127.8515&destination=26.2133,127.6791&travelmode=driving"
+              ],
+              "localProgram": [
+                {
+                  "time": "절벽 산책 뒤",
+                  "title": "만자모에서 해안 전망을 보며 점심",
+                  "text": "방문센터 2층 식당과 바깥 데크에 60~75분을 둡니다. 바람이 세면 절벽에 오래 머무르지 말고 실내 식당에서 쉬세요.",
+                  "walk": ""
+                },
+                {
+                  "time": "오후 선택",
+                  "title": "해안에서 더 쉴지, 숙소로 갈지",
+                  "text": "북부 숙박이면 다음 숙소까지 가는 날이라 따로 전망대를 더 넣지 않았습니다. 나하 연박이면 돌아온 뒤 저녁은 숙소 근처에서 여유 있게 드세요.",
+                  "walk": ""
+                }
+              ]
+            },
+            {
+              "date": "2027-01-22",
+              "stops": [
+                1,
+                4,
+                5,
+                1
+              ],
+              "legs": [
+                "1-4",
+                "4-5",
+                "5-1"
+              ],
+              "notes": "09:00 숙소 출발을 기준으로 잡았습니다. 지도 순서대로 수족관 관람에 2~3시간, 비세 가로수길에 30~60분을 둡니다. 비세는 주민이 사는 마을이니 입구에 차를 두고 걸으세요. 비가 세면 산책을 줄이고 수족관에 더 머무세요.",
+              "google": [
+                "https://www.google.com/maps/dir/?api=1&origin=26.2133,127.6791&destination=26.6955,127.8795&travelmode=driving",
+                "https://www.google.com/maps/dir/?api=1&origin=26.6955,127.8795&destination=26.7034,127.8805&travelmode=driving",
+                "https://www.google.com/maps/dir/?api=1&origin=26.7034,127.8805&destination=26.2133,127.6791&travelmode=driving"
+              ],
+              "localProgram": [
+                {
+                  "time": "공원에서 점심",
+                  "title": "식사와 휴식 60분",
+                  "text": "북문에서 수족관까지 걷는 시간과 주차 시간을 따로 남기세요. 식사는 수족관 방문 전후로 조정해도 됩니다.",
+                  "walk": ""
+                },
+                {
+                  "time": "관람 뒤 선택",
+                  "title": "에메랄드 해변에서 30~45분 걷기",
+                  "text": "수영 일정이 아닙니다. 해변 이용 공지를 확인한 뒤 맑은 날만 걷고, 비가 오거나 나하 복귀가 늦어지면 이 산책을 먼저 빼세요. 비세가 같은 날이면 비세와 해변 중 한 곳만 길게 걷는 편을 추천합니다.",
+                  "walk": "https://www.google.com/maps/dir/?api=1&origin=Okinawa+Churaumi+Aquarium&destination=Emerald+Beach%2C+Motobu&travelmode=walking"
+                }
+              ]
+            },
+            {
+              "date": "2027-01-23",
+              "stops": [
+                1,
+                6,
+                1
+              ],
+              "legs": [
+                "1-6",
+                "6-1"
+              ],
+              "notes": "09:00 숙소 출발을 기준으로 잡았습니다. 오늘은 북부로 다시 가지 않고 나하에 머뭅니다. 후쿠슈엔의 연못과 정자를 1시간 정도 걸은 뒤 근처에서 점심을 드세요. 숙소가 가까우면 차를 두고 가도 좋습니다. 지도는 차량 이동 기준입니다.",
+              "google": [
+                "https://www.google.com/maps/dir/?api=1&origin=26.2133,127.6791&destination=26.21797,127.67594&travelmode=driving",
+                "https://www.google.com/maps/dir/?api=1&origin=26.21797,127.67594&destination=26.2133,127.6791&travelmode=driving"
+              ],
+              "localProgram": [
+                {
+                  "time": "정원 관람 후",
+                  "title": "나미노우에 해변까지 산책",
+                  "text": "후쿠슈엔에서 해안 쪽으로 걸어 절벽 위 신사와 해변을 봅니다. 이동과 산책을 합쳐 약 60~90분을 남기고 나하에서 점심을 드세요. 바람이 세면 해변을 빼고 정원과 점심까지만 즐기세요.",
+                  "walk": "https://www.google.com/maps/dir/?api=1&origin=Fukushuen+Garden+Naha&destination=Naminoue+Beach+Naha&travelmode=walking"
+                }
+              ]
+            },
+            {
+              "date": "2027-01-24",
+              "stops": [
+                1,
+                0
+              ],
+              "legs": [
+                "1-0"
+              ],
+              "notes": "12:40 나하 출발. 차량 반납과 셔틀 시간을 별도로 확보하고 출발 2시간 전 터미널 도착을 목표로 합니다.",
+              "google": [
+                "https://www.google.com/maps/dir/?api=1&origin=26.2133,127.6791&destination=26.2066,127.6461&travelmode=driving"
+              ],
+              "localProgram": [
+                {
+                  "time": "체크아웃 전",
+                  "title": "아침 식사와 짐 정리",
+                  "text": "새 관광지는 넣지 않았습니다. 주유, 차량 반납, 셔틀 대기는 운전 시간과 별도입니다. 렌터카 업체의 반납 장소와 셔틀 첫차를 전날 확인하세요.",
+                  "walk": ""
+                },
+                {
+                  "time": "10:40 목표",
+                  "title": "나하공항 터미널 도착",
+                  "text": "실제 항공 출발 2시간 전을 기준으로 한 목표입니다. 아침 식사가 늦어지면 공항에서 드세요.",
+                  "walk": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "motobu",
+          "name": "모토부",
+          "legacy": "F2-2",
+          "northNights": 2,
+          "description": "북부에서 자고 비세를 가까이서 보는 대신 숙소를 두 번 옮깁니다.",
+          "costs": [
+            {
+              "label": "숙박",
+              "range": [
+                580000,
+                960000
+              ]
+            },
+            {
+              "label": "차량 대여와 보험",
+              "range": [
+                325000,
+                575000
+              ]
+            },
+            {
+              "label": "기름값, 통행료와 주차비",
+              "range": [
+                55586,
+                124195
+              ]
+            },
+            {
+              "label": "두 사람 식사",
+              "range": [
+                275000,
+                475000
+              ]
+            },
+            {
+              "label": "입장료와 체험비",
+              "range": [
+                35000,
+                100000
+              ]
+            },
+            {
+              "label": "위탁수하물 예비비",
+              "range": [
+                0,
+                130000
+              ]
+            }
+          ],
+          "days": [
+            {
+              "date": "2027-01-20",
+              "stops": [
+                0,
+                1
+              ],
+              "legs": [
+                "0-1"
+              ],
+              "notes": "14:25 나하 착륙. 입국과 차량 인수에 90분을 남겨 두고 숙소로 이동합니다.",
+              "google": [
+                "https://www.google.com/maps/dir/?api=1&origin=26.2066,127.6461&destination=26.2133,127.6791&travelmode=driving"
+              ],
+              "localProgram": [
+                {
+                  "time": "16:40 목표",
+                  "title": "차는 나하 숙소에 두고 걸어서 출발",
+                  "text": "착륙 뒤 입국과 렌터카 인수에 90분, 숙소까지 차량 약 15분, 주차와 체크인에 30분을 잡았습니다. 숙소는 아직 정해지지 않아 아래 길찾기는 나하 시내 기준점에서 시작합니다.",
+                  "walk": ""
+                },
+                {
+                  "time": "17:10~17:45 목표",
+                  "title": "쓰보야 도자기 골목 산책",
+                  "text": "숙소에서 걸어가는 데 약 30분을 잡고, 상점에 들어가기보다 도자기 공방이 모인 골목을 한 바퀴 걷습니다. 가게 영업은 보장되지 않습니다.",
+                  "walk": "https://www.google.com/maps/dir/?api=1&origin=26.2133%2C127.6791&destination=Tsuboya+Yachimun+Street%2C+Naha&travelmode=walking"
+                },
+                {
+                  "time": "18:00~19:15 목표",
+                  "title": "마키시 시장에서 저녁",
+                  "text": "골목에서 시장까지 이동 여유 15분. 1층 생선가게를 구경하고 2층 식당에서 저녁을 먹습니다.",
+                  "walk": "https://www.google.com/maps/dir/?api=1&origin=Tsuboya+Yachimun+Street%2C+Naha&destination=First+Makishi+Public+Market%2C+Naha&travelmode=walking"
+                },
+                {
+                  "time": "저녁 식사 후",
+                  "title": "국제거리로 돌아 숙소까지",
+                  "text": "쇼핑 대신 거리 분위기만 20~30분 즐기는 선택 코스입니다. 시장 2층 주문은 20:00까지입니다. 입국이 늦어 19:30까지 시장에 닿기 어렵다면 숙소 근처에서 저녁만 먹으세요.",
+                  "walk": "https://www.google.com/maps/dir/?api=1&origin=First+Makishi+Public+Market%2C+Naha&destination=Kokusai+Dori%2C+Naha&travelmode=walking"
+                }
+              ]
+            },
+            {
+              "date": "2027-01-21",
+              "stops": [
+                1,
+                2,
+                3
+              ],
+              "legs": [
+                "1-2",
+                "2-3"
+              ],
+              "notes": "09:00 숙소 출발 목표. 만자모에서 절벽을 바라보며 60분 산책합니다. 점심 1시간과 주차 여유 30분을 별도로 둡니다.",
+              "google": [
+                "https://www.google.com/maps/dir/?api=1&origin=26.2133,127.6791&destination=26.5031,127.8515&travelmode=driving",
+                "https://www.google.com/maps/dir/?api=1&origin=26.5031,127.8515&destination=26.686,127.882&travelmode=driving"
+              ],
+              "localProgram": [
+                {
+                  "time": "절벽 산책 뒤",
+                  "title": "만자모에서 해안 전망을 보며 점심",
+                  "text": "방문센터 2층 식당과 바깥 데크에 60~75분을 둡니다. 바람이 세면 절벽에 오래 머무르지 말고 실내 식당에서 쉬세요.",
+                  "walk": ""
+                },
+                {
+                  "time": "오후 선택",
+                  "title": "해안에서 더 쉴지, 숙소로 갈지",
+                  "text": "북부 숙박이면 다음 숙소까지 가는 날이라 따로 전망대를 더 넣지 않았습니다. 나하 연박이면 돌아온 뒤 저녁은 숙소 근처에서 여유 있게 드세요.",
+                  "walk": ""
+                }
+              ]
+            },
+            {
+              "date": "2027-01-22",
+              "stops": [
+                3,
+                5,
+                3
+              ],
+              "legs": [
+                "3-5",
+                "5-3"
+              ],
+              "notes": "09:00 숙소 출발 목표. 비세에서는 가로수길을 60분 정도 걷습니다. 점심 1시간과 주차 여유 30분을 별도로 둡니다.",
+              "google": [
+                "https://www.google.com/maps/dir/?api=1&origin=26.686,127.882&destination=26.7034,127.8805&travelmode=driving",
+                "https://www.google.com/maps/dir/?api=1&origin=26.7034,127.8805&destination=26.686,127.882&travelmode=driving"
+              ],
+              "localProgram": [
+                {
+                  "time": "오전 산책 뒤",
+                  "title": "비세 해변 쪽으로 걸어 점심",
+                  "text": "가로수길 입구로 바로 돌아가는 대신 날씨가 좋으면 해변까지 둘러봅니다. 점심 60분, 바닷가 휴식 30분을 잡으세요. 다음 날에 수족관을 보기 때문에 오늘 미리 들르지 않습니다.",
+                  "walk": "https://www.google.com/maps/dir/?api=1&origin=Bise+Fukugi+Tree+Road&destination=Emerald+Beach%2C+Motobu&travelmode=walking"
+                }
+              ]
+            },
+            {
+              "date": "2027-01-23",
+              "stops": [
+                3,
+                4,
+                1
+              ],
+              "legs": [
+                "3-4",
+                "4-1"
+              ],
+              "notes": "09:00 숙소 출발 목표. 해양박공원과 수족관 관람에 2~3시간을 둡니다. 점심 1시간과 주차 여유 30분을 별도로 둡니다.",
+              "google": [
+                "https://www.google.com/maps/dir/?api=1&origin=26.686,127.882&destination=26.6955,127.8795&travelmode=driving",
+                "https://www.google.com/maps/dir/?api=1&origin=26.6955,127.8795&destination=26.2133,127.6791&travelmode=driving"
+              ],
+              "localProgram": [
+                {
+                  "time": "공원에서 점심",
+                  "title": "식사와 휴식 60분",
+                  "text": "북문에서 수족관까지 걷는 시간과 주차 시간을 따로 남기세요. 식사는 수족관 방문 전후로 조정해도 됩니다.",
+                  "walk": ""
+                },
+                {
+                  "time": "관람 뒤 선택",
+                  "title": "에메랄드 해변에서 30~45분 걷기",
+                  "text": "수영 일정이 아닙니다. 해변 이용 공지를 확인한 뒤 맑은 날만 걷고, 비가 오거나 나하 복귀가 늦어지면 이 산책을 먼저 빼세요. 비세가 같은 날이면 비세와 해변 중 한 곳만 길게 걷는 편을 추천합니다.",
+                  "walk": "https://www.google.com/maps/dir/?api=1&origin=Okinawa+Churaumi+Aquarium&destination=Emerald+Beach%2C+Motobu&travelmode=walking"
+                }
+              ]
+            },
+            {
+              "date": "2027-01-24",
+              "stops": [
+                1,
+                0
+              ],
+              "legs": [
+                "1-0"
+              ],
+              "notes": "12:40 나하 출발. 차량 반납과 셔틀 시간을 별도로 확보하고 출발 2시간 전 터미널 도착을 목표로 합니다.",
+              "google": [
+                "https://www.google.com/maps/dir/?api=1&origin=26.2133,127.6791&destination=26.2066,127.6461&travelmode=driving"
+              ],
+              "localProgram": [
+                {
+                  "time": "체크아웃 전",
+                  "title": "아침 식사와 짐 정리",
+                  "text": "새 관광지는 넣지 않았습니다. 주유, 차량 반납, 셔틀 대기는 운전 시간과 별도입니다. 렌터카 업체의 반납 장소와 셔틀 첫차를 전날 확인하세요.",
+                  "walk": ""
+                },
+                {
+                  "time": "10:40 목표",
+                  "title": "나하공항 터미널 도착",
+                  "text": "실제 항공 출발 2시간 전을 기준으로 한 목표입니다. 아침 식사가 늦어지면 공항에서 드세요.",
+                  "walk": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "stops": [
+    [
+      "나하공항",
+      26.2066,
+      127.6461
+    ],
+    [
+      "나하 시내 숙소 권역",
+      26.2133,
+      127.6791
+    ],
+    [
+      "만자모 방문센터",
+      26.5031,
+      127.8515
+    ],
+    [
+      "모토부 숙소 권역",
+      26.686,
+      127.882
+    ],
+    [
+      "해양박공원 북문 권역",
+      26.6955,
+      127.8795
+    ],
+    [
+      "비세 후쿠기 가로수길 입구 권역",
+      26.7034,
+      127.8805
+    ],
+    [
+      "후쿠슈엔 정원 주변",
+      26.21797,
+      127.67594
+    ]
+  ],
+  "stopLabels": [
+    "나하공항",
+    "나하 숙소",
+    "만자모",
+    "모토부 숙소",
+    "해양박공원",
+    "비세 가로수길",
+    "후쿠슈엔 정원"
+  ],
+  "legs": {
+    "0-1": {
+      "km": 6.0,
+      "min": 15,
+      "source": "https://routing.openstreetmap.de/routed-car/route/v1/driving/127.6461,26.2066;127.6791,26.2133?overview=full&geometries=geojson"
+    },
+    "1-2": {
+      "km": 46.3,
+      "min": 53,
+      "source": "https://routing.openstreetmap.de/routed-car/route/v1/driving/127.6791,26.2133;127.8515,26.5031?overview=full&geometries=geojson"
+    },
+    "2-1": {
+      "km": 46.4,
+      "min": 54,
+      "source": "https://routing.openstreetmap.de/routed-car/route/v1/driving/127.8515,26.5031;127.6791,26.2133?overview=full&geometries=geojson"
+    },
+    "1-4": {
+      "km": 90.5,
+      "min": 108,
+      "source": "https://routing.openstreetmap.de/routed-car/route/v1/driving/127.6791,26.2133;127.8795,26.6955?overview=full&geometries=geojson"
+    },
+    "4-5": {
+      "km": 1.0,
+      "min": 3,
+      "source": "https://routing.openstreetmap.de/routed-car/route/v1/driving/127.8795,26.6955;127.8805,26.7034?overview=full&geometries=geojson"
+    },
+    "5-1": {
+      "km": 91.5,
+      "min": 110,
+      "source": "https://routing.openstreetmap.de/routed-car/route/v1/driving/127.8805,26.7034;127.6791,26.2133?overview=full&geometries=geojson"
+    },
+    "1-0": {
+      "km": 6.0,
+      "min": 15,
+      "source": "https://routing.openstreetmap.de/routed-car/route/v1/driving/127.6791,26.2133;127.6461,26.2066?overview=full&geometries=geojson"
+    },
+    "2-3": {
+      "km": 42.5,
+      "min": 64,
+      "source": "https://routing.openstreetmap.de/routed-car/route/v1/driving/127.8515,26.5031;127.882,26.686?overview=full&geometries=geojson"
+    },
+    "3-5": {
+      "km": 2.4,
+      "min": 6,
+      "source": "https://routing.openstreetmap.de/routed-car/route/v1/driving/127.882,26.686;127.8805,26.7034?overview=full&geometries=geojson"
+    },
+    "5-4": {
+      "km": 1.0,
+      "min": 3,
+      "source": "https://routing.openstreetmap.de/routed-car/route/v1/driving/127.8805,26.7034;127.8795,26.6955?overview=full&geometries=geojson"
+    },
+    "4-1": {
+      "km": 90.6,
+      "min": 108,
+      "source": "https://routing.openstreetmap.de/routed-car/route/v1/driving/127.8795,26.6955;127.6791,26.2133?overview=full&geometries=geojson"
+    },
+    "1-5": {
+      "km": 91.3,
+      "min": 110,
+      "source": "https://routing.openstreetmap.de/routed-car/route/v1/driving/127.6791,26.2133;127.8805,26.7034?overview=full&geometries=geojson"
+    },
+    "5-3": {
+      "km": 2.4,
+      "min": 6,
+      "source": "https://routing.openstreetmap.de/routed-car/route/v1/driving/127.8805,26.7034;127.882,26.686?overview=full&geometries=geojson"
+    },
+    "3-4": {
+      "km": 1.5,
+      "min": 4,
+      "source": "https://routing.openstreetmap.de/routed-car/route/v1/driving/127.882,26.686;127.8795,26.6955?overview=full&geometries=geojson"
+    },
+    "1-6": {
+      "km": 0.8,
+      "min": 2,
+      "source": "https://routing.openstreetmap.de/routed-car/route/v1/driving/127.6791,26.2133;127.67594,26.21797?overview=full&geometries=geojson"
+    },
+    "6-1": {
+      "km": 0.8,
+      "min": 2,
+      "source": "https://routing.openstreetmap.de/routed-car/route/v1/driving/127.67594,26.21797;127.6791,26.2133?overview=full&geometries=geojson"
+    }
+  },
+  "research": [
+    "츄라우미 수족관과 비세 가로수길은 차로 몇 분 거리입니다. 나하에서 출발한다면 두 곳을 하루에 보는 편이 북부를 두 번 왕복하는 것보다 낫습니다. 모토부에서 이틀 묵는 안은 반대로 두 곳을 나눴습니다. 먼 길을 다시 운전하지 않고도 비세에서 조용한 아침을 보낼 수 있기 때문입니다.",
+    "나하에서 4박 하는 안은 토요일을 후쿠슈엔 정원에 남겼습니다. 수요일에 쉬는 정원이어서 도착 당일보다 이 날이 알맞습니다. 코우리섬도 검토했지만, 3박 일정에는 다리를 더 건너기보다 비세에서 걸을 시간을 남겼습니다."
+  ],
+  "sources": [
+    {
+      "label": "오키나와 라보 아침 산책기",
+      "url": "https://www.okinawa-labo.com/en/Morning-activity-68902"
+    },
+    {
+      "label": "현지 렌터카의 북부 이틀 코스",
+      "url": "https://u-mui.com/en/north-2days-churaumi-kouri-en/"
+    },
+    {
+      "label": "JeePe 북부 당일 코스",
+      "url": "https://www.jeepe.jp/en/articles/churaumi-northern-okinawa-course-2137"
+    },
+    {
+      "label": "해양박공원 공식 안내도",
+      "url": "https://oki-park.jp/sp/userfiles/files/oep_amphlet_en.pdf"
+    },
+    {
+      "label": "후쿠슈엔 공식 운영 안내",
+      "url": "https://www.fksn-okinawa.jp/about/"
+    },
+    {
+      "label": "수족관 공식 접근 안내",
+      "url": "https://churaumi.okinawa/en/guide/access/"
+    },
+    {
+      "label": "저장된 Google 지도 참고 이미지",
+      "url": "maps/oka-0.png"
+    },
+    {
+      "label": "나하 시내 공식 산책 코스",
+      "url": "https://www.naha-navi.or.jp/en/course/stroll-through-the-heart-of-naha/"
+    },
+    {
+      "label": "나하 도착일 여행기와 단축 코스",
+      "url": "https://thejapanode.com/guides/naha-one-day-itinerary"
+    },
+    {
+      "label": "공항에서 시내까지, 첫날 동선 비교",
+      "url": "https://todolist-japan.com/en/naha-airport-to-kokusai-dori/"
+    },
+    {
+      "label": "마키시 시장 식당 주문 마감",
+      "url": "https://www.makishi-public-market.jp/about/guide/"
+    },
+    {
+      "label": "만자모 방문센터와 식당",
+      "url": "https://goto-onna.com/facility/manzamo/"
+    },
+    {
+      "label": "에메랄드 해변과 해안 산책로",
+      "url": "https://oki-park.jp/sp/kaiyohaku/inst/75"
+    },
+    {
+      "label": "해양박공원 운영 공지",
+      "url": "https://oki-park.jp/sp/kaiyohaku/en/info/31"
+    },
+    {
+      "label": "나하 해안과 후쿠슈엔 도보 코스",
+      "url": "https://www.okinawa.com/plan/cruise-port-guide/"
+    }
+  ]
+}

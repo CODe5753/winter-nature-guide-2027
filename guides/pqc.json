@@ -1,0 +1,1220 @@
+{
+  "city": "푸꾸옥",
+  "country": "베트남",
+  "intro": "즈엉동 항구와 롱비치가 있는 서쪽을 숙박 거점으로 두고, 사오 해변은 낮에 한 번 다녀오는 일정입니다. 성인 2명 기준으로 인천 출발, 실제 현지 숙박 3~4박, 한국 귀국일까지 연차 최대 3일, 공동 위탁 짐 15kg 한 개와 총 400만 원 미만을 목표로 비교합니다.",
+  "recommendation": "1월 7일 후보부터 확인하세요. 7일에 체크인하고 인천에 11일 월요일까지 도착하면 연차 3일 이내입니다. 1월 2일 후보는 6일 당일 인천에 도착하는 편을 찾을 때 살펴볼 만합니다. 두 후보 모두 예약 조건 충족 여부는 미확인입니다. 두 사람의 결제 직전 왕복 항공료에 15kg 한 개를 양방향으로 적용한 금액, 객실과 세금, 차량, 식사, 체험료를 더해 400만 원 미만인지 확인하세요. 육상에서만 보내도 일정이 성립하도록 배편은 넣지 않았습니다.",
+  "dates": [
+    {
+      "id": "jan07",
+      "label": "잠정 / 1월 7일(목) 출국 / 10일(일) 현지 출발",
+      "nights": 3,
+      "leave": null,
+      "fullDays": 2,
+      "fare": "성인 2인 왕복 목록 표시가 1,127,726원 / 위탁 수하물과 결제액 미확인",
+      "flight": "인천 출발과 푸꾸옥 현지 출발 날짜만 조회했습니다. 선택된 양방향 편명, 시각과 한국 도착 날짜는 확인되지 않았습니다. 한국은 푸꾸옥보다 2시간 빠릅니다. 심야 출발편은 항공권에 적힌 현지 날짜와 공항에 도착해야 할 전날 밤을 구분합니다.",
+      "evidence": "2026년 12월 3일 14:37:38 한국 시각, 구글 항공편에서 가는 편 선택 전 출발 목록의 왕복 표시가를 기록했습니다. 오는 편과 판매처는 확인되지 않았습니다. 1월 10일 인천 도착이면 목, 금 2일, 11일(월) 도착이면 3일입니다. 7일에 현지에서 자야 3박이 됩니다. 숙박과 온전한 날 수는 첫날 현지 도착과 마지막 날 현지 출발을 전제로 한 계획값입니다.",
+      "source": "https://www.google.com/travel/flights/search?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhogEgoyMDI3LTAxLTA3KABqBwgBEgNJQ05yBwgBEgNQUUMaIBIKMjAyNy0wMS0xMCgAagcIARIDUFFDcgcIARIDSUNOQAFAAUgBmAEB",
+      "stays": [
+        {
+          "id": "town",
+          "name": "즈엉동 도보 중심 / 씨셸스 호텔 예시",
+          "cost": "성인 2인 객실 3박 견적 미확인. 호텔 영문 홈페이지의 날짜 미지정 특가 시작가 302만 4천 동을 매일 적용하면 객실만 9,072,000동입니다. 해당 날짜 적용과 세금 포함 여부는 확인이 필요합니다. 공식 객실 안내는 2인 조식과 공항 셔틀을 포함합니다.",
+          "transport": "공항 편도 차량은 대기 제외 약 25~35분. 호텔 셔틀을 미리 요청하고, 시간대가 맞지 않으면 택시를 예약합니다. 베트남항공 안내의 시내행 편도 18만~22만 동을 기준으로 왕복 약 36만~44만 동을 따로 잡습니다. 사오 해변은 왕복 택시 별도 견적입니다.",
+          "moves": 0,
+          "tradeoff": "강변과 식당을 걸어서 다니기 쉽습니다. 해변에 오래 머무르려면 남쪽으로 왕복해야 하고 중심가 객실은 거리 소음이 있을 수 있습니다.",
+          "days": [
+            {
+              "title": "푸꾸옥 도착과 체크인",
+              "date": "2027-01-07",
+              "target": "입국 수속과 객실 확보",
+              "first": "수하물을 찾은 뒤 공항 도착층에서 차량 탑승",
+              "legs": [
+                {
+                  "from": "푸꾸옥 국제공항",
+                  "to": "즈엉동 씨셸스 호텔",
+                  "mode": "예약 차량 또는 택시",
+                  "time": "약 25~35분, 대기 제외",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=Phu+Quoc+International+Airport+Terminal&destination=Seashells+Phu+Quoc+Hotel+%26+Spa&travelmode=driving"
+                }
+              ],
+              "timeline": [
+                {
+                  "time": "도착 직후",
+                  "title": "입국, 짐 찾기",
+                  "note": "예약 차량 승차 위치를 확인하고, 지연 시 새 도착 예정 시각을 숙소에 알립니다."
+                },
+                {
+                  "time": "숙소 도착 후",
+                  "title": "체크인 또는 짐 맡기기",
+                  "note": "객실이 준비되기 전이면 짐을 맡기고 이동 차량과 체크아웃 시간을 알아둡니다."
+                },
+                {
+                  "time": "체크인 뒤",
+                  "title": "가벼운 저녁과 산책",
+                  "note": "호텔 식당이나 입구 가까운 식당에서 국수나 밥을 먹고, 밝을 때만 숙소 앞 바닷가를 걷습니다."
+                }
+              ],
+              "alternative": "현지 17시 이후에 숙소에 도착하거나 비가 세면 저녁과 체크인만 합니다. 푸꾸옥 도착이 자정을 넘으면 예약 객실을 유지할지 숙소와 확인하고 실제 숙박일을 다시 셉니다.",
+              "pins": [
+                {
+                  "name": "푸꾸옥 국제공항",
+                  "lat": 10.1698,
+                  "lng": 103.993
+                },
+                {
+                  "name": "즈엉동 씨셸스 호텔",
+                  "lat": 10.215222,
+                  "lng": 103.958167
+                }
+              ]
+            },
+            {
+              "title": "딘꺼우 사당과 즈엉동 강변",
+              "date": "2027-01-08",
+              "target": "항구 산책과 현지식",
+              "first": "09:00 숙소에서 딘꺼우 사당으로",
+              "legs": [
+                {
+                  "from": "즈엉동 씨셸스 호텔",
+                  "to": "딘꺼우 사당",
+                  "mode": "도보",
+                  "time": "약 5~10분",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=Seashells+Phu+Quoc+Hotel+%26+Spa&destination=Dinh+Cau+Temple%2C+Phu+Quoc&travelmode=walking"
+                },
+                {
+                  "from": "딘꺼우 사당",
+                  "to": "박당 거리 강변",
+                  "mode": "도보",
+                  "time": "약 10분",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=Dinh+Cau+Temple%2C+Phu+Quoc&destination=6+Bach+Dang%2C+Duong+Dong%2C+Phu+Quoc&travelmode=walking"
+                },
+                {
+                  "from": "박당 거리 강변",
+                  "to": "즈엉동 씨셸스 호텔",
+                  "mode": "도보",
+                  "time": "약 5~10분",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=6+Bach+Dang%2C+Duong+Dong%2C+Phu+Quoc&destination=Seashells+Phu+Quoc+Hotel+%26+Spa&travelmode=walking"
+                }
+              ],
+              "timeline": [
+                {
+                  "time": "08:00",
+                  "title": "숙소 조식",
+                  "note": "물을 챙기고 해안 바람과 비 예보를 살핍니다."
+                },
+                {
+                  "time": "09:00",
+                  "title": "딘꺼우 사당과 하구",
+                  "note": "사당 앞에서 어선을 보고, 바위 쪽은 파도가 닿으면 피합니다."
+                },
+                {
+                  "time": "10:30",
+                  "title": "박당 거리와 강변",
+                  "note": "강변을 천천히 걷고 카페에서 쉽니다. 노점 운영은 당일 확인합니다."
+                },
+                {
+                  "time": "12:00",
+                  "title": "즈엉동에서 점심",
+                  "note": "강변 인근 영업 중인 식당에서 푸꾸옥식 해산물 국수나 밥을 먹습니다."
+                },
+                {
+                  "time": "14:00",
+                  "title": "숙소 복귀",
+                  "note": "낮 더위를 피해 쉬고 해변은 바람이 잦아들 때 짧게 걷습니다."
+                },
+                {
+                  "time": "18:00",
+                  "title": "숙소 인근 저녁",
+                  "note": "해산물은 주문 전에 단위와 가격을 확인합니다."
+                }
+              ],
+              "alternative": "정오까지 출발하기 어렵거나 천둥이 치면 사당과 강변 산책을 접고 숙소 식당에서 점심을 먹습니다.",
+              "pins": [
+                {
+                  "name": "즈엉동 씨셸스 호텔",
+                  "lat": 10.215222,
+                  "lng": 103.958167
+                },
+                {
+                  "name": "딘꺼우 사당",
+                  "lat": 10.2172,
+                  "lng": 103.9564
+                },
+                {
+                  "name": "박당 거리 강변",
+                  "lat": 10.2163,
+                  "lng": 103.96058
+                }
+              ]
+            },
+            {
+              "title": "남쪽 사오 해변",
+              "date": "2027-01-09",
+              "target": "사오 해변 한 곳에서 반나절",
+              "first": "08:30 숙소에서 사오 해변으로",
+              "legs": [
+                {
+                  "from": "즈엉동 씨셸스 호텔",
+                  "to": "사오 해변",
+                  "mode": "택시",
+                  "time": "약 40~60분 계획 여유, 당일 확인",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=Seashells+Phu+Quoc+Hotel+%26+Spa&destination=10.0572576%2C104.0363948&travelmode=driving"
+                },
+                {
+                  "from": "사오 해변",
+                  "to": "즈엉동 씨셸스 호텔",
+                  "mode": "택시",
+                  "time": "약 40~60분 계획 여유, 당일 확인",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=10.0572576%2C104.0363948&destination=Seashells+Phu+Quoc+Hotel+%26+Spa&travelmode=driving"
+                }
+              ],
+              "timeline": [
+                {
+                  "time": "07:30",
+                  "title": "조식과 바다 상태 확인",
+                  "note": "숙소에 바람과 파도 상황을 묻고 왕복 차량 또는 귀환 차량 호출 방법을 확인합니다."
+                },
+                {
+                  "time": "08:30",
+                  "title": "사오 해변으로 이동",
+                  "note": "내릴 때 기사와 귀환 시각과 만날 지점을 맞춥니다."
+                },
+                {
+                  "time": "도착 후",
+                  "title": "모래사장 걷기",
+                  "note": "그늘과 물을 확보하고 입수는 현장 안내가 허용할 때만 짧게 합니다."
+                },
+                {
+                  "time": "11:30",
+                  "title": "해변 근처 점심",
+                  "note": "영업 중인 식당에서 국수나 볶음밥을 먹고, 식당이 닫혔으면 숙소 쪽에서 먹습니다."
+                },
+                {
+                  "time": "13:30",
+                  "title": "숙소로 복귀",
+                  "note": "오후는 샤워와 휴식에 쓰고 저녁은 숙소 주변에서 먹습니다."
+                }
+              ],
+              "alternative": "10:30까지 출발하지 못하거나 강풍, 낙뢰가 예상되면 남쪽 이동을 빼고 숙소 근처 식사와 실내 휴식으로 바꿉니다.",
+              "pins": [
+                {
+                  "name": "즈엉동 씨셸스 호텔",
+                  "lat": 10.215222,
+                  "lng": 103.958167
+                },
+                {
+                  "name": "사오 해변",
+                  "lat": 10.0572576,
+                  "lng": 104.0363948
+                }
+              ]
+            },
+            {
+              "title": "체크아웃과 인천 귀국",
+              "date": "2027-01-10",
+              "target": "현지 출발 3시간 전 공항 도착",
+              "first": "현지 출발 4시간 전을 기준으로 예약 차량 탑승",
+              "legs": [
+                {
+                  "from": "즈엉동 씨셸스 호텔",
+                  "to": "푸꾸옥 국제공항",
+                  "mode": "예약 차량 또는 택시",
+                  "time": "약 25~35분, 대기 제외",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=Seashells+Phu+Quoc+Hotel+%26+Spa&destination=Phu+Quoc+International+Airport+Terminal&travelmode=driving"
+                }
+              ],
+              "timeline": [
+                {
+                  "time": "전날 저녁",
+                  "title": "새벽 차량과 결제 확인",
+                  "note": "항공편이 아침이면 전날에 객실 정산을 마치고 기사와 대체 택시를 확보합니다."
+                },
+                {
+                  "time": "출발 약 4시간 전",
+                  "title": "숙소에서 공항으로",
+                  "note": "차량 대기와 교통 지연을 포함해 역산합니다. 늦은 편이면 숙소에 짐을 맡기고 가까운 곳에서만 식사합니다."
+                },
+                {
+                  "time": "출발 3시간 전",
+                  "title": "국제선 수속",
+                  "note": "위탁 짐 한 개를 맡기고 출국 수속을 진행합니다. 이른 편은 공항에서 아침을 해결합니다."
+                },
+                {
+                  "time": "인천 도착",
+                  "title": "한국 날짜로 연차 계산",
+                  "note": "한국 날짜로 다음 날 도착하면 1월 11일 일정은 입국과 귀가만 남겨 둡니다. 이 경우 평일 사용은 3일입니다."
+                }
+              ],
+              "alternative": "공항 차량이 약속 시각을 넘기면 프런트에 바로 대체 택시를 요청합니다. 귀국편이 이른 아침이면 산책과 숙소 조식은 생략합니다.",
+              "pins": [
+                {
+                  "name": "즈엉동 씨셸스 호텔",
+                  "lat": 10.215222,
+                  "lng": 103.958167
+                },
+                {
+                  "name": "푸꾸옥 국제공항",
+                  "lat": 10.1698,
+                  "lng": 103.993
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "beach",
+          "name": "롱비치 해변 중심 / 라 베란다 리조트 예시",
+          "cost": "성인 2인 객실 3박 견적 미확인. 리조트의 2026년 12월 공개 상품은 2인 객실 1박 미화 420달러부터로, 단순 비교 시 3박 미화 1,260달러부터입니다. 세금, 봉사료 별도이며 이 상품의 1월 객실가는 확인되지 않았습니다.",
+          "transport": "공항 편도는 리조트 안내 기준 약 15분. 무료 공용 차량 안내 시간은 06:00~22:00입니다. 일찍 출국하거나 늦게 도착하면 별도 차량과 요금을 확인합니다. 즈엉동 강변 쪽은 차량 약 10분, 사오 해변은 약 30분입니다.",
+          "moves": 0,
+          "tradeoff": "숙소 앞 해변을 바로 걸을 수 있고 공항과 가깝습니다. 즈엉동 식사를 하려면 차량이 더 필요하고 리조트 객실료가 총액에 크게 반영됩니다.",
+          "days": [
+            {
+              "title": "푸꾸옥 도착과 체크인",
+              "date": "2027-01-07",
+              "target": "입국 수속과 객실 확보",
+              "first": "수하물을 찾은 뒤 공항 도착층에서 차량 탑승",
+              "legs": [
+                {
+                  "from": "푸꾸옥 국제공항",
+                  "to": "롱비치 라 베란다 리조트",
+                  "mode": "예약 차량 또는 택시",
+                  "time": "약 15분, 리조트 안내 기준",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=Phu+Quoc+International+Airport+Terminal&destination=La+Veranda+Resort+Phu+Quoc+MGallery&travelmode=driving"
+                }
+              ],
+              "timeline": [
+                {
+                  "time": "도착 직후",
+                  "title": "입국, 짐 찾기",
+                  "note": "예약 차량 승차 위치를 확인하고, 지연 시 새 도착 예정 시각을 숙소에 알립니다."
+                },
+                {
+                  "time": "숙소 도착 후",
+                  "title": "체크인 또는 짐 맡기기",
+                  "note": "객실이 준비되기 전이면 짐을 맡기고 이동 차량과 체크아웃 시간을 알아둡니다."
+                },
+                {
+                  "time": "체크인 뒤",
+                  "title": "가벼운 저녁과 산책",
+                  "note": "호텔 식당이나 입구 가까운 식당에서 국수나 밥을 먹고, 밝을 때만 롱비치 숙소 앞 모래사장를 걷습니다."
+                }
+              ],
+              "alternative": "현지 17시 이후에 숙소에 도착하거나 비가 세면 저녁과 체크인만 합니다. 푸꾸옥 도착이 자정을 넘으면 예약 객실을 유지할지 숙소와 확인하고 실제 숙박일을 다시 셉니다.",
+              "pins": [
+                {
+                  "name": "푸꾸옥 국제공항",
+                  "lat": 10.1698,
+                  "lng": 103.993
+                },
+                {
+                  "name": "롱비치 라 베란다 리조트",
+                  "lat": 10.1931,
+                  "lng": 103.96503
+                }
+              ]
+            },
+            {
+              "title": "남쪽 사오 해변",
+              "date": "2027-01-08",
+              "target": "사오 해변 한 곳에서 반나절",
+              "first": "08:30 숙소에서 사오 해변으로",
+              "legs": [
+                {
+                  "from": "롱비치 라 베란다 리조트",
+                  "to": "사오 해변",
+                  "mode": "택시",
+                  "time": "약 30분, 리조트 안내 기준",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=La+Veranda+Resort+Phu+Quoc+MGallery&destination=10.0572576%2C104.0363948&travelmode=driving"
+                },
+                {
+                  "from": "사오 해변",
+                  "to": "롱비치 라 베란다 리조트",
+                  "mode": "택시",
+                  "time": "약 30분, 리조트 안내 기준",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=10.0572576%2C104.0363948&destination=La+Veranda+Resort+Phu+Quoc+MGallery&travelmode=driving"
+                }
+              ],
+              "timeline": [
+                {
+                  "time": "07:30",
+                  "title": "조식과 바다 상태 확인",
+                  "note": "숙소에 바람과 파도 상황을 묻고 왕복 차량 또는 귀환 차량 호출 방법을 확인합니다."
+                },
+                {
+                  "time": "08:30",
+                  "title": "사오 해변으로 이동",
+                  "note": "내릴 때 기사와 귀환 시각과 만날 지점을 맞춥니다."
+                },
+                {
+                  "time": "도착 후",
+                  "title": "모래사장 걷기",
+                  "note": "그늘과 물을 확보하고 입수는 현장 안내가 허용할 때만 짧게 합니다."
+                },
+                {
+                  "time": "11:30",
+                  "title": "해변 근처 점심",
+                  "note": "영업 중인 식당에서 국수나 볶음밥을 먹고, 식당이 닫혔으면 숙소 쪽에서 먹습니다."
+                },
+                {
+                  "time": "13:30",
+                  "title": "숙소로 복귀",
+                  "note": "오후는 샤워와 휴식에 쓰고 저녁은 숙소 주변에서 먹습니다."
+                }
+              ],
+              "alternative": "10:30까지 출발하지 못하거나 강풍, 낙뢰가 예상되면 남쪽 이동을 빼고 숙소 근처 식사와 실내 휴식으로 바꿉니다.",
+              "pins": [
+                {
+                  "name": "롱비치 라 베란다 리조트",
+                  "lat": 10.1931,
+                  "lng": 103.96503
+                },
+                {
+                  "name": "사오 해변",
+                  "lat": 10.0572576,
+                  "lng": 104.0363948
+                }
+              ]
+            },
+            {
+              "title": "딘꺼우 사당과 즈엉동 강변",
+              "date": "2027-01-09",
+              "target": "항구 산책과 현지식",
+              "first": "09:00 숙소에서 딘꺼우 사당으로",
+              "legs": [
+                {
+                  "from": "롱비치 라 베란다 리조트",
+                  "to": "딘꺼우 사당",
+                  "mode": "택시",
+                  "time": "약 10분",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=La+Veranda+Resort+Phu+Quoc+MGallery&destination=Dinh+Cau+Temple%2C+Phu+Quoc&travelmode=driving"
+                },
+                {
+                  "from": "딘꺼우 사당",
+                  "to": "박당 거리 강변",
+                  "mode": "도보",
+                  "time": "약 10분",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=Dinh+Cau+Temple%2C+Phu+Quoc&destination=6+Bach+Dang%2C+Duong+Dong%2C+Phu+Quoc&travelmode=walking"
+                },
+                {
+                  "from": "박당 거리 강변",
+                  "to": "롱비치 라 베란다 리조트",
+                  "mode": "택시",
+                  "time": "약 10분",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=6+Bach+Dang%2C+Duong+Dong%2C+Phu+Quoc&destination=La+Veranda+Resort+Phu+Quoc+MGallery&travelmode=driving"
+                }
+              ],
+              "timeline": [
+                {
+                  "time": "08:00",
+                  "title": "숙소 조식",
+                  "note": "물을 챙기고 해안 바람과 비 예보를 살핍니다."
+                },
+                {
+                  "time": "09:00",
+                  "title": "딘꺼우 사당과 하구",
+                  "note": "사당 앞에서 어선을 보고, 바위 쪽은 파도가 닿으면 피합니다."
+                },
+                {
+                  "time": "10:30",
+                  "title": "박당 거리와 강변",
+                  "note": "강변을 천천히 걷고 카페에서 쉽니다. 노점 운영은 당일 확인합니다."
+                },
+                {
+                  "time": "12:00",
+                  "title": "즈엉동에서 점심",
+                  "note": "강변 인근 영업 중인 식당에서 푸꾸옥식 해산물 국수나 밥을 먹습니다."
+                },
+                {
+                  "time": "14:00",
+                  "title": "숙소 복귀",
+                  "note": "낮 더위를 피해 쉬고 해변은 바람이 잦아들 때 짧게 걷습니다."
+                },
+                {
+                  "time": "18:00",
+                  "title": "숙소 인근 저녁",
+                  "note": "해산물은 주문 전에 단위와 가격을 확인합니다."
+                }
+              ],
+              "alternative": "정오까지 출발하기 어렵거나 천둥이 치면 사당과 강변 산책을 접고 숙소 식당에서 점심을 먹습니다.",
+              "pins": [
+                {
+                  "name": "롱비치 라 베란다 리조트",
+                  "lat": 10.1931,
+                  "lng": 103.96503
+                },
+                {
+                  "name": "딘꺼우 사당",
+                  "lat": 10.2172,
+                  "lng": 103.9564
+                },
+                {
+                  "name": "박당 거리 강변",
+                  "lat": 10.2163,
+                  "lng": 103.96058
+                }
+              ]
+            },
+            {
+              "title": "체크아웃과 인천 귀국",
+              "date": "2027-01-10",
+              "target": "현지 출발 3시간 전 공항 도착",
+              "first": "현지 출발 4시간 전을 기준으로 예약 차량 탑승",
+              "legs": [
+                {
+                  "from": "롱비치 라 베란다 리조트",
+                  "to": "푸꾸옥 국제공항",
+                  "mode": "예약 차량 또는 택시",
+                  "time": "약 15분, 리조트 안내 기준",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=La+Veranda+Resort+Phu+Quoc+MGallery&destination=Phu+Quoc+International+Airport+Terminal&travelmode=driving"
+                }
+              ],
+              "timeline": [
+                {
+                  "time": "전날 저녁",
+                  "title": "새벽 차량과 결제 확인",
+                  "note": "항공편이 아침이면 전날에 객실 정산을 마치고 기사와 대체 택시를 확보합니다."
+                },
+                {
+                  "time": "출발 약 4시간 전",
+                  "title": "숙소에서 공항으로",
+                  "note": "차량 대기와 교통 지연을 포함해 역산합니다. 늦은 편이면 숙소에 짐을 맡기고 가까운 곳에서만 식사합니다."
+                },
+                {
+                  "time": "출발 3시간 전",
+                  "title": "국제선 수속",
+                  "note": "위탁 짐 한 개를 맡기고 출국 수속을 진행합니다. 이른 편은 공항에서 아침을 해결합니다."
+                },
+                {
+                  "time": "인천 도착",
+                  "title": "한국 날짜로 연차 계산",
+                  "note": "한국 날짜로 다음 날 도착하면 1월 11일 일정은 입국과 귀가만 남겨 둡니다. 이 경우 평일 사용은 3일입니다."
+                }
+              ],
+              "alternative": "공항 차량이 약속 시각을 넘기면 프런트에 바로 대체 택시를 요청합니다. 귀국편이 이른 아침이면 산책과 숙소 조식은 생략합니다.",
+              "pins": [
+                {
+                  "name": "롱비치 라 베란다 리조트",
+                  "lat": 10.1931,
+                  "lng": 103.96503
+                },
+                {
+                  "name": "푸꾸옥 국제공항",
+                  "lat": 10.1698,
+                  "lng": 103.993
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jan02",
+      "label": "잠정 / 1월 2일(토) 출국 / 6일(수) 현지 출발",
+      "nights": 4,
+      "leave": null,
+      "fullDays": 3,
+      "fare": "성인 2인 왕복 목록 표시가 710,014원 / 위탁 수하물과 결제액 미확인",
+      "flight": "인천 출발과 푸꾸옥 현지 출발 날짜만 조회했습니다. 선택된 양방향 편명, 시각과 한국 도착 날짜는 확인되지 않았습니다. 한국은 푸꾸옥보다 2시간 빠릅니다. 심야 출발편은 항공권에 적힌 현지 날짜와 공항에 도착해야 할 전날 밤을 구분합니다.",
+      "evidence": "2026년 12월 3일 14:35:21 한국 시각, 구글 항공편에서 가는 편 선택 전 출발 목록의 왕복 표시가를 기록했습니다. 오는 편과 판매처는 확인되지 않았습니다. 1월 6일 인천 도착이면 월~수 3일, 7일(목) 도착이면 4일이라 조건을 넘습니다. 2일 체크인 시 4박이며 3일 첫 숙박이면 3박입니다. 숙박과 온전한 날 수는 첫날 현지 도착과 마지막 날 현지 출발을 전제로 한 계획값입니다.",
+      "source": "https://www.google.com/travel/flights/search?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhogEgoyMDI3LTAxLTAyKABqBwgBEgNJQ05yBwgBEgNQUUMaIBIKMjAyNy0wMS0wNigAagcIARIDUFFDcgcIARIDSUNOQAFAAUgBmAEB",
+      "stays": [
+        {
+          "id": "town",
+          "name": "즈엉동 도보 중심 / 씨셸스 호텔 예시",
+          "cost": "성인 2인 객실 4박 견적 미확인. 호텔 영문 홈페이지의 날짜 미지정 특가 시작가 302만 4천 동을 매일 적용하면 객실만 12,096,000동입니다. 해당 날짜 적용과 세금 포함 여부는 확인이 필요합니다. 공식 객실 안내는 2인 조식과 공항 셔틀을 포함합니다.",
+          "transport": "공항 편도 차량은 대기 제외 약 25~35분. 호텔 셔틀을 미리 요청하고, 시간대가 맞지 않으면 택시를 예약합니다. 베트남항공 안내의 시내행 편도 18만~22만 동을 기준으로 왕복 약 36만~44만 동을 따로 잡습니다. 사오 해변은 왕복 택시 별도 견적입니다.",
+          "moves": 0,
+          "tradeoff": "강변과 식당을 걸어서 다니기 쉽습니다. 해변에 오래 머무르려면 남쪽으로 왕복해야 하고 중심가 객실은 거리 소음이 있을 수 있습니다.",
+          "days": [
+            {
+              "title": "푸꾸옥 도착과 체크인",
+              "date": "2027-01-02",
+              "target": "입국 수속과 객실 확보",
+              "first": "수하물을 찾은 뒤 공항 도착층에서 차량 탑승",
+              "legs": [
+                {
+                  "from": "푸꾸옥 국제공항",
+                  "to": "즈엉동 씨셸스 호텔",
+                  "mode": "예약 차량 또는 택시",
+                  "time": "약 25~35분, 대기 제외",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=Phu+Quoc+International+Airport+Terminal&destination=Seashells+Phu+Quoc+Hotel+%26+Spa&travelmode=driving"
+                }
+              ],
+              "timeline": [
+                {
+                  "time": "도착 직후",
+                  "title": "입국, 짐 찾기",
+                  "note": "예약 차량 승차 위치를 확인하고, 지연 시 새 도착 예정 시각을 숙소에 알립니다."
+                },
+                {
+                  "time": "숙소 도착 후",
+                  "title": "체크인 또는 짐 맡기기",
+                  "note": "객실이 준비되기 전이면 짐을 맡기고 이동 차량과 체크아웃 시간을 알아둡니다."
+                },
+                {
+                  "time": "체크인 뒤",
+                  "title": "가벼운 저녁과 산책",
+                  "note": "호텔 식당이나 입구 가까운 식당에서 국수나 밥을 먹고, 밝을 때만 숙소 앞 바닷가를 걷습니다."
+                }
+              ],
+              "alternative": "현지 17시 이후에 숙소에 도착하거나 비가 세면 저녁과 체크인만 합니다. 푸꾸옥 도착이 자정을 넘으면 예약 객실을 유지할지 숙소와 확인하고 실제 숙박일을 다시 셉니다.",
+              "pins": [
+                {
+                  "name": "푸꾸옥 국제공항",
+                  "lat": 10.1698,
+                  "lng": 103.993
+                },
+                {
+                  "name": "즈엉동 씨셸스 호텔",
+                  "lat": 10.215222,
+                  "lng": 103.958167
+                }
+              ]
+            },
+            {
+              "title": "딘꺼우 사당과 즈엉동 강변",
+              "date": "2027-01-03",
+              "target": "항구 산책과 현지식",
+              "first": "09:00 숙소에서 딘꺼우 사당으로",
+              "legs": [
+                {
+                  "from": "즈엉동 씨셸스 호텔",
+                  "to": "딘꺼우 사당",
+                  "mode": "도보",
+                  "time": "약 5~10분",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=Seashells+Phu+Quoc+Hotel+%26+Spa&destination=Dinh+Cau+Temple%2C+Phu+Quoc&travelmode=walking"
+                },
+                {
+                  "from": "딘꺼우 사당",
+                  "to": "박당 거리 강변",
+                  "mode": "도보",
+                  "time": "약 10분",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=Dinh+Cau+Temple%2C+Phu+Quoc&destination=6+Bach+Dang%2C+Duong+Dong%2C+Phu+Quoc&travelmode=walking"
+                },
+                {
+                  "from": "박당 거리 강변",
+                  "to": "즈엉동 씨셸스 호텔",
+                  "mode": "도보",
+                  "time": "약 5~10분",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=6+Bach+Dang%2C+Duong+Dong%2C+Phu+Quoc&destination=Seashells+Phu+Quoc+Hotel+%26+Spa&travelmode=walking"
+                }
+              ],
+              "timeline": [
+                {
+                  "time": "08:00",
+                  "title": "숙소 조식",
+                  "note": "물을 챙기고 해안 바람과 비 예보를 살핍니다."
+                },
+                {
+                  "time": "09:00",
+                  "title": "딘꺼우 사당과 하구",
+                  "note": "사당 앞에서 어선을 보고, 바위 쪽은 파도가 닿으면 피합니다."
+                },
+                {
+                  "time": "10:30",
+                  "title": "박당 거리와 강변",
+                  "note": "강변을 천천히 걷고 카페에서 쉽니다. 노점 운영은 당일 확인합니다."
+                },
+                {
+                  "time": "12:00",
+                  "title": "즈엉동에서 점심",
+                  "note": "강변 인근 영업 중인 식당에서 푸꾸옥식 해산물 국수나 밥을 먹습니다."
+                },
+                {
+                  "time": "14:00",
+                  "title": "숙소 복귀",
+                  "note": "낮 더위를 피해 쉬고 해변은 바람이 잦아들 때 짧게 걷습니다."
+                },
+                {
+                  "time": "18:00",
+                  "title": "숙소 인근 저녁",
+                  "note": "해산물은 주문 전에 단위와 가격을 확인합니다."
+                }
+              ],
+              "alternative": "정오까지 출발하기 어렵거나 천둥이 치면 사당과 강변 산책을 접고 숙소 식당에서 점심을 먹습니다.",
+              "pins": [
+                {
+                  "name": "즈엉동 씨셸스 호텔",
+                  "lat": 10.215222,
+                  "lng": 103.958167
+                },
+                {
+                  "name": "딘꺼우 사당",
+                  "lat": 10.2172,
+                  "lng": 103.9564
+                },
+                {
+                  "name": "박당 거리 강변",
+                  "lat": 10.2163,
+                  "lng": 103.96058
+                }
+              ]
+            },
+            {
+              "title": "남쪽 사오 해변",
+              "date": "2027-01-04",
+              "target": "사오 해변 한 곳에서 반나절",
+              "first": "08:30 숙소에서 사오 해변으로",
+              "legs": [
+                {
+                  "from": "즈엉동 씨셸스 호텔",
+                  "to": "사오 해변",
+                  "mode": "택시",
+                  "time": "약 40~60분 계획 여유, 당일 확인",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=Seashells+Phu+Quoc+Hotel+%26+Spa&destination=10.0572576%2C104.0363948&travelmode=driving"
+                },
+                {
+                  "from": "사오 해변",
+                  "to": "즈엉동 씨셸스 호텔",
+                  "mode": "택시",
+                  "time": "약 40~60분 계획 여유, 당일 확인",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=10.0572576%2C104.0363948&destination=Seashells+Phu+Quoc+Hotel+%26+Spa&travelmode=driving"
+                }
+              ],
+              "timeline": [
+                {
+                  "time": "07:30",
+                  "title": "조식과 바다 상태 확인",
+                  "note": "숙소에 바람과 파도 상황을 묻고 왕복 차량 또는 귀환 차량 호출 방법을 확인합니다."
+                },
+                {
+                  "time": "08:30",
+                  "title": "사오 해변으로 이동",
+                  "note": "내릴 때 기사와 귀환 시각과 만날 지점을 맞춥니다."
+                },
+                {
+                  "time": "도착 후",
+                  "title": "모래사장 걷기",
+                  "note": "그늘과 물을 확보하고 입수는 현장 안내가 허용할 때만 짧게 합니다."
+                },
+                {
+                  "time": "11:30",
+                  "title": "해변 근처 점심",
+                  "note": "영업 중인 식당에서 국수나 볶음밥을 먹고, 식당이 닫혔으면 숙소 쪽에서 먹습니다."
+                },
+                {
+                  "time": "13:30",
+                  "title": "숙소로 복귀",
+                  "note": "오후는 샤워와 휴식에 쓰고 저녁은 숙소 주변에서 먹습니다."
+                }
+              ],
+              "alternative": "10:30까지 출발하지 못하거나 강풍, 낙뢰가 예상되면 남쪽 이동을 빼고 숙소 근처 식사와 실내 휴식으로 바꿉니다.",
+              "pins": [
+                {
+                  "name": "즈엉동 씨셸스 호텔",
+                  "lat": 10.215222,
+                  "lng": 103.958167
+                },
+                {
+                  "name": "사오 해변",
+                  "lat": 10.0572576,
+                  "lng": 104.0363948
+                }
+              ]
+            },
+            {
+              "title": "카이호안 판매장과 짐 정리",
+              "date": "2027-01-05",
+              "target": "짧은 외출로 출국 전날 확보",
+              "first": "10:00 숙소에서 판매장으로",
+              "legs": [
+                {
+                  "from": "즈엉동 씨셸스 호텔",
+                  "to": "카이호안 젓갈 판매장",
+                  "mode": "택시",
+                  "time": "당일 교통에 따라 지도에서 확인",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=Seashells+Phu+Quoc+Hotel+%26+Spa&destination=N%C6%B0%E1%BB%9Bc+M%E1%BA%AFm+Kh%E1%BA%A3i+Ho%C3%A0n%2C+289+%C4%90%C6%B0%E1%BB%9Dng+30%2F4%2C+Ph%C3%BA+Qu%E1%BB%91c&travelmode=driving"
+                },
+                {
+                  "from": "카이호안 젓갈 판매장",
+                  "to": "즈엉동 씨셸스 호텔",
+                  "mode": "택시",
+                  "time": "당일 교통에 따라 지도에서 확인",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=N%C6%B0%E1%BB%9Bc+M%E1%BA%AFm+Kh%E1%BA%A3i+Ho%C3%A0n%2C+289+%C4%90%C6%B0%E1%BB%9Dng+30%2F4%2C+Ph%C3%BA+Qu%E1%BB%91c&destination=Seashells+Phu+Quoc+Hotel+%26+Spa&travelmode=driving"
+                }
+              ],
+              "timeline": [
+                {
+                  "time": "08:00",
+                  "title": "조식과 방문 확인",
+                  "note": "카이호안에 판매장 영업과 발효통 관람 가능 여부를 확인합니다."
+                },
+                {
+                  "time": "10:00",
+                  "title": "카이호안 판매장",
+                  "note": "30/4 거리 289번지에서 지역 젓갈을 살펴봅니다. 관람은 업체가 받는 경우에만 합니다."
+                },
+                {
+                  "time": "12:30",
+                  "title": "숙소 권역에서 점심",
+                  "note": "돌아와 반미나 쌀국수를 먹고 날씨가 좋으면 숙소 앞 바닷가를 걷습니다."
+                },
+                {
+                  "time": "16:00",
+                  "title": "다음 날 차량 재확인",
+                  "note": "항공편과 터미널, 픽업 시각과 결제 방법을 확인하고 짐 한 개를 15kg 조건에 맞칩니다."
+                },
+                {
+                  "time": "18:00",
+                  "title": "이른 저녁",
+                  "note": "숙소 주변에서 식사하고 일찍 쉽니다."
+                }
+              ],
+              "alternative": "판매장 방문이 확인되지 않거나 11:30까지 출발이 어렵다면 숙소 주변에서 점심과 산책만 합니다. 사오 해변을 전날 놓쳤다면 오후 항공 일정이 확정된 경우에도 이날 저녁 일정은 비워 둡니다.",
+              "pins": [
+                {
+                  "name": "즈엉동 씨셸스 호텔",
+                  "lat": 10.215222,
+                  "lng": 103.958167
+                },
+                {
+                  "name": "카이호안 젓갈 판매장",
+                  "lat": 10.21995,
+                  "lng": 103.9715
+                }
+              ]
+            },
+            {
+              "title": "체크아웃과 인천 귀국",
+              "date": "2027-01-06",
+              "target": "현지 출발 3시간 전 공항 도착",
+              "first": "현지 출발 4시간 전을 기준으로 예약 차량 탑승",
+              "legs": [
+                {
+                  "from": "즈엉동 씨셸스 호텔",
+                  "to": "푸꾸옥 국제공항",
+                  "mode": "예약 차량 또는 택시",
+                  "time": "약 25~35분, 대기 제외",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=Seashells+Phu+Quoc+Hotel+%26+Spa&destination=Phu+Quoc+International+Airport+Terminal&travelmode=driving"
+                }
+              ],
+              "timeline": [
+                {
+                  "time": "전날 저녁",
+                  "title": "새벽 차량과 결제 확인",
+                  "note": "항공편이 아침이면 전날에 객실 정산을 마치고 기사와 대체 택시를 확보합니다."
+                },
+                {
+                  "time": "출발 약 4시간 전",
+                  "title": "숙소에서 공항으로",
+                  "note": "차량 대기와 교통 지연을 포함해 역산합니다. 늦은 편이면 숙소에 짐을 맡기고 가까운 곳에서만 식사합니다."
+                },
+                {
+                  "time": "출발 3시간 전",
+                  "title": "국제선 수속",
+                  "note": "위탁 짐 한 개를 맡기고 출국 수속을 진행합니다. 이른 편은 공항에서 아침을 해결합니다."
+                },
+                {
+                  "time": "인천 도착",
+                  "title": "한국 날짜로 연차 계산",
+                  "note": "한국 날짜로 다음 날 도착하면 1월 7일 일정은 입국과 귀가만 남겨 둡니다. 이 경우 평일 사용은 4일입니다."
+                }
+              ],
+              "alternative": "공항 차량이 약속 시각을 넘기면 프런트에 바로 대체 택시를 요청합니다. 귀국편이 이른 아침이면 산책과 숙소 조식은 생략합니다.",
+              "pins": [
+                {
+                  "name": "즈엉동 씨셸스 호텔",
+                  "lat": 10.215222,
+                  "lng": 103.958167
+                },
+                {
+                  "name": "푸꾸옥 국제공항",
+                  "lat": 10.1698,
+                  "lng": 103.993
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "beach",
+          "name": "롱비치 해변 중심 / 라 베란다 리조트 예시",
+          "cost": "성인 2인 객실 4박 견적 미확인. 리조트의 2026년 12월 공개 상품은 2인 객실 1박 미화 420달러부터로, 단순 비교 시 4박 미화 1,680달러부터입니다. 세금, 봉사료 별도이며 이 상품의 1월 객실가는 확인되지 않았습니다.",
+          "transport": "공항 편도는 리조트 안내 기준 약 15분. 무료 공용 차량 안내 시간은 06:00~22:00입니다. 일찍 출국하거나 늦게 도착하면 별도 차량과 요금을 확인합니다. 즈엉동 강변 쪽은 차량 약 10분, 사오 해변은 약 30분입니다.",
+          "moves": 0,
+          "tradeoff": "숙소 앞 해변을 바로 걸을 수 있고 공항과 가깝습니다. 즈엉동 식사를 하려면 차량이 더 필요하고 리조트 객실료가 총액에 크게 반영됩니다.",
+          "days": [
+            {
+              "title": "푸꾸옥 도착과 체크인",
+              "date": "2027-01-02",
+              "target": "입국 수속과 객실 확보",
+              "first": "수하물을 찾은 뒤 공항 도착층에서 차량 탑승",
+              "legs": [
+                {
+                  "from": "푸꾸옥 국제공항",
+                  "to": "롱비치 라 베란다 리조트",
+                  "mode": "예약 차량 또는 택시",
+                  "time": "약 15분, 리조트 안내 기준",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=Phu+Quoc+International+Airport+Terminal&destination=La+Veranda+Resort+Phu+Quoc+MGallery&travelmode=driving"
+                }
+              ],
+              "timeline": [
+                {
+                  "time": "도착 직후",
+                  "title": "입국, 짐 찾기",
+                  "note": "예약 차량 승차 위치를 확인하고, 지연 시 새 도착 예정 시각을 숙소에 알립니다."
+                },
+                {
+                  "time": "숙소 도착 후",
+                  "title": "체크인 또는 짐 맡기기",
+                  "note": "객실이 준비되기 전이면 짐을 맡기고 이동 차량과 체크아웃 시간을 알아둡니다."
+                },
+                {
+                  "time": "체크인 뒤",
+                  "title": "가벼운 저녁과 산책",
+                  "note": "호텔 식당이나 입구 가까운 식당에서 국수나 밥을 먹고, 밝을 때만 롱비치 숙소 앞 모래사장를 걷습니다."
+                }
+              ],
+              "alternative": "현지 17시 이후에 숙소에 도착하거나 비가 세면 저녁과 체크인만 합니다. 푸꾸옥 도착이 자정을 넘으면 예약 객실을 유지할지 숙소와 확인하고 실제 숙박일을 다시 셉니다.",
+              "pins": [
+                {
+                  "name": "푸꾸옥 국제공항",
+                  "lat": 10.1698,
+                  "lng": 103.993
+                },
+                {
+                  "name": "롱비치 라 베란다 리조트",
+                  "lat": 10.1931,
+                  "lng": 103.96503
+                }
+              ]
+            },
+            {
+              "title": "남쪽 사오 해변",
+              "date": "2027-01-03",
+              "target": "사오 해변 한 곳에서 반나절",
+              "first": "08:30 숙소에서 사오 해변으로",
+              "legs": [
+                {
+                  "from": "롱비치 라 베란다 리조트",
+                  "to": "사오 해변",
+                  "mode": "택시",
+                  "time": "약 30분, 리조트 안내 기준",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=La+Veranda+Resort+Phu+Quoc+MGallery&destination=10.0572576%2C104.0363948&travelmode=driving"
+                },
+                {
+                  "from": "사오 해변",
+                  "to": "롱비치 라 베란다 리조트",
+                  "mode": "택시",
+                  "time": "약 30분, 리조트 안내 기준",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=10.0572576%2C104.0363948&destination=La+Veranda+Resort+Phu+Quoc+MGallery&travelmode=driving"
+                }
+              ],
+              "timeline": [
+                {
+                  "time": "07:30",
+                  "title": "조식과 바다 상태 확인",
+                  "note": "숙소에 바람과 파도 상황을 묻고 왕복 차량 또는 귀환 차량 호출 방법을 확인합니다."
+                },
+                {
+                  "time": "08:30",
+                  "title": "사오 해변으로 이동",
+                  "note": "내릴 때 기사와 귀환 시각과 만날 지점을 맞춥니다."
+                },
+                {
+                  "time": "도착 후",
+                  "title": "모래사장 걷기",
+                  "note": "그늘과 물을 확보하고 입수는 현장 안내가 허용할 때만 짧게 합니다."
+                },
+                {
+                  "time": "11:30",
+                  "title": "해변 근처 점심",
+                  "note": "영업 중인 식당에서 국수나 볶음밥을 먹고, 식당이 닫혔으면 숙소 쪽에서 먹습니다."
+                },
+                {
+                  "time": "13:30",
+                  "title": "숙소로 복귀",
+                  "note": "오후는 샤워와 휴식에 쓰고 저녁은 숙소 주변에서 먹습니다."
+                }
+              ],
+              "alternative": "10:30까지 출발하지 못하거나 강풍, 낙뢰가 예상되면 남쪽 이동을 빼고 숙소 근처 식사와 실내 휴식으로 바꿉니다.",
+              "pins": [
+                {
+                  "name": "롱비치 라 베란다 리조트",
+                  "lat": 10.1931,
+                  "lng": 103.96503
+                },
+                {
+                  "name": "사오 해변",
+                  "lat": 10.0572576,
+                  "lng": 104.0363948
+                }
+              ]
+            },
+            {
+              "title": "딘꺼우 사당과 즈엉동 강변",
+              "date": "2027-01-04",
+              "target": "항구 산책과 현지식",
+              "first": "09:00 숙소에서 딘꺼우 사당으로",
+              "legs": [
+                {
+                  "from": "롱비치 라 베란다 리조트",
+                  "to": "딘꺼우 사당",
+                  "mode": "택시",
+                  "time": "약 10분",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=La+Veranda+Resort+Phu+Quoc+MGallery&destination=Dinh+Cau+Temple%2C+Phu+Quoc&travelmode=driving"
+                },
+                {
+                  "from": "딘꺼우 사당",
+                  "to": "박당 거리 강변",
+                  "mode": "도보",
+                  "time": "약 10분",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=Dinh+Cau+Temple%2C+Phu+Quoc&destination=6+Bach+Dang%2C+Duong+Dong%2C+Phu+Quoc&travelmode=walking"
+                },
+                {
+                  "from": "박당 거리 강변",
+                  "to": "롱비치 라 베란다 리조트",
+                  "mode": "택시",
+                  "time": "약 10분",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=6+Bach+Dang%2C+Duong+Dong%2C+Phu+Quoc&destination=La+Veranda+Resort+Phu+Quoc+MGallery&travelmode=driving"
+                }
+              ],
+              "timeline": [
+                {
+                  "time": "08:00",
+                  "title": "숙소 조식",
+                  "note": "물을 챙기고 해안 바람과 비 예보를 살핍니다."
+                },
+                {
+                  "time": "09:00",
+                  "title": "딘꺼우 사당과 하구",
+                  "note": "사당 앞에서 어선을 보고, 바위 쪽은 파도가 닿으면 피합니다."
+                },
+                {
+                  "time": "10:30",
+                  "title": "박당 거리와 강변",
+                  "note": "강변을 천천히 걷고 카페에서 쉽니다. 노점 운영은 당일 확인합니다."
+                },
+                {
+                  "time": "12:00",
+                  "title": "즈엉동에서 점심",
+                  "note": "강변 인근 영업 중인 식당에서 푸꾸옥식 해산물 국수나 밥을 먹습니다."
+                },
+                {
+                  "time": "14:00",
+                  "title": "숙소 복귀",
+                  "note": "낮 더위를 피해 쉬고 해변은 바람이 잦아들 때 짧게 걷습니다."
+                },
+                {
+                  "time": "18:00",
+                  "title": "숙소 인근 저녁",
+                  "note": "해산물은 주문 전에 단위와 가격을 확인합니다."
+                }
+              ],
+              "alternative": "정오까지 출발하기 어렵거나 천둥이 치면 사당과 강변 산책을 접고 숙소 식당에서 점심을 먹습니다.",
+              "pins": [
+                {
+                  "name": "롱비치 라 베란다 리조트",
+                  "lat": 10.1931,
+                  "lng": 103.96503
+                },
+                {
+                  "name": "딘꺼우 사당",
+                  "lat": 10.2172,
+                  "lng": 103.9564
+                },
+                {
+                  "name": "박당 거리 강변",
+                  "lat": 10.2163,
+                  "lng": 103.96058
+                }
+              ]
+            },
+            {
+              "title": "카이호안 판매장과 짐 정리",
+              "date": "2027-01-05",
+              "target": "짧은 외출로 출국 전날 확보",
+              "first": "10:00 숙소에서 판매장으로",
+              "legs": [
+                {
+                  "from": "롱비치 라 베란다 리조트",
+                  "to": "카이호안 젓갈 판매장",
+                  "mode": "택시",
+                  "time": "당일 교통에 따라 지도에서 확인",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=La+Veranda+Resort+Phu+Quoc+MGallery&destination=N%C6%B0%E1%BB%9Bc+M%E1%BA%AFm+Kh%E1%BA%A3i+Ho%C3%A0n%2C+289+%C4%90%C6%B0%E1%BB%9Dng+30%2F4%2C+Ph%C3%BA+Qu%E1%BB%91c&travelmode=driving"
+                },
+                {
+                  "from": "카이호안 젓갈 판매장",
+                  "to": "롱비치 라 베란다 리조트",
+                  "mode": "택시",
+                  "time": "당일 교통에 따라 지도에서 확인",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=N%C6%B0%E1%BB%9Bc+M%E1%BA%AFm+Kh%E1%BA%A3i+Ho%C3%A0n%2C+289+%C4%90%C6%B0%E1%BB%9Dng+30%2F4%2C+Ph%C3%BA+Qu%E1%BB%91c&destination=La+Veranda+Resort+Phu+Quoc+MGallery&travelmode=driving"
+                }
+              ],
+              "timeline": [
+                {
+                  "time": "08:00",
+                  "title": "조식과 방문 확인",
+                  "note": "카이호안에 판매장 영업과 발효통 관람 가능 여부를 확인합니다."
+                },
+                {
+                  "time": "10:00",
+                  "title": "카이호안 판매장",
+                  "note": "30/4 거리 289번지에서 지역 젓갈을 살펴봅니다. 관람은 업체가 받는 경우에만 합니다."
+                },
+                {
+                  "time": "12:30",
+                  "title": "숙소 권역에서 점심",
+                  "note": "돌아와 반미나 쌀국수를 먹고 날씨가 좋으면 숙소 앞 바닷가를 걷습니다."
+                },
+                {
+                  "time": "16:00",
+                  "title": "다음 날 차량 재확인",
+                  "note": "항공편과 터미널, 픽업 시각과 결제 방법을 확인하고 짐 한 개를 15kg 조건에 맞칩니다."
+                },
+                {
+                  "time": "18:00",
+                  "title": "이른 저녁",
+                  "note": "숙소 주변에서 식사하고 일찍 쉽니다."
+                }
+              ],
+              "alternative": "판매장 방문이 확인되지 않거나 11:30까지 출발이 어렵다면 숙소 주변에서 점심과 산책만 합니다. 사오 해변을 전날 놓쳤다면 오후 항공 일정이 확정된 경우에도 이날 저녁 일정은 비워 둡니다.",
+              "pins": [
+                {
+                  "name": "롱비치 라 베란다 리조트",
+                  "lat": 10.1931,
+                  "lng": 103.96503
+                },
+                {
+                  "name": "카이호안 젓갈 판매장",
+                  "lat": 10.21995,
+                  "lng": 103.9715
+                }
+              ]
+            },
+            {
+              "title": "체크아웃과 인천 귀국",
+              "date": "2027-01-06",
+              "target": "현지 출발 3시간 전 공항 도착",
+              "first": "현지 출발 4시간 전을 기준으로 예약 차량 탑승",
+              "legs": [
+                {
+                  "from": "롱비치 라 베란다 리조트",
+                  "to": "푸꾸옥 국제공항",
+                  "mode": "예약 차량 또는 택시",
+                  "time": "약 15분, 리조트 안내 기준",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=La+Veranda+Resort+Phu+Quoc+MGallery&destination=Phu+Quoc+International+Airport+Terminal&travelmode=driving"
+                }
+              ],
+              "timeline": [
+                {
+                  "time": "전날 저녁",
+                  "title": "새벽 차량과 결제 확인",
+                  "note": "항공편이 아침이면 전날에 객실 정산을 마치고 기사와 대체 택시를 확보합니다."
+                },
+                {
+                  "time": "출발 약 4시간 전",
+                  "title": "숙소에서 공항으로",
+                  "note": "차량 대기와 교통 지연을 포함해 역산합니다. 늦은 편이면 숙소에 짐을 맡기고 가까운 곳에서만 식사합니다."
+                },
+                {
+                  "time": "출발 3시간 전",
+                  "title": "국제선 수속",
+                  "note": "위탁 짐 한 개를 맡기고 출국 수속을 진행합니다. 이른 편은 공항에서 아침을 해결합니다."
+                },
+                {
+                  "time": "인천 도착",
+                  "title": "한국 날짜로 연차 계산",
+                  "note": "한국 날짜로 다음 날 도착하면 1월 7일 일정은 입국과 귀가만 남겨 둡니다. 이 경우 평일 사용은 4일입니다."
+                }
+              ],
+              "alternative": "공항 차량이 약속 시각을 넘기면 프런트에 바로 대체 택시를 요청합니다. 귀국편이 이른 아침이면 산책과 숙소 조식은 생략합니다.",
+              "pins": [
+                {
+                  "name": "롱비치 라 베란다 리조트",
+                  "lat": 10.1931,
+                  "lng": 103.96503
+                },
+                {
+                  "name": "푸꾸옥 국제공항",
+                  "lat": 10.1698,
+                  "lng": 103.993
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "베트남 관광청 / 푸꾸옥과 사오 해변",
+      "url": "https://vietnam.travel/place-to-go/mekong-delta/phu-quoc/"
+    },
+    {
+      "label": "베트남 관광청 / 딘꺼우와 푸꾸옥 향토 음식",
+      "url": "https://vietnam.travel/things-to-do/a-day-in-phu-quoc/"
+    },
+    {
+      "label": "푸꾸옥 관광 안내 / 사오 해변",
+      "url": "https://dulich.phuquoc.gov.vn/en/baisao"
+    },
+    {
+      "label": "현지 여행사 / 사오 해변 접근 좌표",
+      "url": "https://tanitour.vn/sao-beach/"
+    },
+    {
+      "label": "베트남 국가 디지털 문화 자료 / 딘꺼우",
+      "url": "https://cdt.gov.vn/data/dinh-cau"
+    },
+    {
+      "label": "딘꺼우 사당 좌표",
+      "url": "https://thayungkhiem.vn/en/van-dao/places/dinh-cau-phu-quoc"
+    },
+    {
+      "label": "안장성 관광 안내 / 박당 거리 지도와 시장 위치",
+      "url": "https://apc.angiang.gov.vn/Lists/TinTuc/Attachments/1349/SO%20TAY%20DU%20LICH%20KIEN%20GIANG.pdf#page=37"
+    },
+    {
+      "label": "오픈스트리트맵 / 박당 거리 구 시장 구역 좌표",
+      "url": "https://mapcarta.com/W152800945"
+    },
+    {
+      "label": "현지 보도 / 박당 거리 야시장 영업 변경",
+      "url": "https://en.sggp.org.vn/phu-quoc-night-market-suspends-operations-as-lease-contract-ends-post123023.html"
+    },
+    {
+      "label": "베트남항공 / 택시 비용과 국제선 수속 여유",
+      "url": "https://www.vietnamairlines.com/my/en/plan-book/travel/destination/vietnam/phu-quoc"
+    },
+    {
+      "label": "베트남항공 / 공항 택시 소요 시간",
+      "url": "https://www.vietnamairlines.com/be/en/plan-book/travel/travel-guide/phu-quoc-airport-to-city"
+    },
+    {
+      "label": "푸꾸옥 공항 터미널 지도 좌표",
+      "url": "https://pqc.airptgo.com/airport-map"
+    },
+    {
+      "label": "씨셸스 호텔 / 조식, 공항 셔틀과 공개 시작 요금",
+      "url": "https://www.seashellshotel.vn/en/"
+    },
+    {
+      "label": "학술행사 주최 측 / 씨셸스 행사장 지도 좌표",
+      "url": "https://www.icef2025.org/2025/download/program_book_20250811.pdf#page=9"
+    },
+    {
+      "label": "아코르 / 라 베란다 위치, 공항 셔틀과 사오 해변 이동",
+      "url": "https://all.accor.com/hotel/6479/index.en.shtml"
+    },
+    {
+      "label": "라 베란다 / 즈엉동 이동 시간",
+      "url": "https://laverandaresorts.com/wp-content/uploads/2025/01/Factsheet-2024-V6.pdf#page=2"
+    },
+    {
+      "label": "라 베란다 / 2026년 12월 공개 객실 상품",
+      "url": "https://laverandaresorts.com/festive-season-2026-en/"
+    },
+    {
+      "label": "카이호안 / 30/4 거리 판매장 안내",
+      "url": "https://khaihoanphuquoc.com.vn/en/lien-he/"
+    },
+    {
+      "label": "오픈스트리트맵 / 카이호안 위치 좌표",
+      "url": "https://mapcarta.com/N1954274168"
+    }
+  ]
+}

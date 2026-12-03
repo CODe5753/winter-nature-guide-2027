@@ -1,0 +1,1448 @@
+{
+  "city": "푸껫",
+  "country": "태국",
+  "intro": "카타 해변과 카론 전망대, 푸껫 올드타운을 잇는 성인 두 명의 여행이다. 관광 일정은 태국 현지 시각을 사용한다. 공항 차량 지도는 숙소 권역을 기준으로 하며 예약 후 정확한 주소로 바꾼다.",
+  "recommendation": "연차 3일 이내, 실제 숙박 3~4박, 공동 위탁 수하물 15kg 한 개, 2인 총액 400만 원 미만을 모두 확인한 날짜는 현재 근거에 없다. 예약 옵션을 확인한 1월 7일, 1월 28일, 2월 11일, 2월 18일 출국 조합은 월요일 밤 푸껫 출발 후 화요일 아침 인천에 도착해 연차가 4일이다. 잠정 3박은 이동을 줄이는 카타 연박, 잠정 4박은 구시가와 일요시장을 먼저 즐기는 분할 숙박이 어울린다. 잠정 날짜의 귀국편과 수하물 포함 판매가를 확인한 뒤 숙박, 식사, 차량, 체험을 더해 총액을 판정한다.",
+  "dates": [
+    {
+      "id": "2027-01-07",
+      "label": "잠정 3박 | 1월 7일(목) 출국, 1월 11일(월) 한국 도착 가정",
+      "nights": 3,
+      "leave": 3,
+      "fullDays": 2,
+      "fare": "성인 2인 왕복 표시가 1,423,800원. 출국편 목록 기준.",
+      "flight": "1월 7일(목) 인천 17:20 → 푸껫 21:50 대한항공 직항 표시. 1월 10일(일) 푸껫 출발로 검색했으며 귀국편 시각과 인천 도착일은 미확인.",
+      "evidence": "2026년 12월 3일 14:37 한국시간 조회. 출국편 목록에서만 확인했다. 체크인이 자정을 넘겨도 1월 7일 밤 객실을 예약할 때 3박이다. 다음 날인 1월 11일(월) 인천 도착 가정에서 연차는 1월 7일, 1월 8일, 1월 11일 총 3일이다. 실제 왕복 판매가, 공동 위탁 15kg 한 개 포함 여부, 숙소와 총액은 미확인이다.",
+      "source": "https://www.google.com/travel/flights/search?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhogEgoyMDI3LTAxLTA3KABqBwgBEgNJQ05yBwgBEgNIS1QaIBIKMjAyNy0wMS0xMCgAagcIARIDSEtUcgcIARIDSUNOQAFAAUgBmAEB",
+      "stays": [
+        {
+          "id": "kata",
+          "name": "카타 해변 한 곳 3박",
+          "cost": "3박 객실료 미확인. 공항에서 카타까지 공항공사 리무진 게시가 편도 1,000바트. 올드타운 왕복 택시와 공항 복귀 차량은 별도 견적.",
+          "transport": "늦은 도착과 귀국일에는 사전 예약 차량을 이용한다. 카타에서는 도보, 전망대와 올드타운은 택시를 이용한다.",
+          "moves": 0,
+          "tradeoff": "객실을 옮기는 데 쓰는 시간을 아낀다. 첫날 밤 공항에서 더 멀리 이동하고, 올드타운을 보려면 별도 차량 왕복이 필요하다.",
+          "days": [
+            {
+              "title": "저녁 도착과 체크인",
+              "date": "2027-01-07",
+              "target": "카타 해변에 도착해 첫날 밤을 잔다.",
+              "first": "자정 이후에도 체크인할 수 있는 숙소를 골라 도착일 밤부터 예약한다.",
+              "legs": [
+                {
+                  "from": "푸껫공항 국제선 터미널",
+                  "to": "카타 해변 숙소 권역",
+                  "mode": "택시",
+                  "time": "약 50~70분",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=Phuket+International+Airport+International+Terminal&destination=Kata+Beach%2C+Phuket&travelmode=driving"
+                }
+              ],
+              "timeline": [
+                {
+                  "time": "14:20 한국",
+                  "title": "인천공항 도착 목표",
+                  "note": "수하물 접수와 출국 심사에 3시간을 잡고 공항에서 이른 저녁을 먹는다."
+                },
+                {
+                  "time": "17:20 한국",
+                  "title": "대한항공 직항 출발",
+                  "note": "출국편 목록에 표시된 시각이다."
+                },
+                {
+                  "time": "21:50 태국",
+                  "title": "푸껫 도착",
+                  "note": "입국 심사와 가방 수령 후 사전 예약 차량 또는 공식 택시 승차장으로 간다."
+                },
+                {
+                  "time": "숙소 도착 후",
+                  "title": "체크인과 휴식",
+                  "note": "배가 고프면 공항에서 사 둔 간단한 음식으로 식사하고 쉰다."
+                }
+              ],
+              "alternative": "자정을 넘길 것 같으면 숙소와 기사에게 도착 시각을 알린다. 항공편이 지연돼도 첫날 객실을 유지하도록 사전에 확인한다.",
+              "pins": [
+                {
+                  "name": "인천공항 제2여객터미널",
+                  "lat": 37.46847,
+                  "lng": 126.43474
+                },
+                {
+                  "name": "푸껫공항 국제선 터미널",
+                  "lat": 8.10581,
+                  "lng": 98.30555
+                },
+                {
+                  "name": "카타 해변",
+                  "lat": 7.819516,
+                  "lng": 98.298162
+                }
+              ]
+            },
+            {
+              "title": "카타 해변과 카론 전망대",
+              "date": "2027-01-08",
+              "target": "해변을 천천히 걷고 전망대에서 세 해안을 내려다본다.",
+              "first": "숙소 근처에서 아침을 먹고 해변으로 간다.",
+              "legs": [
+                {
+                  "from": "카타 해변",
+                  "to": "카론 전망대",
+                  "mode": "택시",
+                  "time": "약 10~15분",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=Kata+Beach%2C+Phuket&destination=Karon+View+Point%2C+Phuket&travelmode=driving"
+                },
+                {
+                  "from": "카론 전망대",
+                  "to": "카타 해변",
+                  "mode": "택시",
+                  "time": "약 10~15분",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=Karon+View+Point%2C+Phuket&destination=Kata+Beach%2C+Phuket&travelmode=driving"
+                }
+              ],
+              "timeline": [
+                {
+                  "time": "09:00",
+                  "title": "카타 해변 산책",
+                  "note": "북쪽에서 시작해 해변을 30~45분 걷는다. 수영은 현장 깃발과 구조요원 안내를 따른다."
+                },
+                {
+                  "time": "12:00",
+                  "title": "카타에서 점심",
+                  "note": "해변 안쪽 식당에서 국수나 볶음밥을 먹고 한낮에는 숙소나 카페에서 쉰다."
+                },
+                {
+                  "time": "15:45",
+                  "title": "카론 전망대",
+                  "note": "왕복 차량을 잡아 카타야이, 카타노이, 카론 해안을 보고 돌아온다."
+                },
+                {
+                  "time": "18:30",
+                  "title": "카타에서 저녁",
+                  "note": "숙소로 걸어갈 수 있는 곳에서 식사한다."
+                }
+              ],
+              "alternative": "15시 30분에도 비나 낮은 구름으로 조망이 어렵다면 전망대를 생략한다. 비가 그치면 숙소 가까운 해변 입구만 짧게 걷는다.",
+              "pins": [
+                {
+                  "name": "카타 해변",
+                  "lat": 7.819516,
+                  "lng": 98.298162
+                },
+                {
+                  "name": "카론 전망대",
+                  "lat": 7.79725,
+                  "lng": 98.30218
+                }
+              ]
+            },
+            {
+              "title": "올드타운 골목과 타이후아 박물관",
+              "date": "2027-01-09",
+              "target": "옛 상점가와 박물관을 걸어서 보고 현지 음식을 맛본다.",
+              "first": "박물관과 일요시장 운영 여부를 확인한다.",
+              "legs": [
+                {
+                  "from": "카타 해변",
+                  "to": "올드타운 탈랑 거리",
+                  "mode": "택시",
+                  "time": "약 30~50분",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=Kata+Beach%2C+Phuket&destination=Thalang+Road%2C+Talat+Yai%2C+Phuket&travelmode=driving"
+                },
+                {
+                  "from": "올드타운 탈랑 거리",
+                  "to": "푸껫 타이후아 박물관",
+                  "mode": "도보",
+                  "time": "약 5~10분",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=Thalang+Road%2C+Talat+Yai%2C+Phuket&destination=Phuket+Thai+Hua+Museum&travelmode=walking"
+                },
+                {
+                  "from": "푸껫 타이후아 박물관",
+                  "to": "올드타운 탈랑 거리",
+                  "mode": "도보",
+                  "time": "약 5~10분",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=Phuket+Thai+Hua+Museum&destination=Thalang+Road%2C+Talat+Yai%2C+Phuket&travelmode=walking"
+                },
+                {
+                  "from": "올드타운 탈랑 거리",
+                  "to": "카타 해변",
+                  "mode": "택시",
+                  "time": "약 30~50분",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=Thalang+Road%2C+Talat+Yai%2C+Phuket&destination=Kata+Beach%2C+Phuket&travelmode=driving"
+                }
+              ],
+              "timeline": [
+                {
+                  "time": "09:00",
+                  "title": "카타에서 아침 식사 후 출발",
+                  "note": "아침을 먹고 탈랑 거리의 상가와 골목을 천천히 걷는다."
+                },
+                {
+                  "time": "10:30",
+                  "title": "타이후아 박물관",
+                  "note": "옛 학교 건물에서 푸껫 화교의 이주와 지역 역사를 살펴본다."
+                },
+                {
+                  "time": "12:15",
+                  "title": "올드타운 점심",
+                  "note": "근처에서 호키엔 볶음면이나 태국 남부식 덮밥을 먹고 카페에서 쉰다."
+                },
+                {
+                  "time": "15:30",
+                  "title": "카타로 복귀",
+                  "note": "비가 오면 차가 들어올 수 있는 큰길에서 탄다. 카타에서 저녁을 먹는다."
+                }
+              ],
+              "alternative": "박물관이 휴관이면 탈랑 거리 카페에서 비를 피한다. 이동일이면 시장이나 골목 산책을 줄여 차량 출발 시각을 지킨다.",
+              "pins": [
+                {
+                  "name": "올드타운 탈랑 거리",
+                  "lat": 7.8847639,
+                  "lng": 98.389244
+                },
+                {
+                  "name": "푸껫 타이후아 박물관",
+                  "lat": 7.8856,
+                  "lng": 98.38687
+                },
+                {
+                  "name": "카타 해변",
+                  "lat": 7.819516,
+                  "lng": 98.298162
+                }
+              ]
+            },
+            {
+              "title": "카타에서 오전을 보내고 출국",
+              "date": "2027-01-10",
+              "target": "공항 여유 시간을 확보하고 현지 마지막 날에는 카타 권역에 머문다.",
+              "first": "귀국편이 늦은 밤으로 확인된 경우에만 아래 오후 일정을 사용한다.",
+              "legs": [
+                {
+                  "from": "카타 해변 숙소 권역",
+                  "to": "푸껫공항 국제선 터미널",
+                  "mode": "택시",
+                  "time": "약 50~70분, 정체 여유 별도",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=Kata+Beach%2C+Phuket&destination=Phuket+International+Airport+International+Terminal&travelmode=driving"
+                }
+              ],
+              "timeline": [
+                {
+                  "time": "09:00",
+                  "title": "카타 해변 아침 산책",
+                  "note": "숙소 근처에서 아침을 먹고 해변을 짧게 걷는다."
+                },
+                {
+                  "time": "11:00",
+                  "title": "체크아웃과 짐 보관",
+                  "note": "숙소의 실제 체크아웃 시각을 확인하고 가방을 로비에 맡긴다."
+                },
+                {
+                  "time": "12:30",
+                  "title": "점심과 카페",
+                  "note": "카타에서 점심을 먹고 실내에서 쉬다가 맡긴 가방을 찾는다."
+                },
+                {
+                  "time": "18:00",
+                  "title": "공항 차량 출발 예시",
+                  "note": "23:25 출발편이 확인된 경우 20:25까지 공항 도착을 목표로 한다. 체크인과 보안 검색 후 저녁을 먹는다."
+                },
+                {
+                  "time": "출발 시각 미확인",
+                  "title": "인천행 탑승",
+                  "note": "다른 날짜에 확인된 23:25 출발은 시간 배분에만 참고한다."
+                }
+              ],
+              "alternative": "공항행 도로가 막히거나 폭우가 예상되면 오후 휴식을 줄이고 차량을 앞당긴다. 더 이른 비행편을 선택하면 출발 3시간 전 공항 도착부터 역산한다.",
+              "pins": [
+                {
+                  "name": "카타 해변",
+                  "lat": 7.819516,
+                  "lng": 98.298162
+                },
+                {
+                  "name": "푸껫공항 국제선 터미널",
+                  "lat": 8.10581,
+                  "lng": 98.30555
+                }
+              ]
+            },
+            {
+              "title": "인천 귀국 예정일",
+              "date": "2027-01-11",
+              "target": "전날 밤 푸껫 출발편으로 다음 날 아침에 도착하는 경우의 동선이다.",
+              "first": "항공권에 찍힌 한국 도착 날짜와 터미널을 다시 확인한다.",
+              "legs": [
+                {
+                  "from": "인천공항 제2여객터미널",
+                  "to": "인천공항 제2터미널 공항철도역",
+                  "mode": "도보",
+                  "time": "터미널 내 표지판을 따름",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=Incheon+International+Airport+Terminal+2&destination=Incheon+International+Airport+Terminal+2+Station&travelmode=walking"
+                }
+              ],
+              "timeline": [
+                {
+                  "time": "아침, 시각 미확인",
+                  "title": "입국과 수하물 수령",
+                  "note": "도착 후 입국 심사와 15kg 공동 위탁 가방 수령을 마친다."
+                },
+                {
+                  "time": "입국 후",
+                  "title": "아침과 귀가",
+                  "note": "시간이 맞으면 터미널에서 아침을 먹고 지하 교통센터의 공항철도나 버스로 이동한다."
+                }
+              ],
+              "alternative": "입국 대기를 감안해 공항 도착 후 1~2시간 이내의 예약을 피한다. 지연으로 도착일이 바뀌면 한국 연차를 다시 계산한다.",
+              "pins": [
+                {
+                  "name": "인천공항 제2여객터미널",
+                  "lat": 37.46847,
+                  "lng": 126.43474
+                },
+                {
+                  "name": "인천공항 제2터미널 공항철도역",
+                  "lat": 37.46894,
+                  "lng": 126.43348
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "town-kata",
+          "name": "올드타운 1박과 카타 해변 2박",
+          "cost": "두 숙소의 3박 합계 미확인. 공항에서 시내까지 공항공사 리무진 게시가 편도 650바트. 올드타운에서 카타로 이동하는 차량과 공항 복귀 차량은 별도 견적.",
+          "transport": "공항에서 올드타운까지 예약 차량을 타고 구시가에서는 걷는다. 체크아웃 날 한 번 차량으로 카타에 옮긴다.",
+          "moves": 1,
+          "tradeoff": "첫날 밤 공항에서 가까운 시내에 도착하고 올드타운 산책은 도보로 해결한다. 중간에 체크아웃과 짐 보관, 새 숙소 체크인이 필요하다.",
+          "days": [
+            {
+              "title": "저녁 도착과 체크인",
+              "date": "2027-01-07",
+              "target": "올드타운에 도착해 첫날 밤을 잔다.",
+              "first": "자정 이후에도 체크인할 수 있는 숙소를 골라 도착일 밤부터 예약한다.",
+              "legs": [
+                {
+                  "from": "푸껫공항 국제선 터미널",
+                  "to": "올드타운 숙소 권역",
+                  "mode": "택시",
+                  "time": "약 45~65분",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=Phuket+International+Airport+International+Terminal&destination=Thalang+Road%2C+Talat+Yai%2C+Phuket&travelmode=driving"
+                }
+              ],
+              "timeline": [
+                {
+                  "time": "14:20 한국",
+                  "title": "인천공항 도착 목표",
+                  "note": "수하물 접수와 출국 심사에 3시간을 잡고 공항에서 이른 저녁을 먹는다."
+                },
+                {
+                  "time": "17:20 한국",
+                  "title": "대한항공 직항 출발",
+                  "note": "출국편 목록에 표시된 시각이다."
+                },
+                {
+                  "time": "21:50 태국",
+                  "title": "푸껫 도착",
+                  "note": "입국 심사와 가방 수령 후 사전 예약 차량 또는 공식 택시 승차장으로 간다."
+                },
+                {
+                  "time": "숙소 도착 후",
+                  "title": "체크인과 휴식",
+                  "note": "배가 고프면 공항에서 사 둔 간단한 음식으로 식사하고 쉰다."
+                }
+              ],
+              "alternative": "자정을 넘길 것 같으면 숙소와 기사에게 도착 시각을 알린다. 항공편이 지연돼도 첫날 객실을 유지하도록 사전에 확인한다.",
+              "pins": [
+                {
+                  "name": "인천공항 제2여객터미널",
+                  "lat": 37.46847,
+                  "lng": 126.43474
+                },
+                {
+                  "name": "푸껫공항 국제선 터미널",
+                  "lat": 8.10581,
+                  "lng": 98.30555
+                },
+                {
+                  "name": "올드타운 탈랑 거리",
+                  "lat": 7.8847639,
+                  "lng": 98.389244
+                }
+              ]
+            },
+            {
+              "title": "올드타운 산책과 카타 이동",
+              "date": "2027-01-08",
+              "target": "박물관과 탈랑 거리를 둘러보고 카타 숙소로 옮긴다.",
+              "first": "짐 보관과 차량 승차 지점을 먼저 정한다.",
+              "legs": [
+                {
+                  "from": "올드타운 탈랑 거리",
+                  "to": "푸껫 타이후아 박물관",
+                  "mode": "도보",
+                  "time": "약 5~10분",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=Thalang+Road%2C+Talat+Yai%2C+Phuket&destination=Phuket+Thai+Hua+Museum&travelmode=walking"
+                },
+                {
+                  "from": "푸껫 타이후아 박물관",
+                  "to": "올드타운 탈랑 거리",
+                  "mode": "도보",
+                  "time": "약 5~10분",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=Phuket+Thai+Hua+Museum&destination=Thalang+Road%2C+Talat+Yai%2C+Phuket&travelmode=walking"
+                },
+                {
+                  "from": "올드타운 탈랑 거리",
+                  "to": "카타 해변",
+                  "mode": "택시",
+                  "time": "약 30~50분",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=Thalang+Road%2C+Talat+Yai%2C+Phuket&destination=Kata+Beach%2C+Phuket&travelmode=driving"
+                }
+              ],
+              "timeline": [
+                {
+                  "time": "09:00",
+                  "title": "올드타운에서 아침 식사",
+                  "note": "숙소에 가방을 맡기고 박물관과 식당 운영 여부를 확인한다."
+                },
+                {
+                  "time": "10:30",
+                  "title": "타이후아 박물관",
+                  "note": "옛 학교 건물에서 푸껫 화교의 이주와 지역 역사를 살펴본다."
+                },
+                {
+                  "time": "12:15",
+                  "title": "올드타운 점심",
+                  "note": "근처에서 호키엔 볶음면이나 태국 남부식 덮밥을 먹고 카페에서 쉰다."
+                },
+                {
+                  "time": "14:00",
+                  "title": "카타 숙소로 이동",
+                  "note": "가방을 찾아 예약 차량으로 이동하고, 객실 준비 전에는 짐을 맡긴다."
+                },
+                {
+                  "time": "18:30",
+                  "title": "카타에서 저녁",
+                  "note": "체크인 뒤 숙소 근처에서 식사한다. 도착이 이르면 해변도 짧게 걷는다."
+                }
+              ],
+              "alternative": "박물관이 휴관이면 탈랑 거리 카페에서 비를 피한다. 이동일이면 시장이나 골목 산책을 줄여 차량 출발 시각을 지킨다.",
+              "pins": [
+                {
+                  "name": "올드타운 탈랑 거리",
+                  "lat": 7.8847639,
+                  "lng": 98.389244
+                },
+                {
+                  "name": "푸껫 타이후아 박물관",
+                  "lat": 7.8856,
+                  "lng": 98.38687
+                },
+                {
+                  "name": "카타 해변",
+                  "lat": 7.819516,
+                  "lng": 98.298162
+                }
+              ]
+            },
+            {
+              "title": "카타 해변과 카론 전망대",
+              "date": "2027-01-09",
+              "target": "해변을 천천히 걷고 전망대에서 세 해안을 내려다본다.",
+              "first": "숙소 근처에서 아침을 먹고 해변으로 간다.",
+              "legs": [
+                {
+                  "from": "카타 해변",
+                  "to": "카론 전망대",
+                  "mode": "택시",
+                  "time": "약 10~15분",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=Kata+Beach%2C+Phuket&destination=Karon+View+Point%2C+Phuket&travelmode=driving"
+                },
+                {
+                  "from": "카론 전망대",
+                  "to": "카타 해변",
+                  "mode": "택시",
+                  "time": "약 10~15분",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=Karon+View+Point%2C+Phuket&destination=Kata+Beach%2C+Phuket&travelmode=driving"
+                }
+              ],
+              "timeline": [
+                {
+                  "time": "09:00",
+                  "title": "카타 해변 산책",
+                  "note": "북쪽에서 시작해 해변을 30~45분 걷는다. 수영은 현장 깃발과 구조요원 안내를 따른다."
+                },
+                {
+                  "time": "12:00",
+                  "title": "카타에서 점심",
+                  "note": "해변 안쪽 식당에서 국수나 볶음밥을 먹고 한낮에는 숙소나 카페에서 쉰다."
+                },
+                {
+                  "time": "15:45",
+                  "title": "카론 전망대",
+                  "note": "왕복 차량을 잡아 카타야이, 카타노이, 카론 해안을 보고 돌아온다."
+                },
+                {
+                  "time": "18:30",
+                  "title": "카타에서 저녁",
+                  "note": "숙소로 걸어갈 수 있는 곳에서 식사한다."
+                }
+              ],
+              "alternative": "15시 30분에도 비나 낮은 구름으로 조망이 어렵다면 전망대를 생략한다. 비가 그치면 숙소 가까운 해변 입구만 짧게 걷는다.",
+              "pins": [
+                {
+                  "name": "카타 해변",
+                  "lat": 7.819516,
+                  "lng": 98.298162
+                },
+                {
+                  "name": "카론 전망대",
+                  "lat": 7.79725,
+                  "lng": 98.30218
+                }
+              ]
+            },
+            {
+              "title": "카타에서 오전을 보내고 출국",
+              "date": "2027-01-10",
+              "target": "공항 여유 시간을 확보하고 현지 마지막 날에는 카타 권역에 머문다.",
+              "first": "귀국편이 늦은 밤으로 확인된 경우에만 아래 오후 일정을 사용한다.",
+              "legs": [
+                {
+                  "from": "카타 해변 숙소 권역",
+                  "to": "푸껫공항 국제선 터미널",
+                  "mode": "택시",
+                  "time": "약 50~70분, 정체 여유 별도",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=Kata+Beach%2C+Phuket&destination=Phuket+International+Airport+International+Terminal&travelmode=driving"
+                }
+              ],
+              "timeline": [
+                {
+                  "time": "09:00",
+                  "title": "카타 해변 아침 산책",
+                  "note": "숙소 근처에서 아침을 먹고 해변을 짧게 걷는다."
+                },
+                {
+                  "time": "11:00",
+                  "title": "체크아웃과 짐 보관",
+                  "note": "숙소의 실제 체크아웃 시각을 확인하고 가방을 로비에 맡긴다."
+                },
+                {
+                  "time": "12:30",
+                  "title": "점심과 카페",
+                  "note": "카타에서 점심을 먹고 실내에서 쉬다가 맡긴 가방을 찾는다."
+                },
+                {
+                  "time": "18:00",
+                  "title": "공항 차량 출발 예시",
+                  "note": "23:25 출발편이 확인된 경우 20:25까지 공항 도착을 목표로 한다. 체크인과 보안 검색 후 저녁을 먹는다."
+                },
+                {
+                  "time": "출발 시각 미확인",
+                  "title": "인천행 탑승",
+                  "note": "다른 날짜에 확인된 23:25 출발은 시간 배분에만 참고한다."
+                }
+              ],
+              "alternative": "공항행 도로가 막히거나 폭우가 예상되면 오후 휴식을 줄이고 차량을 앞당긴다. 더 이른 비행편을 선택하면 출발 3시간 전 공항 도착부터 역산한다.",
+              "pins": [
+                {
+                  "name": "카타 해변",
+                  "lat": 7.819516,
+                  "lng": 98.298162
+                },
+                {
+                  "name": "푸껫공항 국제선 터미널",
+                  "lat": 8.10581,
+                  "lng": 98.30555
+                }
+              ]
+            },
+            {
+              "title": "인천 귀국 예정일",
+              "date": "2027-01-11",
+              "target": "전날 밤 푸껫 출발편으로 다음 날 아침에 도착하는 경우의 동선이다.",
+              "first": "항공권에 찍힌 한국 도착 날짜와 터미널을 다시 확인한다.",
+              "legs": [
+                {
+                  "from": "인천공항 제2여객터미널",
+                  "to": "인천공항 제2터미널 공항철도역",
+                  "mode": "도보",
+                  "time": "터미널 내 표지판을 따름",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=Incheon+International+Airport+Terminal+2&destination=Incheon+International+Airport+Terminal+2+Station&travelmode=walking"
+                }
+              ],
+              "timeline": [
+                {
+                  "time": "아침, 시각 미확인",
+                  "title": "입국과 수하물 수령",
+                  "note": "도착 후 입국 심사와 15kg 공동 위탁 가방 수령을 마친다."
+                },
+                {
+                  "time": "입국 후",
+                  "title": "아침과 귀가",
+                  "note": "시간이 맞으면 터미널에서 아침을 먹고 지하 교통센터의 공항철도나 버스로 이동한다."
+                }
+              ],
+              "alternative": "입국 대기를 감안해 공항 도착 후 1~2시간 이내의 예약을 피한다. 지연으로 도착일이 바뀌면 한국 연차를 다시 계산한다.",
+              "pins": [
+                {
+                  "name": "인천공항 제2여객터미널",
+                  "lat": 37.46847,
+                  "lng": 126.43474
+                },
+                {
+                  "name": "인천공항 제2터미널 공항철도역",
+                  "lat": 37.46894,
+                  "lng": 126.43348
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01",
+      "label": "잠정 4박 | 1월 1일(금) 출국, 1월 6일(수) 한국 도착 가정",
+      "nights": 4,
+      "leave": 3,
+      "fullDays": 3,
+      "fare": "성인 2인 왕복 표시가 1,423,800원. 출국편 목록 기준.",
+      "flight": "1월 1일(금) 인천 17:20 → 푸껫 21:50 대한항공 직항 표시. 1월 5일(화) 푸껫 출발로 검색했으며 귀국편 시각과 인천 도착일은 미확인.",
+      "evidence": "2026년 12월 3일 14:34 한국시간 조회. 출국편 목록에서만 확인했다. 체크인이 자정을 넘겨도 1월 1일 밤 객실을 예약할 때 4박이다. 다음 날인 1월 6일(수) 인천 도착 가정에서 연차는 1월 4일, 1월 5일, 1월 6일 총 3일이다. 실제 왕복 판매가, 공동 위탁 15kg 한 개 포함 여부, 숙소와 총액은 미확인이다.",
+      "source": "https://www.google.com/travel/flights/search?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhogEgoyMDI3LTAxLTAxKABqBwgBEgNJQ05yBwgBEgNIS1QaIBIKMjAyNy0wMS0wNSgAagcIARIDSEtUcgcIARIDSUNOQAFAAUgBmAEB",
+      "stays": [
+        {
+          "id": "kata",
+          "name": "카타 해변 한 곳 4박",
+          "cost": "4박 객실료 미확인. 공항에서 카타까지 공항공사 리무진 게시가 편도 1,000바트. 올드타운 왕복 택시와 공항 복귀 차량은 별도 견적. 팡아만 투어 공개 시작가 1인 3,950바트이며 날짜별 요금은 미확인.",
+          "transport": "늦은 도착과 귀국일에는 사전 예약 차량을 이용한다. 카타에서는 도보, 전망대와 올드타운은 택시를 이용한다.",
+          "moves": 0,
+          "tradeoff": "객실을 옮기는 데 쓰는 시간을 아낀다. 첫날 밤 공항에서 더 멀리 이동하고, 올드타운을 보려면 별도 차량 왕복이 필요하다.",
+          "days": [
+            {
+              "title": "저녁 도착과 체크인",
+              "date": "2027-01-01",
+              "target": "카타 해변에 도착해 첫날 밤을 잔다.",
+              "first": "자정 이후에도 체크인할 수 있는 숙소를 골라 도착일 밤부터 예약한다.",
+              "legs": [
+                {
+                  "from": "푸껫공항 국제선 터미널",
+                  "to": "카타 해변 숙소 권역",
+                  "mode": "택시",
+                  "time": "약 50~70분",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=Phuket+International+Airport+International+Terminal&destination=Kata+Beach%2C+Phuket&travelmode=driving"
+                }
+              ],
+              "timeline": [
+                {
+                  "time": "14:20 한국",
+                  "title": "인천공항 도착 목표",
+                  "note": "수하물 접수와 출국 심사에 3시간을 잡고 공항에서 이른 저녁을 먹는다."
+                },
+                {
+                  "time": "17:20 한국",
+                  "title": "대한항공 직항 출발",
+                  "note": "출국편 목록에 표시된 시각이다."
+                },
+                {
+                  "time": "21:50 태국",
+                  "title": "푸껫 도착",
+                  "note": "입국 심사와 가방 수령 후 사전 예약 차량 또는 공식 택시 승차장으로 간다."
+                },
+                {
+                  "time": "숙소 도착 후",
+                  "title": "체크인과 휴식",
+                  "note": "배가 고프면 공항에서 사 둔 간단한 음식으로 식사하고 쉰다."
+                }
+              ],
+              "alternative": "자정을 넘길 것 같으면 숙소와 기사에게 도착 시각을 알린다. 항공편이 지연돼도 첫날 객실을 유지하도록 사전에 확인한다.",
+              "pins": [
+                {
+                  "name": "인천공항 제2여객터미널",
+                  "lat": 37.46847,
+                  "lng": 126.43474
+                },
+                {
+                  "name": "푸껫공항 국제선 터미널",
+                  "lat": 8.10581,
+                  "lng": 98.30555
+                },
+                {
+                  "name": "카타 해변",
+                  "lat": 7.819516,
+                  "lng": 98.298162
+                }
+              ]
+            },
+            {
+              "title": "카타 해변과 카론 전망대",
+              "date": "2027-01-02",
+              "target": "해변을 천천히 걷고 전망대에서 세 해안을 내려다본다.",
+              "first": "숙소 근처에서 아침을 먹고 해변으로 간다.",
+              "legs": [
+                {
+                  "from": "카타 해변",
+                  "to": "카론 전망대",
+                  "mode": "택시",
+                  "time": "약 10~15분",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=Kata+Beach%2C+Phuket&destination=Karon+View+Point%2C+Phuket&travelmode=driving"
+                },
+                {
+                  "from": "카론 전망대",
+                  "to": "카타 해변",
+                  "mode": "택시",
+                  "time": "약 10~15분",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=Karon+View+Point%2C+Phuket&destination=Kata+Beach%2C+Phuket&travelmode=driving"
+                }
+              ],
+              "timeline": [
+                {
+                  "time": "09:00",
+                  "title": "카타 해변 산책",
+                  "note": "북쪽에서 시작해 해변을 30~45분 걷는다. 수영은 현장 깃발과 구조요원 안내를 따른다."
+                },
+                {
+                  "time": "12:00",
+                  "title": "카타에서 점심",
+                  "note": "해변 안쪽 식당에서 국수나 볶음밥을 먹고 한낮에는 숙소나 카페에서 쉰다."
+                },
+                {
+                  "time": "15:45",
+                  "title": "카론 전망대",
+                  "note": "왕복 차량을 잡아 카타야이, 카타노이, 카론 해안을 보고 돌아온다."
+                },
+                {
+                  "time": "18:30",
+                  "title": "카타에서 저녁",
+                  "note": "숙소로 걸어갈 수 있는 곳에서 식사한다."
+                }
+              ],
+              "alternative": "15시 30분에도 비나 낮은 구름으로 조망이 어렵다면 전망대를 생략한다. 비가 그치면 숙소 가까운 해변 입구만 짧게 걷는다.",
+              "pins": [
+                {
+                  "name": "카타 해변",
+                  "lat": 7.819516,
+                  "lng": 98.298162
+                },
+                {
+                  "name": "카론 전망대",
+                  "lat": 7.79725,
+                  "lng": 98.30218
+                }
+              ]
+            },
+            {
+              "title": "올드타운 골목과 타이후아 박물관",
+              "date": "2027-01-03",
+              "target": "옛 상점가와 박물관을 걸어서 보고 현지 음식을 맛본다.",
+              "first": "박물관과 일요시장 운영 여부를 확인한다.",
+              "legs": [
+                {
+                  "from": "카타 해변",
+                  "to": "올드타운 탈랑 거리",
+                  "mode": "택시",
+                  "time": "약 30~50분",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=Kata+Beach%2C+Phuket&destination=Thalang+Road%2C+Talat+Yai%2C+Phuket&travelmode=driving"
+                },
+                {
+                  "from": "올드타운 탈랑 거리",
+                  "to": "푸껫 타이후아 박물관",
+                  "mode": "도보",
+                  "time": "약 5~10분",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=Thalang+Road%2C+Talat+Yai%2C+Phuket&destination=Phuket+Thai+Hua+Museum&travelmode=walking"
+                },
+                {
+                  "from": "푸껫 타이후아 박물관",
+                  "to": "올드타운 탈랑 거리",
+                  "mode": "도보",
+                  "time": "약 5~10분",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=Phuket+Thai+Hua+Museum&destination=Thalang+Road%2C+Talat+Yai%2C+Phuket&travelmode=walking"
+                },
+                {
+                  "from": "올드타운 탈랑 거리",
+                  "to": "카타 해변",
+                  "mode": "택시",
+                  "time": "약 30~50분",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=Thalang+Road%2C+Talat+Yai%2C+Phuket&destination=Kata+Beach%2C+Phuket&travelmode=driving"
+                }
+              ],
+              "timeline": [
+                {
+                  "time": "09:00",
+                  "title": "카타에서 아침 식사 후 출발",
+                  "note": "아침을 먹고 탈랑 거리의 상가와 골목을 천천히 걷는다."
+                },
+                {
+                  "time": "10:30",
+                  "title": "타이후아 박물관",
+                  "note": "옛 학교 건물에서 푸껫 화교의 이주와 지역 역사를 살펴본다."
+                },
+                {
+                  "time": "12:15",
+                  "title": "올드타운 점심",
+                  "note": "근처에서 호키엔 볶음면이나 태국 남부식 덮밥을 먹고 카페에서 쉰다."
+                },
+                {
+                  "time": "16:00",
+                  "title": "탈랑 거리 일요시장",
+                  "note": "당일 운영을 확인하고 시장 초입에서 간식을 고른다."
+                },
+                {
+                  "time": "17:30",
+                  "title": "카타로 복귀",
+                  "note": "비가 오면 차가 들어올 수 있는 큰길에서 탄다. 카타에서 저녁을 먹는다."
+                }
+              ],
+              "alternative": "박물관이 휴관이면 탈랑 거리 카페에서 비를 피한다. 이동일이면 시장이나 골목 산책을 줄여 차량 출발 시각을 지킨다.",
+              "pins": [
+                {
+                  "name": "올드타운 탈랑 거리",
+                  "lat": 7.8847639,
+                  "lng": 98.389244
+                },
+                {
+                  "name": "푸껫 타이후아 박물관",
+                  "lat": 7.8856,
+                  "lng": 98.38687
+                },
+                {
+                  "name": "카타 해변",
+                  "lat": 7.819516,
+                  "lng": 98.298162
+                }
+              ]
+            },
+            {
+              "title": "팡아만 카누 또는 카타 해변",
+              "date": "2027-01-04",
+              "target": "기상과 운항이 맞으면 석회암 섬과 동굴을 본다.",
+              "first": "전날 저녁까지 투어 운영사의 출항 여부, 픽업 장소, 취소 조건을 확인한다.",
+              "legs": [
+                {
+                  "from": "카타 해변",
+                  "to": "아오포 선착장",
+                  "mode": "투어 픽업 차량",
+                  "time": "약 60분, 합승 경유에 따라 변동",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=Kata+Beach%2C+Phuket&destination=Ao+Po+Pier%2C+Pa+Klok%2C+Phuket&travelmode=driving"
+                },
+                {
+                  "from": "아오포 선착장",
+                  "to": "카타 해변",
+                  "mode": "투어 픽업 차량",
+                  "time": "약 60분, 합승 경유에 따라 변동",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=Ao+Po+Pier%2C+Pa+Klok%2C+Phuket&destination=Kata+Beach%2C+Phuket&travelmode=driving"
+                },
+                {
+                  "from": "카타 해변",
+                  "to": "카론 전망대",
+                  "mode": "택시",
+                  "time": "약 10~15분, 육상 대안",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=Kata+Beach%2C+Phuket&destination=Karon+View+Point%2C+Phuket&travelmode=driving"
+                },
+                {
+                  "from": "카론 전망대",
+                  "to": "카타 해변",
+                  "mode": "택시",
+                  "time": "약 10~15분, 육상 대안",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=Karon+View+Point%2C+Phuket&destination=Kata+Beach%2C+Phuket&travelmode=driving"
+                }
+              ],
+              "timeline": [
+                {
+                  "time": "08:30",
+                  "title": "카타에서 아침",
+                  "note": "숙소 근처에서 먹고 출발 전까지 해변 입구를 짧게 걷는다."
+                },
+                {
+                  "time": "10:20~11:15",
+                  "title": "운영사 안내 픽업",
+                  "note": "공개 일정의 구간이다. 실제 기사 도착 시간과 선착장은 예약 확인서를 따른다."
+                },
+                {
+                  "time": "정오~저녁",
+                  "title": "팡아만과 카누",
+                  "note": "배에서 가벼운 점심을 먹고, 조석에 맞춰 동굴과 석호를 둘러본다. 저녁은 투어에 포함된 식사를 이용한다."
+                },
+                {
+                  "time": "21:00~21:30",
+                  "title": "카타 복귀 예상",
+                  "note": "공개 일정의 숙소 복귀 구간이다. 복귀 후 다음 날 공항 차량을 재확인한다."
+                }
+              ],
+              "alternative": "오전 9시까지 운항과 픽업이 확인되지 않거나 운영사가 파도나 바람으로 취소하면 선착장에 가지 않는다. 카타에서 점심을 먹고 15시 30분에 비와 시야가 괜찮을 때만 카론 전망대를 다녀온다.",
+              "pins": [
+                {
+                  "name": "카타 해변",
+                  "lat": 7.819516,
+                  "lng": 98.298162
+                },
+                {
+                  "name": "아오포 선착장",
+                  "lat": 8.05932,
+                  "lng": 98.43626
+                },
+                {
+                  "name": "카론 전망대",
+                  "lat": 7.79725,
+                  "lng": 98.30218
+                }
+              ]
+            },
+            {
+              "title": "카타에서 오전을 보내고 출국",
+              "date": "2027-01-05",
+              "target": "공항 여유 시간을 확보하고 현지 마지막 날에는 카타 권역에 머문다.",
+              "first": "귀국편이 늦은 밤으로 확인된 경우에만 아래 오후 일정을 사용한다.",
+              "legs": [
+                {
+                  "from": "카타 해변 숙소 권역",
+                  "to": "푸껫공항 국제선 터미널",
+                  "mode": "택시",
+                  "time": "약 50~70분, 정체 여유 별도",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=Kata+Beach%2C+Phuket&destination=Phuket+International+Airport+International+Terminal&travelmode=driving"
+                }
+              ],
+              "timeline": [
+                {
+                  "time": "09:00",
+                  "title": "카타 해변 아침 산책",
+                  "note": "숙소 근처에서 아침을 먹고 해변을 짧게 걷는다."
+                },
+                {
+                  "time": "11:00",
+                  "title": "체크아웃과 짐 보관",
+                  "note": "숙소의 실제 체크아웃 시각을 확인하고 가방을 로비에 맡긴다."
+                },
+                {
+                  "time": "12:30",
+                  "title": "점심과 카페",
+                  "note": "카타에서 점심을 먹고 실내에서 쉬다가 맡긴 가방을 찾는다."
+                },
+                {
+                  "time": "18:00",
+                  "title": "공항 차량 출발 예시",
+                  "note": "23:25 출발편이 확인된 경우 20:25까지 공항 도착을 목표로 한다. 체크인과 보안 검색 후 저녁을 먹는다."
+                },
+                {
+                  "time": "출발 시각 미확인",
+                  "title": "인천행 탑승",
+                  "note": "다른 날짜에 확인된 23:25 출발은 시간 배분에만 참고한다."
+                }
+              ],
+              "alternative": "공항행 도로가 막히거나 폭우가 예상되면 오후 휴식을 줄이고 차량을 앞당긴다. 더 이른 비행편을 선택하면 출발 3시간 전 공항 도착부터 역산한다.",
+              "pins": [
+                {
+                  "name": "카타 해변",
+                  "lat": 7.819516,
+                  "lng": 98.298162
+                },
+                {
+                  "name": "푸껫공항 국제선 터미널",
+                  "lat": 8.10581,
+                  "lng": 98.30555
+                }
+              ]
+            },
+            {
+              "title": "인천 귀국 예정일",
+              "date": "2027-01-06",
+              "target": "전날 밤 푸껫 출발편으로 다음 날 아침에 도착하는 경우의 동선이다.",
+              "first": "항공권에 찍힌 한국 도착 날짜와 터미널을 다시 확인한다.",
+              "legs": [
+                {
+                  "from": "인천공항 제2여객터미널",
+                  "to": "인천공항 제2터미널 공항철도역",
+                  "mode": "도보",
+                  "time": "터미널 내 표지판을 따름",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=Incheon+International+Airport+Terminal+2&destination=Incheon+International+Airport+Terminal+2+Station&travelmode=walking"
+                }
+              ],
+              "timeline": [
+                {
+                  "time": "아침, 시각 미확인",
+                  "title": "입국과 수하물 수령",
+                  "note": "도착 후 입국 심사와 15kg 공동 위탁 가방 수령을 마친다."
+                },
+                {
+                  "time": "입국 후",
+                  "title": "아침과 귀가",
+                  "note": "시간이 맞으면 터미널에서 아침을 먹고 지하 교통센터의 공항철도나 버스로 이동한다."
+                }
+              ],
+              "alternative": "입국 대기를 감안해 공항 도착 후 1~2시간 이내의 예약을 피한다. 지연으로 도착일이 바뀌면 한국 연차를 다시 계산한다.",
+              "pins": [
+                {
+                  "name": "인천공항 제2여객터미널",
+                  "lat": 37.46847,
+                  "lng": 126.43474
+                },
+                {
+                  "name": "인천공항 제2터미널 공항철도역",
+                  "lat": 37.46894,
+                  "lng": 126.43348
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "town-kata",
+          "name": "올드타운 2박과 카타 해변 2박",
+          "cost": "두 숙소의 4박 합계 미확인. 공항에서 시내까지 공항공사 리무진 게시가 편도 650바트. 올드타운에서 카타로 이동하는 차량과 공항 복귀 차량은 별도 견적. 팡아만 투어 공개 시작가 1인 3,950바트이며 날짜별 요금은 미확인.",
+          "transport": "공항에서 올드타운까지 예약 차량을 타고 구시가에서는 걷는다. 체크아웃 날 한 번 차량으로 카타에 옮긴다.",
+          "moves": 1,
+          "tradeoff": "첫날 밤 공항에서 가까운 시내에 도착하고 올드타운 산책은 도보로 해결한다. 중간에 체크아웃과 짐 보관, 새 숙소 체크인이 필요하다.",
+          "days": [
+            {
+              "title": "저녁 도착과 체크인",
+              "date": "2027-01-01",
+              "target": "올드타운에 도착해 첫날 밤을 잔다.",
+              "first": "자정 이후에도 체크인할 수 있는 숙소를 골라 도착일 밤부터 예약한다.",
+              "legs": [
+                {
+                  "from": "푸껫공항 국제선 터미널",
+                  "to": "올드타운 숙소 권역",
+                  "mode": "택시",
+                  "time": "약 45~65분",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=Phuket+International+Airport+International+Terminal&destination=Thalang+Road%2C+Talat+Yai%2C+Phuket&travelmode=driving"
+                }
+              ],
+              "timeline": [
+                {
+                  "time": "14:20 한국",
+                  "title": "인천공항 도착 목표",
+                  "note": "수하물 접수와 출국 심사에 3시간을 잡고 공항에서 이른 저녁을 먹는다."
+                },
+                {
+                  "time": "17:20 한국",
+                  "title": "대한항공 직항 출발",
+                  "note": "출국편 목록에 표시된 시각이다."
+                },
+                {
+                  "time": "21:50 태국",
+                  "title": "푸껫 도착",
+                  "note": "입국 심사와 가방 수령 후 사전 예약 차량 또는 공식 택시 승차장으로 간다."
+                },
+                {
+                  "time": "숙소 도착 후",
+                  "title": "체크인과 휴식",
+                  "note": "배가 고프면 공항에서 사 둔 간단한 음식으로 식사하고 쉰다."
+                }
+              ],
+              "alternative": "자정을 넘길 것 같으면 숙소와 기사에게 도착 시각을 알린다. 항공편이 지연돼도 첫날 객실을 유지하도록 사전에 확인한다.",
+              "pins": [
+                {
+                  "name": "인천공항 제2여객터미널",
+                  "lat": 37.46847,
+                  "lng": 126.43474
+                },
+                {
+                  "name": "푸껫공항 국제선 터미널",
+                  "lat": 8.10581,
+                  "lng": 98.30555
+                },
+                {
+                  "name": "올드타운 탈랑 거리",
+                  "lat": 7.8847639,
+                  "lng": 98.389244
+                }
+              ]
+            },
+            {
+              "title": "올드타운 골목과 타이후아 박물관",
+              "date": "2027-01-02",
+              "target": "옛 상점가와 박물관을 걸어서 보고 현지 음식을 맛본다.",
+              "first": "박물관과 일요시장 운영 여부를 확인한다.",
+              "legs": [
+                {
+                  "from": "올드타운 탈랑 거리",
+                  "to": "푸껫 타이후아 박물관",
+                  "mode": "도보",
+                  "time": "약 5~10분",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=Thalang+Road%2C+Talat+Yai%2C+Phuket&destination=Phuket+Thai+Hua+Museum&travelmode=walking"
+                },
+                {
+                  "from": "푸껫 타이후아 박물관",
+                  "to": "올드타운 탈랑 거리",
+                  "mode": "도보",
+                  "time": "약 5~10분",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=Phuket+Thai+Hua+Museum&destination=Thalang+Road%2C+Talat+Yai%2C+Phuket&travelmode=walking"
+                }
+              ],
+              "timeline": [
+                {
+                  "time": "09:00",
+                  "title": "올드타운에서 아침 식사",
+                  "note": "아침을 먹고 탈랑 거리의 상가와 골목을 천천히 걷는다."
+                },
+                {
+                  "time": "10:30",
+                  "title": "타이후아 박물관",
+                  "note": "옛 학교 건물에서 푸껫 화교의 이주와 지역 역사를 살펴본다."
+                },
+                {
+                  "time": "12:15",
+                  "title": "올드타운 점심",
+                  "note": "근처에서 호키엔 볶음면이나 태국 남부식 덮밥을 먹고 카페에서 쉰다."
+                },
+                {
+                  "time": "17:30",
+                  "title": "올드타운에서 저녁",
+                  "note": "숙소 주변에서 식사하고 다음 날 이동 차량과 짐 보관을 확인한다."
+                }
+              ],
+              "alternative": "박물관이 휴관이면 탈랑 거리 카페에서 비를 피한다. 이동일이면 시장이나 골목 산책을 줄여 차량 출발 시각을 지킨다.",
+              "pins": [
+                {
+                  "name": "올드타운 탈랑 거리",
+                  "lat": 7.8847639,
+                  "lng": 98.389244
+                },
+                {
+                  "name": "푸껫 타이후아 박물관",
+                  "lat": 7.8856,
+                  "lng": 98.38687
+                }
+              ]
+            },
+            {
+              "title": "일요시장과 카타 이동",
+              "date": "2027-01-03",
+              "target": "올드타운에서 여유 있게 보내고 두 번째 숙소로 옮긴다.",
+              "first": "체크아웃 전에 짐 보관과 시장 통제 구역 밖 승차 장소를 정한다.",
+              "legs": [
+                {
+                  "from": "올드타운 탈랑 거리",
+                  "to": "푸껫 타이후아 박물관",
+                  "mode": "도보",
+                  "time": "약 5~10분",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=Thalang+Road%2C+Talat+Yai%2C+Phuket&destination=Phuket+Thai+Hua+Museum&travelmode=walking"
+                },
+                {
+                  "from": "푸껫 타이후아 박물관",
+                  "to": "올드타운 탈랑 거리",
+                  "mode": "도보",
+                  "time": "약 5~10분",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=Phuket+Thai+Hua+Museum&destination=Thalang+Road%2C+Talat+Yai%2C+Phuket&travelmode=walking"
+                },
+                {
+                  "from": "올드타운 탈랑 거리",
+                  "to": "카타 해변",
+                  "mode": "택시",
+                  "time": "약 30~50분",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=Thalang+Road%2C+Talat+Yai%2C+Phuket&destination=Kata+Beach%2C+Phuket&travelmode=driving"
+                }
+              ],
+              "timeline": [
+                {
+                  "time": "09:30",
+                  "title": "올드타운에서 아침",
+                  "note": "짐을 정리해 맡긴 뒤 전날 놓친 골목의 상점과 건물을 본다."
+                },
+                {
+                  "time": "12:00",
+                  "title": "점심과 휴식",
+                  "note": "크라비 거리와 탈랑 거리 사이에서 점심을 먹는다. 비가 오고 박물관을 아직 못 봤다면 이때 들른다."
+                },
+                {
+                  "time": "16:00",
+                  "title": "탈랑 거리 일요시장",
+                  "note": "운영하면 초입에서 간식을 먹고 약 1시간 둘러본다."
+                },
+                {
+                  "time": "17:30",
+                  "title": "카타로 출발",
+                  "note": "짐을 찾고 통제 구역 밖에서 차량에 탄다. 체크인 후 카타에서 저녁을 먹는다."
+                }
+              ],
+              "alternative": "16시에도 비가 계속되거나 도로 통제가 길어지면 시장을 생략하고 미리 정한 장소에서 차량에 탄다.",
+              "pins": [
+                {
+                  "name": "올드타운 탈랑 거리",
+                  "lat": 7.8847639,
+                  "lng": 98.389244
+                },
+                {
+                  "name": "푸껫 타이후아 박물관",
+                  "lat": 7.8856,
+                  "lng": 98.38687
+                },
+                {
+                  "name": "카타 해변",
+                  "lat": 7.819516,
+                  "lng": 98.298162
+                }
+              ]
+            },
+            {
+              "title": "팡아만 카누 또는 카타 해변",
+              "date": "2027-01-04",
+              "target": "기상과 운항이 맞으면 석회암 섬과 동굴을 본다.",
+              "first": "전날 저녁까지 투어 운영사의 출항 여부, 픽업 장소, 취소 조건을 확인한다.",
+              "legs": [
+                {
+                  "from": "카타 해변",
+                  "to": "아오포 선착장",
+                  "mode": "투어 픽업 차량",
+                  "time": "약 60분, 합승 경유에 따라 변동",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=Kata+Beach%2C+Phuket&destination=Ao+Po+Pier%2C+Pa+Klok%2C+Phuket&travelmode=driving"
+                },
+                {
+                  "from": "아오포 선착장",
+                  "to": "카타 해변",
+                  "mode": "투어 픽업 차량",
+                  "time": "약 60분, 합승 경유에 따라 변동",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=Ao+Po+Pier%2C+Pa+Klok%2C+Phuket&destination=Kata+Beach%2C+Phuket&travelmode=driving"
+                },
+                {
+                  "from": "카타 해변",
+                  "to": "카론 전망대",
+                  "mode": "택시",
+                  "time": "약 10~15분, 육상 대안",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=Kata+Beach%2C+Phuket&destination=Karon+View+Point%2C+Phuket&travelmode=driving"
+                },
+                {
+                  "from": "카론 전망대",
+                  "to": "카타 해변",
+                  "mode": "택시",
+                  "time": "약 10~15분, 육상 대안",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=Karon+View+Point%2C+Phuket&destination=Kata+Beach%2C+Phuket&travelmode=driving"
+                }
+              ],
+              "timeline": [
+                {
+                  "time": "08:30",
+                  "title": "카타에서 아침",
+                  "note": "숙소 근처에서 먹고 출발 전까지 해변 입구를 짧게 걷는다."
+                },
+                {
+                  "time": "10:20~11:15",
+                  "title": "운영사 안내 픽업",
+                  "note": "공개 일정의 구간이다. 실제 기사 도착 시간과 선착장은 예약 확인서를 따른다."
+                },
+                {
+                  "time": "정오~저녁",
+                  "title": "팡아만과 카누",
+                  "note": "배에서 가벼운 점심을 먹고, 조석에 맞춰 동굴과 석호를 둘러본다. 저녁은 투어에 포함된 식사를 이용한다."
+                },
+                {
+                  "time": "21:00~21:30",
+                  "title": "카타 복귀 예상",
+                  "note": "공개 일정의 숙소 복귀 구간이다. 복귀 후 다음 날 공항 차량을 재확인한다."
+                }
+              ],
+              "alternative": "오전 9시까지 운항과 픽업이 확인되지 않거나 운영사가 파도나 바람으로 취소하면 선착장에 가지 않는다. 카타에서 점심을 먹고 15시 30분에 비와 시야가 괜찮을 때만 카론 전망대를 다녀온다.",
+              "pins": [
+                {
+                  "name": "카타 해변",
+                  "lat": 7.819516,
+                  "lng": 98.298162
+                },
+                {
+                  "name": "아오포 선착장",
+                  "lat": 8.05932,
+                  "lng": 98.43626
+                },
+                {
+                  "name": "카론 전망대",
+                  "lat": 7.79725,
+                  "lng": 98.30218
+                }
+              ]
+            },
+            {
+              "title": "카타에서 오전을 보내고 출국",
+              "date": "2027-01-05",
+              "target": "공항 여유 시간을 확보하고 현지 마지막 날에는 카타 권역에 머문다.",
+              "first": "귀국편이 늦은 밤으로 확인된 경우에만 아래 오후 일정을 사용한다.",
+              "legs": [
+                {
+                  "from": "카타 해변 숙소 권역",
+                  "to": "푸껫공항 국제선 터미널",
+                  "mode": "택시",
+                  "time": "약 50~70분, 정체 여유 별도",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=Kata+Beach%2C+Phuket&destination=Phuket+International+Airport+International+Terminal&travelmode=driving"
+                }
+              ],
+              "timeline": [
+                {
+                  "time": "09:00",
+                  "title": "카타 해변 아침 산책",
+                  "note": "숙소 근처에서 아침을 먹고 해변을 짧게 걷는다."
+                },
+                {
+                  "time": "11:00",
+                  "title": "체크아웃과 짐 보관",
+                  "note": "숙소의 실제 체크아웃 시각을 확인하고 가방을 로비에 맡긴다."
+                },
+                {
+                  "time": "12:30",
+                  "title": "점심과 카페",
+                  "note": "카타에서 점심을 먹고 실내에서 쉬다가 맡긴 가방을 찾는다."
+                },
+                {
+                  "time": "18:00",
+                  "title": "공항 차량 출발 예시",
+                  "note": "23:25 출발편이 확인된 경우 20:25까지 공항 도착을 목표로 한다. 체크인과 보안 검색 후 저녁을 먹는다."
+                },
+                {
+                  "time": "출발 시각 미확인",
+                  "title": "인천행 탑승",
+                  "note": "다른 날짜에 확인된 23:25 출발은 시간 배분에만 참고한다."
+                }
+              ],
+              "alternative": "공항행 도로가 막히거나 폭우가 예상되면 오후 휴식을 줄이고 차량을 앞당긴다. 더 이른 비행편을 선택하면 출발 3시간 전 공항 도착부터 역산한다.",
+              "pins": [
+                {
+                  "name": "카타 해변",
+                  "lat": 7.819516,
+                  "lng": 98.298162
+                },
+                {
+                  "name": "푸껫공항 국제선 터미널",
+                  "lat": 8.10581,
+                  "lng": 98.30555
+                }
+              ]
+            },
+            {
+              "title": "인천 귀국 예정일",
+              "date": "2027-01-06",
+              "target": "전날 밤 푸껫 출발편으로 다음 날 아침에 도착하는 경우의 동선이다.",
+              "first": "항공권에 찍힌 한국 도착 날짜와 터미널을 다시 확인한다.",
+              "legs": [
+                {
+                  "from": "인천공항 제2여객터미널",
+                  "to": "인천공항 제2터미널 공항철도역",
+                  "mode": "도보",
+                  "time": "터미널 내 표지판을 따름",
+                  "url": "https://www.google.com/maps/dir/?api=1&origin=Incheon+International+Airport+Terminal+2&destination=Incheon+International+Airport+Terminal+2+Station&travelmode=walking"
+                }
+              ],
+              "timeline": [
+                {
+                  "time": "아침, 시각 미확인",
+                  "title": "입국과 수하물 수령",
+                  "note": "도착 후 입국 심사와 15kg 공동 위탁 가방 수령을 마친다."
+                },
+                {
+                  "time": "입국 후",
+                  "title": "아침과 귀가",
+                  "note": "시간이 맞으면 터미널에서 아침을 먹고 지하 교통센터의 공항철도나 버스로 이동한다."
+                }
+              ],
+              "alternative": "입국 대기를 감안해 공항 도착 후 1~2시간 이내의 예약을 피한다. 지연으로 도착일이 바뀌면 한국 연차를 다시 계산한다.",
+              "pins": [
+                {
+                  "name": "인천공항 제2여객터미널",
+                  "lat": 37.46847,
+                  "lng": 126.43474
+                },
+                {
+                  "name": "인천공항 제2터미널 공항철도역",
+                  "lat": 37.46894,
+                  "lng": 126.43348
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "우주항공청 2027년 월력요항",
+      "url": "https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_01_04/view.do?plcyBrfNo=431"
+    },
+    {
+      "label": "대한항공 무료 위탁 수하물 규정",
+      "url": "https://www.koreanair.com/contents/plan-your-travel/baggage/checked-baggage/free-baggage"
+    },
+    {
+      "label": "1월 7일 출국과 1월 11일 푸껫 출발 예약 옵션 조회 출처",
+      "url": "https://www.google.com/travel/flights/search?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhogEgoyMDI3LTAxLTA3KABqBwgBEgNJQ05yBwgBEgNIS1QaIBIKMjAyNy0wMS0xMSgAagcIARIDSEtUcgcIARIDSUNOQAFAAUgBmAEB"
+    },
+    {
+      "label": "1월 28일 출국과 2월 1일 푸껫 출발 예약 옵션 조회 출처",
+      "url": "https://www.google.com/travel/flights/search?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhogEgoyMDI3LTAxLTI4KABqBwgBEgNJQ05yBwgBEgNIS1QaIBIKMjAyNy0wMi0wMSgAagcIARIDSEtUcgcIARIDSUNOQAFAAUgBmAEB"
+    },
+    {
+      "label": "2월 11일 출국과 2월 15일 푸껫 출발 예약 옵션 조회 출처",
+      "url": "https://www.google.com/travel/flights/search?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhogEgoyMDI3LTAyLTExKABqBwgBEgNJQ05yBwgBEgNIS1QaIBIKMjAyNy0wMi0xNSgAagcIARIDSEtUcgcIARIDSUNOQAFAAUgBmAEB"
+    },
+    {
+      "label": "2월 18일 출국과 2월 22일 푸껫 출발 예약 옵션 조회 출처",
+      "url": "https://www.google.com/travel/flights/search?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhogEgoyMDI3LTAyLTE4KABqBwgBEgNJQ05yBwgBEgNIS1QaIBIKMjAyNy0wMi0yMigAagcIARIDSEtUcgcIARIDSUNOQAFAAUgBmAEB"
+    },
+    {
+      "label": "푸껫공항 공항 출발 리무진 게시 요금",
+      "url": "https://phuket.airportthai.co.th/service/transportation/detail/160"
+    },
+    {
+      "label": "푸껫공항 공식 택시 승차 지점",
+      "url": "https://phuket.airportthai.co.th/service/transportation/detail/211"
+    },
+    {
+      "label": "인천공항 입국 후 교통과 입국 소요시간 안내",
+      "url": "https://www.airport.kr/ap_ko/975/subview.do"
+    },
+    {
+      "label": "태국정부관광청 카타 해변과 차량 소요시간",
+      "url": "https://www.thailandtravel.or.jp/kata-beach/"
+    },
+    {
+      "label": "태국정부관광청 카론 전망대",
+      "url": "https://www.tourismthailand.org/Attraction/karon-viewpoint"
+    },
+    {
+      "label": "태국정부관광청 올드타운과 탈랑 거리 일요시장",
+      "url": "https://www.tourismthailand.org/Attraction/phuket-old-town"
+    },
+    {
+      "label": "태국정부관광청 타이후아 박물관",
+      "url": "https://thai.tourismthailand.org/Attraction/พิพิธภัณฑ์ภูเก็ตไทยหัว"
+    },
+    {
+      "label": "카타에서 푸껫공항과 아오포 선착장까지 호텔 안내",
+      "url": "https://www.ozohotels.com/phuket/location"
+    },
+    {
+      "label": "팡아만 카누 운영사의 일정, 포함 항목과 시작가",
+      "url": "https://johngray-seacanoe.com/tour/hong-by-starlight/"
+    },
+    {
+      "label": "카타 해변 좌표",
+      "url": "https://windowonphuket.com/kata-beach-phuket/"
+    },
+    {
+      "label": "카론 전망대 지도 좌표",
+      "url": "https://mapcarta.com/N1562239992"
+    },
+    {
+      "label": "탈랑 거리 지도 좌표",
+      "url": "https://thailandnavigator.com/places/thalang-road-phuket"
+    },
+    {
+      "label": "타이후아 박물관 지도 좌표",
+      "url": "https://mapcarta.com/W1020885012"
+    },
+    {
+      "label": "아오포 선착장 지도 좌표",
+      "url": "https://mapcarta.com/N701552280"
+    },
+    {
+      "label": "푸껫공항 국제선 터미널 지도 좌표",
+      "url": "https://mapcarta.com/W152933073"
+    },
+    {
+      "label": "인천공항 제2여객터미널 지도 좌표",
+      "url": "https://mapcarta.com/N5583687622"
+    },
+    {
+      "label": "인천공항 제2터미널 공항철도역 지도 좌표",
+      "url": "https://mapcarta.com/N5919544839"
+    }
+  ]
+}
