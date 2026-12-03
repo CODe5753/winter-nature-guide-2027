@@ -8,10 +8,11 @@ for ext in ['css','js']:
 pts=[('나하공항',26.2066,127.6461),('나하 시내 숙소 권역',26.2133,127.6791),('만자모 방문센터',26.5031,127.8515),('모토부 숙소 권역',26.686,127.882),('해양박공원 북문 권역',26.6955,127.8795),('비세 후쿠기 가로수길 입구 권역',26.7034,127.8805)]
 flights=[('F1','2027-02-25',3,967048,'13:20','15:50','13:35','15:55','가는 편 위탁 유료, 오는 편 포함. 중량과 추가금 미확인.'),('F2','2027-01-20',4,1011800,'11:50','14:25','12:40','14:55','가는 편 위탁 2개 표시. 중량과 귀국편 위탁 조건 미확인.')]; routefile=A/'segments.json';cache=json.loads(routefile.read_text()) if routefile.exists() else {}; data={};summ='';sections='';cards='';rows=list(csv.DictReader((P.parent/'revision/date-screening.csv').open(encoding='utf-8-sig')))
 for fid,start,n,price,depart,land,back,home,bag in flights:
+ if len(pts)==6: pts.append(('후쿠슈엔 정원 주변',26.21797,127.67594))
  date=dt.date.fromisoformat(start); dates=[date+dt.timedelta(days=i) for i in range(n+1)];leave=[d for d in dates if d.weekday()<5];leaveStr=', '.join(f'{d.month}/{d.day}({"월화수목금토일"[d.weekday()]})' for d in leave); url=next(r['Google 항공편 출처'] for r in rows if r['목적지']=='OKA' and r['출국일']==start and r['현지 귀국편 출발일']==str(dates[-1]));cards+=f'<article class="flight" data-n="{n}" data-p="{price}" data-l="{len(leave)}"><b>{fid}　{price:,}원</b><p>{start} 인천 {depart} → 나하 {land}<br>{dates[-1]} 나하 {back} → 인천 {home}</p><small>성인 2명 직항 왕복 표시가 / 양국 시차 없음<br>{bag}</small><br><a href="{html.escape(url)}">같은 날짜 항공편 조회 ↗</a></article>'
  for split in [0,1]:
   key=f'{fid}-{split+1}';name=['나하 한 숙소','북부 숙박'][split];days=[[0,1],[1,2,1],[1,4,5,1],[1,0]] if not split else [[0,1],[1,2,3],[3,5,4,1],[1,0]]
-  if n==4: days=([[0,1],[1,2,1],[1,4,1],[1,5,1],[1,0]] if not split else [[0,1],[1,2,3],[3,5,3],[3,4,1],[1,0]])
+  if n==4: days=([[0,1],[1,2,1],[1,4,5,1],[1,6,1],[1,0]] if not split else [[0,1],[1,2,3],[3,5,3],[3,4,1],[1,0]])
   blocks='';distance=0;minutes=0;details=[]
   for i,stops in enumerate(days):
    legs=[];line='';drive=0
