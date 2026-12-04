@@ -1,0 +1,409 @@
+{
+  "city": "푸껫",
+  "hotels": [
+    {
+      "id": "ozo-phuket",
+      "name": "OZO Phuket",
+      "area": "카타 해변",
+      "agoda": "https://www.agoda.com/ozo-phuket/hotel/phuket-th.html",
+      "review": "아고다와 트립닷컴 투숙객은 뒤쪽 출입구로 카타 해변까지 걸어가기 쉽고 정문 쪽에 야시장과 식당이 가까운 점을 좋게 평가했다. 체크아웃 후 짐 보관과 샤워실을 이용했다는 후기도 있다.",
+      "drawback": "트립닷컴 슈페리어 킹 투숙객은 발코니가 없고 창문이 열리지 않아 수영복 말리기가 불편했다고 했다. 도로 소음 후기도 있어 조용한 객실을 원하면 배정 방향을 확인한다.",
+      "reviewSource": "https://us.trip.com/hotels/phuket-hotel-detail-35029089/ozo-phuket/review.html",
+      "priceSource": "https://www.makemytrip.global/hotels-international/en-th/thailand/phuket-hotels/ozo_phuket-details.html",
+      "unit": "성인 2인 객실 1개 · 1박",
+      "currency": "THB",
+      "nightLow": 3200,
+      "nightHigh": 13700,
+      "rateNote": "예산용 참고 범위다. 하단은 다른 날짜의 MakeMyTrip 슈페리어 킹 조식 포함 표시가 2,698바트에 세금·수수료 504바트를 더한 사례다. 상단은 Axel 비교표의 1월 8~10일 Booking.com 표시액 802.88달러를 2박으로 나눈 뒤 12월 3일 크룽스리 시황의 달러당 34.07바트로 환산해 반올림했다. 비교표에서 객실 유형과 조식·세금·취소 조건을 확인하지 못했다. 상단을 넘길 수 있다. 비교표 https://helloaxel.com/en/hotels/phuket/ozo-phuket-1153193 · 환율 https://www.krungsri.com/getmedia/4ed699af-bb1a-43d7-9069-7aeaf445a85b/exchange-rates-03122026-en 공식 객실 안내 https://www.ozohotels.com/phuket/rooms/superior"
+    },
+    {
+      "id": "memory-on-on",
+      "name": "The Memory at On On Hotel",
+      "area": "푸껫 올드타운",
+      "agoda": "https://www.agoda.com/the-memory-at-on-on-hotel/hotel/phuket-th.html",
+      "review": "아고다와 외부 예약 사이트 투숙객은 탈랑 거리 일요시장과 식당을 걸어서 다닐 수 있는 위치, 옛 중국·포르투갈식 건물의 중정과 빈티지 인테리어를 좋게 평가했다.",
+      "drawback": "아고다와 외부 예약 사이트에 옆방 대화나 목재 바닥 발소리가 들렸다는 후기가 있다. 일요시장 시간에는 주변 도로가 통제될 수 있어 짐을 찾을 때 승차 위치를 따로 잡는다.",
+      "reviewSource": "https://en.planetofhotels.com/thailand/phuket-town/memory-hotel",
+      "priceSource": "https://www.google.co.th/travel/hotels/entity/ChkI6sT1vMOGs6nPARoML2cvMTJ2cW04ajdzEAE?g2lb=2502548%2C4258168%2C4260007%2C4274032%2C4305595%2C4306835%2C4317915%2C4328159%2C4330862%2C4364504%2C4366684%2C4371334%2C4381263%2C4386665%2C4395590%2C4397007%2C4398672%2C4401769%2C4403881%2C4270859%2C4284970%2C4316256&gl=th&gsas=1&hl=en&rp=OALCAhwiGg0AAEZFEhMI5Yzc3cjWkgMVuRkHCB2f-w6m&ts=CAEaIgoCGgASHBIUCgcI6g8QChgJEgcI6g8QChgLGAIyAhAAOAEqCQoFOgNUSEIaAA&un=1",
+      "unit": "성인 2인 객실 1개 · 1박",
+      "currency": "THB",
+      "nightLow": 2470,
+      "nightHigh": 3300,
+      "rateNote": "예산용 참고 범위다. 하단은 다른 날짜의 Google 호텔 비교표에 나온 슈페리어 세금·수수료 포함 1박 2,470바트이며, 같은 비교표의 취소 가능 옵션은 2,744바트였다. 상단은 MakeMyTrip의 다른 날짜 숙소 표시액 2,757바트와 세금·수수료 516바트의 합을 반올림했다. 상단 사례의 객실 유형과 조식은 미확인이며 실제 여행일에는 상단을 넘길 수 있다. https://www.makemytrip.global/hotels-international/en-th/thailand/phuket-hotels/the_memory_at_on_on_hotel-details.html 공식 객실 안내 https://www.thememoryhotel.com/en/all-room"
+    }
+  ],
+  "plans": [
+    {
+      "dateId": "2027-01-07",
+      "stayId": "kata",
+      "segments": [
+        {
+          "hotelId": "ozo-phuket",
+          "in": "2027-01-07",
+          "out": "2027-01-10",
+          "availability": "미확인. 아고다와 OZO 공식 예약 엔진(SynXis)에서 지정 날짜의 객실 목록을 열지 못했고 Booking.com은 로봇 확인 화면을 반환했다.",
+          "room": "객실 후보는 슈페리어 킹 또는 트윈(25㎡, 성인 2인). 호텔 공식 안내에 24시간 프런트가 표시된다. 도착이 자정을 넘겨도 이 체크인 날짜의 객실을 잡고 첫날 객실 유지와 자정 이후 입실 가능 여부를 확인한다.",
+          "quote": "지정 날짜의 객실 결제가와 조식·세금 포함 여부 미확인. 숙소의 1박 참고 범위는 예산용이다.",
+          "cancel": "지정 날짜 요금제의 무료 취소 기한, 환불 및 노쇼 조건 미확인.",
+          "datedURL": "https://www.agoda.com/ozo-phuket/hotel/phuket-th.html?checkIn=2027-01-07&checkOut=2027-01-10&adults=2&children=0&rooms=1&currency=THB"
+        }
+      ],
+      "costs": [
+        {
+          "label": "푸껫공항 → 카타 차량",
+          "low": 1000,
+          "high": 1400,
+          "currency": "THB",
+          "note": "성인 2인과 공동 가방 1개, 차량 1대 편도. 공항공사 게시가는 1,000바트이고 상단은 Kata Limousine 승용차 게시가다. 21:50 착륙 후 입국이 늦어질 수 있어 심야 배차와 최종 요금을 확인한다. https://www.katalimousine.com/vehicles-prices.php",
+          "source": "https://phuket.airportthai.co.th/service/transportation/detail/160"
+        },
+        {
+          "label": "카타 → 푸껫공항 차량",
+          "low": 1100,
+          "high": 1400,
+          "currency": "THB",
+          "note": "성인 2인과 공동 가방 1개, 차량 1대 편도. OZO의 1~2인 공항 차량 안내가 1,100바트, Kata Limousine의 카타노이 출발 승용차 게시가 1,400바트 기준. 출발편 시각에 맞춰 픽업과 요금을 확인한다. https://www.ozohotels.com/en/Phuket",
+          "source": "https://www.katalimousine.com/vehicles-prices.php"
+        },
+        {
+          "label": "카타 ↔ 올드타운 차량",
+          "low": 1400,
+          "high": 2200,
+          "currency": "THB",
+          "note": "차량 1대로 편도 2회 합계. 카타노이–푸껫 시내의 업체 게시가(승용차 700바트, 밴 1,100바트)를 구간 예산에 적용했다. 방향·시간·시장 통제에 따라 견적이 달라진다.",
+          "source": "https://www.katalimousine.com/vehicles-prices.php"
+        },
+        {
+          "label": "카타 ↔ 카론 전망대 차량",
+          "low": 400,
+          "high": 800,
+          "currency": "THB",
+          "note": "2인 차량 왕복 1회. 업체가 아닌 인근 호텔 안내의 카론 출발 택시·툭툭 요금을 참고해 카타 출발 편도 200~400바트로 잡았다. 왕복 대기와 실제 요금은 별도 견적이 필요하다.",
+          "source": "https://www.phuket-peachblossom.com/hiking-and-nature-trails-accessible-from-karon-beach/"
+        },
+        {
+          "label": "푸껫 식사·음료·간식",
+          "low": 2640,
+          "high": 4560,
+          "currency": "THB",
+          "note": "2인 기준 점심 3회와 저녁 3회(늦은 귀국편일 때 공항 저녁 1회 포함), 카페 2회와 도착일 간식. 카타 ReBe의 볶음밥·팟타이 190~230바트와 커피 90~120바트를 참고했다. 공항 메뉴는 별도 미확인으로 여유분을 잡았다. OZO 조식은 숙박 예산에 포함된 요금제를 가정했으며, 조식 미포함이면 카타 외부 조식 1인 1회 80~255바트를 추가한다.",
+          "source": "https://rebe-restaurant.com/en/menu/"
+        },
+        {
+          "label": "인천공항 식사",
+          "low": 36000,
+          "high": 76000,
+          "currency": "KRW",
+          "note": "성인 2인의 출국 전 저녁과 귀국 후 시간이 맞을 때의 아침. 제2터미널 푸드코트 방문 메뉴 1인 9,000~18,000원에 간식·음료 여유분을 반영했다. 국내 출발지와 귀가 목적지는 정해지지 않아 국내 공항 접근·귀가 교통비는 미산정이다.",
+          "source": "https://www.diningcode.com/profile.php?rid=xvMxbk0rCIOT"
+        },
+        {
+          "label": "푸껫 타이후아 박물관",
+          "low": 400,
+          "high": 400,
+          "currency": "THB",
+          "note": "태국정부관광청 자료의 외국인 성인 1인 200바트 × 2명, 방문 1회. 카타 해변·올드타운 골목 산책 및 일요시장 구경에는 별도 입장 예산을 잡지 않았다.",
+          "source": "https://www.turismotailandes.org.pt/WebRoot/Store/Shops/1032-180719/MediaGallery/Nova_pasta1/Nova_pasta/E-Brochure_Phuket_En_New.pdf#page=13"
+        },
+        {
+          "label": "공동 위탁 수하물 15kg 1개",
+          "low": 0,
+          "high": 0,
+          "currency": "KRW",
+          "note": "왕복 모두 대한항공 운항편으로 일반석 무료 위탁(승객당 1개 23kg 이하, 세 변 합 158cm 이내)이 적용될 경우의 추가비다. 귀국편과 실제 왕복 운임의 수하물 조건은 미확인으로 다른 항공편의 비용은 미산정이다.",
+          "source": "https://www.koreanair.com/contents/plan-your-travel/baggage/checked-baggage/free-baggage"
+        }
+      ]
+    },
+    {
+      "dateId": "2027-01-07",
+      "stayId": "town-kata",
+      "segments": [
+        {
+          "hotelId": "memory-on-on",
+          "in": "2027-01-07",
+          "out": "2027-01-08",
+          "availability": "미확인. 아고다 날짜 링크에서 객실 목록을 열지 못했고 Booking.com은 로봇 확인 화면을 반환했다. 호텔의 공식 예약 화면은 열렸으나 지정 날짜의 객실 결과는 확인되지 않았다.",
+          "room": "객실 후보는 The Memory Superior Room(성인 2인). Booking.com 숙소 안내에 24시간 프런트가 표시된다. 도착이 자정을 넘겨도 이 체크인 날짜의 객실을 잡고 첫날 객실 유지와 자정 이후 입실 가능 여부를 확인한다.",
+          "quote": "지정 날짜의 객실 결제가와 조식·세금 포함 여부 미확인. 숙소의 1박 참고 범위는 예산용이다.",
+          "cancel": "지정 날짜 요금제의 무료 취소 기한, 환불 및 노쇼 조건 미확인.",
+          "datedURL": "https://www.agoda.com/the-memory-at-on-on-hotel/hotel/phuket-th.html?checkIn=2027-01-07&checkOut=2027-01-08&adults=2&children=0&rooms=1&currency=THB"
+        },
+        {
+          "hotelId": "ozo-phuket",
+          "in": "2027-01-08",
+          "out": "2027-01-10",
+          "availability": "미확인. 아고다와 OZO 공식 예약 엔진(SynXis)에서 지정 날짜의 객실 목록을 열지 못했고 Booking.com은 로봇 확인 화면을 반환했다.",
+          "room": "객실 후보는 슈페리어 킹 또는 트윈(25㎡, 성인 2인). 호텔 공식 안내에 24시간 프런트가 표시된다.",
+          "quote": "지정 날짜의 아고다 결제가는 미확인. Axel 비교표의 같은 2박 Booking.com 표시액은 802.88달러였으나 해당 객실 유형과 조식·세금 포함 여부는 미확인이다.",
+          "cancel": "지정 날짜 요금제의 무료 취소 기한, 환불 및 노쇼 조건 미확인.",
+          "datedURL": "https://www.agoda.com/ozo-phuket/hotel/phuket-th.html?checkIn=2027-01-08&checkOut=2027-01-10&adults=2&children=0&rooms=1&currency=THB"
+        }
+      ],
+      "costs": [
+        {
+          "label": "푸껫공항 → 올드타운 차량",
+          "low": 650,
+          "high": 1000,
+          "currency": "THB",
+          "note": "성인 2인과 공동 가방 1개, 차량 1대 편도. 공항공사 게시가는 650바트이고 상단은 Kata Limousine 승용차 게시가다. 21:50 착륙 후 입국이 늦어질 수 있어 심야 배차와 최종 요금을 확인한다. https://www.katalimousine.com/vehicles-prices.php",
+          "source": "https://phuket.airportthai.co.th/service/transportation/detail/160"
+        },
+        {
+          "label": "카타 → 푸껫공항 차량",
+          "low": 1100,
+          "high": 1400,
+          "currency": "THB",
+          "note": "성인 2인과 공동 가방 1개, 차량 1대 편도. OZO의 1~2인 공항 차량 안내가 1,100바트, Kata Limousine의 카타노이 출발 승용차 게시가 1,400바트 기준. 출발편 시각에 맞춰 픽업과 요금을 확인한다. https://www.ozohotels.com/en/Phuket",
+          "source": "https://www.katalimousine.com/vehicles-prices.php"
+        },
+        {
+          "label": "올드타운 → 카타 숙소 이동",
+          "low": 700,
+          "high": 1100,
+          "currency": "THB",
+          "note": "짐을 싣는 차량 1대 편도. 카타노이–푸껫 시내의 업체 게시가(승용차 700바트, 밴 1,100바트)를 구간 예산에 적용했다. 방향·시간·시장 통제에 따라 견적이 달라진다.",
+          "source": "https://www.katalimousine.com/vehicles-prices.php"
+        },
+        {
+          "label": "카타 ↔ 카론 전망대 차량",
+          "low": 400,
+          "high": 800,
+          "currency": "THB",
+          "note": "2인 차량 왕복 1회. 업체가 아닌 인근 호텔 안내의 카론 출발 택시·툭툭 요금을 참고해 카타 출발 편도 200~400바트로 잡았다. 왕복 대기와 실제 요금은 별도 견적이 필요하다.",
+          "source": "https://www.phuket-peachblossom.com/hiking-and-nature-trails-accessible-from-karon-beach/"
+        },
+        {
+          "label": "푸껫 식사·음료·간식",
+          "low": 2640,
+          "high": 4560,
+          "currency": "THB",
+          "note": "2인 기준 점심 3회와 저녁 3회(늦은 귀국편일 때 공항 저녁 1회 포함), 카페 2회와 도착일 간식. 카타 ReBe의 볶음밥·팟타이 190~230바트와 커피 90~120바트를 참고했다. 공항 메뉴는 별도 미확인으로 여유분을 잡았다. OZO 조식은 숙박 예산에 포함된 요금제를 가정했으며, 조식 미포함이면 카타 외부 조식 1인 1회 80~255바트를 추가한다. 올드타운 조식은 별도 합산했다.",
+          "source": "https://rebe-restaurant.com/en/menu/"
+        },
+        {
+          "label": "올드타운 조식",
+          "low": 160,
+          "high": 510,
+          "currency": "THB",
+          "note": "객실 조식 미포함 가정으로 2인 1회. 카타 ReBe 메뉴의 토스트 80바트부터 아침 접시 255바트까지를 외부 조식 참고 단가로 적용했다. 실제 올드타운 메뉴와 객실 조식 포함 여부는 미확인이다.",
+          "source": "https://rebe-restaurant.com/en/menu/"
+        },
+        {
+          "label": "인천공항 식사",
+          "low": 36000,
+          "high": 76000,
+          "currency": "KRW",
+          "note": "성인 2인의 출국 전 저녁과 귀국 후 시간이 맞을 때의 아침. 제2터미널 푸드코트 방문 메뉴 1인 9,000~18,000원에 간식·음료 여유분을 반영했다. 국내 출발지와 귀가 목적지는 정해지지 않아 국내 공항 접근·귀가 교통비는 미산정이다.",
+          "source": "https://www.diningcode.com/profile.php?rid=xvMxbk0rCIOT"
+        },
+        {
+          "label": "푸껫 타이후아 박물관",
+          "low": 400,
+          "high": 400,
+          "currency": "THB",
+          "note": "태국정부관광청 자료의 외국인 성인 1인 200바트 × 2명, 방문 1회. 카타 해변·올드타운 골목 산책 및 일요시장 구경에는 별도 입장 예산을 잡지 않았다.",
+          "source": "https://www.turismotailandes.org.pt/WebRoot/Store/Shops/1032-180719/MediaGallery/Nova_pasta1/Nova_pasta/E-Brochure_Phuket_En_New.pdf#page=13"
+        },
+        {
+          "label": "공동 위탁 수하물 15kg 1개",
+          "low": 0,
+          "high": 0,
+          "currency": "KRW",
+          "note": "왕복 모두 대한항공 운항편으로 일반석 무료 위탁(승객당 1개 23kg 이하, 세 변 합 158cm 이내)이 적용될 경우의 추가비다. 귀국편과 실제 왕복 운임의 수하물 조건은 미확인으로 다른 항공편의 비용은 미산정이다.",
+          "source": "https://www.koreanair.com/contents/plan-your-travel/baggage/checked-baggage/free-baggage"
+        }
+      ]
+    },
+    {
+      "dateId": "2027-01-01",
+      "stayId": "kata",
+      "segments": [
+        {
+          "hotelId": "ozo-phuket",
+          "in": "2027-01-01",
+          "out": "2027-01-05",
+          "availability": "미확인. 아고다와 OZO 공식 예약 엔진(SynXis)에서 지정 날짜의 객실 목록을 열지 못했고 Booking.com은 로봇 확인 화면을 반환했다.",
+          "room": "객실 후보는 슈페리어 킹 또는 트윈(25㎡, 성인 2인). 호텔 공식 안내에 24시간 프런트가 표시된다. 도착이 자정을 넘겨도 이 체크인 날짜의 객실을 잡고 첫날 객실 유지와 자정 이후 입실 가능 여부를 확인한다.",
+          "quote": "지정 날짜의 객실 결제가와 조식·세금 포함 여부 미확인. 숙소의 1박 참고 범위는 예산용이다.",
+          "cancel": "지정 날짜 요금제의 무료 취소 기한, 환불 및 노쇼 조건 미확인.",
+          "datedURL": "https://www.agoda.com/ozo-phuket/hotel/phuket-th.html?checkIn=2027-01-01&checkOut=2027-01-05&adults=2&children=0&rooms=1&currency=THB"
+        }
+      ],
+      "costs": [
+        {
+          "label": "푸껫공항 → 카타 차량",
+          "low": 1000,
+          "high": 1400,
+          "currency": "THB",
+          "note": "성인 2인과 공동 가방 1개, 차량 1대 편도. 공항공사 게시가는 1,000바트이고 상단은 Kata Limousine 승용차 게시가다. 21:50 착륙 후 입국이 늦어질 수 있어 심야 배차와 최종 요금을 확인한다. https://www.katalimousine.com/vehicles-prices.php",
+          "source": "https://phuket.airportthai.co.th/service/transportation/detail/160"
+        },
+        {
+          "label": "카타 → 푸껫공항 차량",
+          "low": 1100,
+          "high": 1400,
+          "currency": "THB",
+          "note": "성인 2인과 공동 가방 1개, 차량 1대 편도. OZO의 1~2인 공항 차량 안내가 1,100바트, Kata Limousine의 카타노이 출발 승용차 게시가 1,400바트 기준. 출발편 시각에 맞춰 픽업과 요금을 확인한다. https://www.ozohotels.com/en/Phuket",
+          "source": "https://www.katalimousine.com/vehicles-prices.php"
+        },
+        {
+          "label": "카타 ↔ 올드타운 차량",
+          "low": 1400,
+          "high": 2200,
+          "currency": "THB",
+          "note": "차량 1대로 편도 2회 합계. 카타노이–푸껫 시내의 업체 게시가(승용차 700바트, 밴 1,100바트)를 구간 예산에 적용했다. 방향·시간·시장 통제에 따라 견적이 달라진다.",
+          "source": "https://www.katalimousine.com/vehicles-prices.php"
+        },
+        {
+          "label": "카타 ↔ 카론 전망대 차량",
+          "low": 400,
+          "high": 800,
+          "currency": "THB",
+          "note": "2인 차량 왕복 1회. 업체가 아닌 인근 호텔 안내의 카론 출발 택시·툭툭 요금을 참고해 카타 출발 편도 200~400바트로 잡았다. 왕복 대기와 실제 요금은 별도 견적이 필요하다.",
+          "source": "https://www.phuket-peachblossom.com/hiking-and-nature-trails-accessible-from-karon-beach/"
+        },
+        {
+          "label": "푸껫 식사·음료·간식",
+          "low": 2820,
+          "high": 5000,
+          "currency": "THB",
+          "note": "2인 기준 점심 3회와 저녁 3회(늦은 귀국편일 때 공항 저녁 1회 포함), 카페 3회와 도착일 간식·일요시장 간식. 카타 ReBe의 볶음밥·팟타이 190~230바트와 커피 90~120바트를 참고했다. 공항 메뉴는 별도 미확인으로 여유분을 잡았다. OZO 조식은 숙박 예산에 포함된 요금제를 가정했으며, 조식 미포함이면 카타 외부 조식 1인 1회 80~255바트를 추가한다. 1월 4일 점심·저녁은 카누 비용에 포함했다.",
+          "source": "https://rebe-restaurant.com/en/menu/"
+        },
+        {
+          "label": "인천공항 식사",
+          "low": 36000,
+          "high": 76000,
+          "currency": "KRW",
+          "note": "성인 2인의 출국 전 저녁과 귀국 후 시간이 맞을 때의 아침. 제2터미널 푸드코트 방문 메뉴 1인 9,000~18,000원에 간식·음료 여유분을 반영했다. 국내 출발지와 귀가 목적지는 정해지지 않아 국내 공항 접근·귀가 교통비는 미산정이다.",
+          "source": "https://www.diningcode.com/profile.php?rid=xvMxbk0rCIOT"
+        },
+        {
+          "label": "푸껫 타이후아 박물관",
+          "low": 400,
+          "high": 400,
+          "currency": "THB",
+          "note": "태국정부관광청 자료의 외국인 성인 1인 200바트 × 2명, 방문 1회. 카타 해변·올드타운 골목 산책 및 일요시장 구경에는 별도 입장 예산을 잡지 않았다.",
+          "source": "https://www.turismotailandes.org.pt/WebRoot/Store/Shops/1032-180719/MediaGallery/Nova_pasta1/Nova_pasta/E-Brochure_Phuket_En_New.pdf#page=13"
+        },
+        {
+          "label": "팡아만 카누 투어",
+          "low": 6700,
+          "high": 7900,
+          "currency": "THB",
+          "note": "성인 2명. 판매처 공개가 1인 3,350바트와 운영사 시작가 3,950바트를 적용했다. 카타 숙소 왕복 픽업, 가벼운 점심, 저녁, 국립공원 입장료가 포함된다. 1월 4일 운항·예약 가능 여부와 결제가는 미확인이다. 투어 대신 해변 일정을 택하면 이 항목을 빼고 2인 점심·저녁 약 760~1,160바트, 전망대 방문 시 왕복 차량 약 400~800바트를 더한다. https://phukettoursdirect.com/hong-by-starlight.html",
+          "source": "https://johngray-seacanoe.com/tour/hong-by-starlight/"
+        },
+        {
+          "label": "공동 위탁 수하물 15kg 1개",
+          "low": 0,
+          "high": 0,
+          "currency": "KRW",
+          "note": "왕복 모두 대한항공 운항편으로 일반석 무료 위탁(승객당 1개 23kg 이하, 세 변 합 158cm 이내)이 적용될 경우의 추가비다. 귀국편과 실제 왕복 운임의 수하물 조건은 미확인으로 다른 항공편의 비용은 미산정이다.",
+          "source": "https://www.koreanair.com/contents/plan-your-travel/baggage/checked-baggage/free-baggage"
+        }
+      ]
+    },
+    {
+      "dateId": "2027-01-01",
+      "stayId": "town-kata",
+      "segments": [
+        {
+          "hotelId": "memory-on-on",
+          "in": "2027-01-01",
+          "out": "2027-01-03",
+          "availability": "미확인. 아고다 날짜 링크에서 객실 목록을 열지 못했고 Booking.com은 로봇 확인 화면을 반환했다. 호텔의 공식 예약 화면은 열렸으나 지정 날짜의 객실 결과는 확인되지 않았다.",
+          "room": "객실 후보는 The Memory Superior Room(성인 2인). Booking.com 숙소 안내에 24시간 프런트가 표시된다. 도착이 자정을 넘겨도 이 체크인 날짜의 객실을 잡고 첫날 객실 유지와 자정 이후 입실 가능 여부를 확인한다.",
+          "quote": "지정 날짜의 객실 결제가와 조식·세금 포함 여부 미확인. 숙소의 1박 참고 범위는 예산용이다.",
+          "cancel": "지정 날짜 요금제의 무료 취소 기한, 환불 및 노쇼 조건 미확인.",
+          "datedURL": "https://www.agoda.com/the-memory-at-on-on-hotel/hotel/phuket-th.html?checkIn=2027-01-01&checkOut=2027-01-03&adults=2&children=0&rooms=1&currency=THB"
+        },
+        {
+          "hotelId": "ozo-phuket",
+          "in": "2027-01-03",
+          "out": "2027-01-05",
+          "availability": "미확인. 아고다와 OZO 공식 예약 엔진(SynXis)에서 지정 날짜의 객실 목록을 열지 못했고 Booking.com은 로봇 확인 화면을 반환했다.",
+          "room": "객실 후보는 슈페리어 킹 또는 트윈(25㎡, 성인 2인). 호텔 공식 안내에 24시간 프런트가 표시된다.",
+          "quote": "지정 날짜의 객실 결제가와 조식·세금 포함 여부 미확인. 숙소의 1박 참고 범위는 예산용이다.",
+          "cancel": "지정 날짜 요금제의 무료 취소 기한, 환불 및 노쇼 조건 미확인.",
+          "datedURL": "https://www.agoda.com/ozo-phuket/hotel/phuket-th.html?checkIn=2027-01-03&checkOut=2027-01-05&adults=2&children=0&rooms=1&currency=THB"
+        }
+      ],
+      "costs": [
+        {
+          "label": "푸껫공항 → 올드타운 차량",
+          "low": 650,
+          "high": 1000,
+          "currency": "THB",
+          "note": "성인 2인과 공동 가방 1개, 차량 1대 편도. 공항공사 게시가는 650바트이고 상단은 Kata Limousine 승용차 게시가다. 21:50 착륙 후 입국이 늦어질 수 있어 심야 배차와 최종 요금을 확인한다. https://www.katalimousine.com/vehicles-prices.php",
+          "source": "https://phuket.airportthai.co.th/service/transportation/detail/160"
+        },
+        {
+          "label": "카타 → 푸껫공항 차량",
+          "low": 1100,
+          "high": 1400,
+          "currency": "THB",
+          "note": "성인 2인과 공동 가방 1개, 차량 1대 편도. OZO의 1~2인 공항 차량 안내가 1,100바트, Kata Limousine의 카타노이 출발 승용차 게시가 1,400바트 기준. 출발편 시각에 맞춰 픽업과 요금을 확인한다. https://www.ozohotels.com/en/Phuket",
+          "source": "https://www.katalimousine.com/vehicles-prices.php"
+        },
+        {
+          "label": "올드타운 → 카타 숙소 이동",
+          "low": 700,
+          "high": 1100,
+          "currency": "THB",
+          "note": "짐을 싣는 차량 1대 편도. 카타노이–푸껫 시내의 업체 게시가(승용차 700바트, 밴 1,100바트)를 구간 예산에 적용했다. 방향·시간·시장 통제에 따라 견적이 달라진다.",
+          "source": "https://www.katalimousine.com/vehicles-prices.php"
+        },
+        {
+          "label": "푸껫 식사·음료·간식",
+          "low": 2820,
+          "high": 5000,
+          "currency": "THB",
+          "note": "2인 기준 점심 3회와 저녁 3회(늦은 귀국편일 때 공항 저녁 1회 포함), 카페 3회와 도착일 간식·일요시장 간식. 카타 ReBe의 볶음밥·팟타이 190~230바트와 커피 90~120바트를 참고했다. 공항 메뉴는 별도 미확인으로 여유분을 잡았다. OZO 조식은 숙박 예산에 포함된 요금제를 가정했으며, 조식 미포함이면 카타 외부 조식 1인 1회 80~255바트를 추가한다. 올드타운 조식은 별도 합산했다. 1월 4일 점심·저녁은 카누 비용에 포함했다.",
+          "source": "https://rebe-restaurant.com/en/menu/"
+        },
+        {
+          "label": "올드타운 조식",
+          "low": 320,
+          "high": 1020,
+          "currency": "THB",
+          "note": "객실 조식 미포함 가정으로 2인 2회. 카타 ReBe 메뉴의 토스트 80바트부터 아침 접시 255바트까지를 외부 조식 참고 단가로 적용했다. 실제 올드타운 메뉴와 객실 조식 포함 여부는 미확인이다.",
+          "source": "https://rebe-restaurant.com/en/menu/"
+        },
+        {
+          "label": "인천공항 식사",
+          "low": 36000,
+          "high": 76000,
+          "currency": "KRW",
+          "note": "성인 2인의 출국 전 저녁과 귀국 후 시간이 맞을 때의 아침. 제2터미널 푸드코트 방문 메뉴 1인 9,000~18,000원에 간식·음료 여유분을 반영했다. 국내 출발지와 귀가 목적지는 정해지지 않아 국내 공항 접근·귀가 교통비는 미산정이다.",
+          "source": "https://www.diningcode.com/profile.php?rid=xvMxbk0rCIOT"
+        },
+        {
+          "label": "푸껫 타이후아 박물관",
+          "low": 400,
+          "high": 400,
+          "currency": "THB",
+          "note": "태국정부관광청 자료의 외국인 성인 1인 200바트 × 2명, 방문 1회. 카타 해변·올드타운 골목 산책 및 일요시장 구경에는 별도 입장 예산을 잡지 않았다.",
+          "source": "https://www.turismotailandes.org.pt/WebRoot/Store/Shops/1032-180719/MediaGallery/Nova_pasta1/Nova_pasta/E-Brochure_Phuket_En_New.pdf#page=13"
+        },
+        {
+          "label": "팡아만 카누 투어",
+          "low": 6700,
+          "high": 7900,
+          "currency": "THB",
+          "note": "성인 2명. 판매처 공개가 1인 3,350바트와 운영사 시작가 3,950바트를 적용했다. 카타 숙소 왕복 픽업, 가벼운 점심, 저녁, 국립공원 입장료가 포함된다. 1월 4일 운항·예약 가능 여부와 결제가는 미확인이다. 투어 대신 해변 일정을 택하면 이 항목을 빼고 2인 점심·저녁 약 760~1,160바트, 전망대 방문 시 왕복 차량 약 400~800바트를 더한다. https://phukettoursdirect.com/hong-by-starlight.html",
+          "source": "https://johngray-seacanoe.com/tour/hong-by-starlight/"
+        },
+        {
+          "label": "공동 위탁 수하물 15kg 1개",
+          "low": 0,
+          "high": 0,
+          "currency": "KRW",
+          "note": "왕복 모두 대한항공 운항편으로 일반석 무료 위탁(승객당 1개 23kg 이하, 세 변 합 158cm 이내)이 적용될 경우의 추가비다. 귀국편과 실제 왕복 운임의 수하물 조건은 미확인으로 다른 항공편의 비용은 미산정이다.",
+          "source": "https://www.koreanair.com/contents/plan-your-travel/baggage/checked-baggage/free-baggage"
+        }
+      ]
+    }
+  ]
+}

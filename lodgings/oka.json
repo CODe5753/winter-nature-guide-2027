@@ -1,0 +1,413 @@
+{
+  "city": "오키나와",
+  "hotels": [
+    {
+      "id": "gracery-naha",
+      "name": "호텔 그레이스리 나하",
+      "area": "나하 국제거리·겐초마에역",
+      "agoda": "https://www.agoda.com/hotel-gracery-naha/hotel/okinawa-main-island-jp.html",
+      "review": "Agoda 실투숙자의 위치 평가가 높습니다. 이큐 후기에서도 국제거리 바로 앞이라 저녁 식사 후 돌아오기 편하고, 욕실과 화장실이 분리돼 쓰기 좋았다는 평이 있습니다.",
+      "drawback": "이큐 후기에는 이른 아침 택시를 프런트에서 잡지 못한 사례가 있습니다. 렌터카는 호텔 뒤 제휴 주차장 10대가 선착순이며 24시간 700엔입니다. 만차 시 도보 5~7분 거리의 제휴 주차장도 있습니다.",
+      "reviewSource": "https://www.ikyu.com/en-us/00081091/review/",
+      "priceSource": "https://hotel.travel.rakuten.co.jp/hotelinfo/plan/149369",
+      "unit": "성인 2명, 객실 1개, 1박",
+      "currency": "JPY",
+      "nightLow": 19960,
+      "nightHigh": 41340,
+      "rateNote": "라쿠텐 금연 스탠더드 더블 식사 불포함 공개 범위(소비세 포함 1인 9,980~20,670엔)에 2를 곱한 예산 참고치입니다. 실제 숙박일 요금은 상단을 넘을 수 있습니다. 2월에는 1인 1박 세전 객실료의 2%에 해당하는 현 숙박세가 별도입니다(과세표준 천 엔 미만 절사, 1인 1박 2,000엔 상한). 숙박세 안내 https://www.pref.okinawa.jp/kurashikankyo/zeikin/1003660/1036559/1041134.html / 공식 예약 https://go-fujita-kanko.reservation.jp/ja/hotels/fkg045/searchInput"
+    },
+    {
+      "id": "royal-view-churaumi",
+      "name": "로열 뷰 호텔 츄라우미",
+      "area": "모토부 해양박공원·츄라우미 수족관",
+      "agoda": "https://www.agoda.com/centurion-hotel-and-resort-vintage-okinawa-churaumi/hotel/default-city-km.html",
+      "review": "Agoda 실투숙자의 위치 평가가 높습니다. 이큐 투숙객은 수족관까지 걸어서 5~6분 정도라 개장 시간에 맞춰 가기 편했고, 에메랄드 해변도 가까웠다고 평가했습니다.",
+      "drawback": "이큐 본관 후기에는 엘리베이터가 없어 계단을 이용했고 욕실 설비가 오래됐다는 평이 있습니다. 짐을 들고 이동할 때 객실 층을 확인할 만합니다.",
+      "reviewSource": "https://www.ikyu.com/en-us/00030772/review/",
+      "priceSource": "https://hotel.travel.rakuten.co.jp/hotelinfo/plan/15062",
+      "unit": "성인 2명, 객실 1개, 1박",
+      "currency": "JPY",
+      "nightLow": 11080,
+      "nightHigh": 36820,
+      "rateNote": "라쿠텐 본관 스탠더드 트윈 2~10박 식사 불포함 공개 범위(소비세 포함 1인 5,540~18,410엔)의 두 사람 몫입니다. 이큐의 같은 객실 식사 불포함 일반 플랜 표시 시작가는 포인트 차감 전 15,900엔입니다(https://www.ikyu.com/00030772/). 1박과 2박 모두 날짜별 견적은 미확인이며 실제 요금은 참고 범위 상단을 넘을 수 있습니다. 2월에는 세전 객실료 기준 숙박세 2%가 별도입니다(현분 포함, 1인 1박 천 엔 미만 절사 후 계산, 2,000엔 상한). 숙박세 안내 https://www.town.motobu.okinawa.jp/doc/2025101000023/ / 공식 예약 https://d-reserve.jp/GSEA001F01300/GSEA001A01?hotelCode=0000003146"
+    }
+  ],
+  "plans": [
+    {
+      "dateId": "2027-02-25",
+      "stayId": "naha",
+      "segments": [
+        {
+          "hotelId": "gracery-naha",
+          "in": "2027-02-25",
+          "out": "2027-02-28",
+          "availability": "12월 4일 성인 2명·1실로 Agoda와 라쿠텐에 날짜를 넣어 조회했으나 객실 결과를 열 수 없었습니다. 공식 예약 화면에서도 해당 날짜의 재고와 요금은 미확인입니다. https://go-fujita-kanko.reservation.jp/ja/hotels/fkg045/searchInput",
+          "room": "스탠더드 더블 금연(18㎡, 더블 침대 1개) · 비교에 사용한 객실 유형",
+          "quote": "3박 결제 총액 미확인. 라쿠텐 공개 참고 19,960~41,340엔/실·박. 참고 플랜은 조식 불포함·소비세 포함, 2월 숙박세 별도. Agoda의 조식·세금·수수료 포함 여부는 미확인입니다.",
+          "cancel": "해당 날짜의 무료취소 마감 및 위약금 미확인. 선택한 요금제 조건을 확인하세요.",
+          "datedURL": "https://www.agoda.com/hotel-gracery-naha/hotel/okinawa-main-island-jp.html?checkIn=2027-02-25&checkOut=2027-02-28&rooms=1&adults=2&children=0&currencyCode=JPY"
+        }
+      ],
+      "costs": [
+        {
+          "label": "두 사람 식사",
+          "low": 15800,
+          "high": 44320,
+          "currency": "JPY",
+          "note": "아침 3회·점심 2회·저녁 3회씩. 1인당 간단한 아침 500엔, 점심 950~2,200엔, 저녁 1,500~3,500엔으로 잡았습니다. 상단은 호텔 조식을 따로 사는 경우입니다. 나하 조식 뷔페는 2027년 1월부터 2,420엔(공식 https://en.gracery.com/naha/information/9478/). 점심은 모토부 상공회 소바 950엔(https://motobu.or.jp/wp-content/uploads/2025/11/0dba5df848b819b48f26b2eca4070386.pdf#page=3)과 수족관 카페 카레 2,200엔을 참고했습니다. 조식 포함 객실을 고르면 해당 아침값을 식비에서 빼세요.",
+          "source": "https://churaumi.okinawa/sp/en/area/restaurant/ocean-blue/"
+        },
+        {
+          "label": "렌터카 1대와 보장",
+          "low": 31020,
+          "high": 32670,
+          "currency": "JPY",
+          "note": "나하공항 인수·반납으로 약 72시간 이내 사용을 가정했습니다. 도요타 C1 통상료 첫 24시간 10,340엔·이후 24시간마다 8,690엔에 면책보상 1,100엔 또는 휴차료까지 면제하는 보장 1,650엔을 24시간마다 더했습니다. 공항점 셔틀과 도보 동선 기준으로 별도 버스·모노레일 운임은 0엔입니다. 보장 안내 https://rent.toyota.co.jp/global_eng/guide/insurance.html",
+          "source": "https://rent.toyota.co.jp/eng/pricelist.aspx?tab=B"
+        },
+        {
+          "label": "렌터카 주유",
+          "low": 2400,
+          "high": 3600,
+          "currency": "JPY",
+          "note": "저장된 차량 경로 약 288km, 연비 15~20km/L와 유가 170~190엔/L 가정. 2026년 11월 30일 현 평균 178.9엔/L를 참고해 반납 전 주유비를 잡았습니다.",
+          "source": "https://analytics-okinawa.jp/gasoline-weekly/"
+        },
+        {
+          "label": "렌터카 고속도로 통행료",
+          "low": 3480,
+          "high": 5380,
+          "currency": "JPY",
+          "note": "만자모 날은 나하↔야카, 수족관 날은 나하↔교다 두 왕복을 가정했습니다. 나하–야카 편도 ETC 700엔·일반 1,080엔, 나하–교다 편도 ETC 1,040엔·일반 1,610엔 기준입니다. 야카 요금표 https://en.driveplaza.com/dp/SearchQuickEN?arrivePlaceKana=YAKA&startPlaceKana=NAHA",
+          "source": "https://en.driveplaza.com/dp/SearchQuickEN?arrivePlaceKana=KYODA&startPlaceKana=NAHA"
+        },
+        {
+          "label": "렌터카 주차",
+          "low": 2100,
+          "high": 5100,
+          "currency": "JPY",
+          "note": "나하 3박의 제휴 주차 1회씩, 700~1,500엔씩 반영했습니다. 상단에는 비세 등에서 유료 주차장을 이용할 때 600엔을 예비비로 넣었습니다. 모토부 호텔과 해양박공원 주차는 무료입니다. 해양박공원 안내 https://oki-park.jp/kaiyohaku/en/acc/88",
+          "source": "https://gracery.com/naha/access/"
+        },
+        {
+          "label": "츄라우미 수족관",
+          "low": 4360,
+          "high": 4360,
+          "currency": "JPY",
+          "note": "성인 일반권 2,180엔 두 장. 해양박공원 일반 구역은 무료입니다.",
+          "source": "https://www.oki-churaumi.jp/en/guide/info/"
+        },
+        {
+          "label": "만자모 전망 구역",
+          "low": 200,
+          "high": 200,
+          "currency": "JPY",
+          "note": "공식 관람료 1인 100엔 두 사람 기준입니다.",
+          "source": "https://www.manzamo.jp/manzamou.php"
+        },
+        {
+          "label": "가는 편 공용 위탁가방 1개",
+          "low": 0,
+          "high": 75000,
+          "currency": "KRW",
+          "note": "원본 표시 기준 가는 편은 위탁 유료, 오는 편은 포함입니다. 기내 짐만 쓰면 0원입니다. 가는 편에 공용 15kg 한 개를 부칠 경우 제주항공 한국 출발 일본행 베이직 공항 구매 75,000원을 비교 예산으로 잡았습니다. 실제 항공사·운임·중량은 미확인입니다.",
+          "source": "https://www.jejuair.net/ko/linkService/boardingProcessGuide/prePurchaseBaggage.do"
+        }
+      ]
+    },
+    {
+      "dateId": "2027-02-25",
+      "stayId": "motobu",
+      "segments": [
+        {
+          "hotelId": "gracery-naha",
+          "in": "2027-02-25",
+          "out": "2027-02-26",
+          "availability": "12월 4일 성인 2명·1실로 Agoda와 라쿠텐에 날짜를 넣어 조회했으나 객실 결과를 열 수 없었습니다. 공식 예약 화면에서도 해당 날짜의 재고와 요금은 미확인입니다. https://go-fujita-kanko.reservation.jp/ja/hotels/fkg045/searchInput",
+          "room": "스탠더드 더블 금연(18㎡, 더블 침대 1개) · 비교에 사용한 객실 유형",
+          "quote": "1박 결제 총액 미확인. 라쿠텐 공개 참고 19,960~41,340엔/실·박. 참고 플랜은 조식 불포함·소비세 포함, 2월 숙박세 별도. Agoda의 조식·세금·수수료 포함 여부는 미확인입니다.",
+          "cancel": "해당 날짜의 무료취소 마감 및 위약금 미확인. 선택한 요금제 조건을 확인하세요.",
+          "datedURL": "https://www.agoda.com/hotel-gracery-naha/hotel/okinawa-main-island-jp.html?checkIn=2027-02-25&checkOut=2027-02-26&rooms=1&adults=2&children=0&currencyCode=JPY"
+        },
+        {
+          "hotelId": "royal-view-churaumi",
+          "in": "2027-02-26",
+          "out": "2027-02-27",
+          "availability": "12월 4일 성인 2명·1실로 Agoda와 라쿠텐에 날짜를 넣어 조회했으나 객실 결과를 열 수 없었습니다. 공식 예약 화면에서도 해당 날짜의 재고와 요금은 미확인입니다. https://d-reserve.jp/GSEA001F01300/GSEA001A01?hotelCode=0000003146",
+          "room": "본관 스탠더드 트윈(28.5㎡) · 비교에 사용한 객실 유형",
+          "quote": "1박 결제 총액 미확인. 이큐 일반 플랜 공개 시작가 15,900엔/실·박(포인트 차감 전). 참고 플랜은 조식 불포함·소비세 포함, 2월 숙박세 별도. Agoda의 조식·세금·수수료 포함 여부는 미확인입니다.",
+          "cancel": "해당 날짜의 무료취소 마감 및 위약금 미확인. 선택한 요금제 조건을 확인하세요.",
+          "datedURL": "https://www.agoda.com/centurion-hotel-and-resort-vintage-okinawa-churaumi/hotel/default-city-km.html?checkIn=2027-02-26&checkOut=2027-02-27&rooms=1&adults=2&children=0&currencyCode=JPY"
+        },
+        {
+          "hotelId": "gracery-naha",
+          "in": "2027-02-27",
+          "out": "2027-02-28",
+          "availability": "12월 4일 성인 2명·1실로 Agoda와 라쿠텐에 날짜를 넣어 조회했으나 객실 결과를 열 수 없었습니다. 공식 예약 화면에서도 해당 날짜의 재고와 요금은 미확인입니다. https://go-fujita-kanko.reservation.jp/ja/hotels/fkg045/searchInput",
+          "room": "스탠더드 더블 금연(18㎡, 더블 침대 1개) · 비교에 사용한 객실 유형",
+          "quote": "1박 결제 총액 미확인. 라쿠텐 공개 참고 19,960~41,340엔/실·박. 참고 플랜은 조식 불포함·소비세 포함, 2월 숙박세 별도. Agoda의 조식·세금·수수료 포함 여부는 미확인입니다.",
+          "cancel": "해당 날짜의 무료취소 마감 및 위약금 미확인. 선택한 요금제 조건을 확인하세요.",
+          "datedURL": "https://www.agoda.com/hotel-gracery-naha/hotel/okinawa-main-island-jp.html?checkIn=2027-02-27&checkOut=2027-02-28&rooms=1&adults=2&children=0&currencyCode=JPY"
+        }
+      ],
+      "costs": [
+        {
+          "label": "두 사람 식사",
+          "low": 15800,
+          "high": 46080,
+          "currency": "JPY",
+          "note": "아침 3회·점심 2회·저녁 3회씩. 1인당 간단한 아침 500엔, 점심 950~2,200엔, 저녁 1,500~3,500엔으로 잡았습니다. 상단은 호텔 조식을 따로 사는 경우입니다. 나하 조식 뷔페는 2027년 1월부터 2,420엔(공식 https://en.gracery.com/naha/information/9478/), 모토부는 3,300엔(공식 https://royalview-churaumi.com/news/192/). 점심은 모토부 상공회 소바 950엔(https://motobu.or.jp/wp-content/uploads/2025/11/0dba5df848b819b48f26b2eca4070386.pdf#page=3)과 수족관 카페 카레 2,200엔을 참고했습니다. 조식 포함 객실을 고르면 해당 아침값을 식비에서 빼세요.",
+          "source": "https://churaumi.okinawa/sp/en/area/restaurant/ocean-blue/"
+        },
+        {
+          "label": "렌터카 1대와 보장",
+          "low": 31020,
+          "high": 32670,
+          "currency": "JPY",
+          "note": "나하공항 인수·반납으로 약 72시간 이내 사용을 가정했습니다. 도요타 C1 통상료 첫 24시간 10,340엔·이후 24시간마다 8,690엔에 면책보상 1,100엔 또는 휴차료까지 면제하는 보장 1,650엔을 24시간마다 더했습니다. 공항점 셔틀과 도보 동선 기준으로 별도 버스·모노레일 운임은 0엔입니다. 보장 안내 https://rent.toyota.co.jp/global_eng/guide/insurance.html",
+          "source": "https://rent.toyota.co.jp/eng/pricelist.aspx?tab=B"
+        },
+        {
+          "label": "렌터카 주유",
+          "low": 1700,
+          "high": 2500,
+          "currency": "JPY",
+          "note": "저장된 차량 경로 약 195km, 연비 15~20km/L와 유가 170~190엔/L 가정. 2026년 11월 30일 현 평균 178.9엔/L를 참고해 반납 전 주유비를 잡았습니다.",
+          "source": "https://analytics-okinawa.jp/gasoline-weekly/"
+        },
+        {
+          "label": "렌터카 고속도로 통행료",
+          "low": 1740,
+          "high": 2690,
+          "currency": "JPY",
+          "note": "만자모로 갈 때 나하→야카, 모토부로 갈 때 일반도로, 귀환할 때 교다→나하를 가정했습니다. 나하–야카 편도 ETC 700엔·일반 1,080엔, 나하–교다 편도 ETC 1,040엔·일반 1,610엔 기준입니다. 야카 요금표 https://en.driveplaza.com/dp/SearchQuickEN?arrivePlaceKana=YAKA&startPlaceKana=NAHA",
+          "source": "https://en.driveplaza.com/dp/SearchQuickEN?arrivePlaceKana=KYODA&startPlaceKana=NAHA"
+        },
+        {
+          "label": "렌터카 주차",
+          "low": 1400,
+          "high": 3600,
+          "currency": "JPY",
+          "note": "나하 2박의 제휴 주차 1회씩, 700~1,500엔씩 반영했습니다. 상단에는 비세 등에서 유료 주차장을 이용할 때 600엔을 예비비로 넣었습니다. 모토부 호텔과 해양박공원 주차는 무료입니다. 해양박공원 안내 https://oki-park.jp/kaiyohaku/en/acc/88",
+          "source": "https://gracery.com/naha/access/"
+        },
+        {
+          "label": "츄라우미 수족관",
+          "low": 4360,
+          "high": 4360,
+          "currency": "JPY",
+          "note": "성인 일반권 2,180엔 두 장. 해양박공원 일반 구역은 무료입니다.",
+          "source": "https://www.oki-churaumi.jp/en/guide/info/"
+        },
+        {
+          "label": "만자모 전망 구역",
+          "low": 200,
+          "high": 200,
+          "currency": "JPY",
+          "note": "공식 관람료 1인 100엔 두 사람 기준입니다.",
+          "source": "https://www.manzamo.jp/manzamou.php"
+        },
+        {
+          "label": "가는 편 공용 위탁가방 1개",
+          "low": 0,
+          "high": 75000,
+          "currency": "KRW",
+          "note": "원본 표시 기준 가는 편은 위탁 유료, 오는 편은 포함입니다. 기내 짐만 쓰면 0원입니다. 가는 편에 공용 15kg 한 개를 부칠 경우 제주항공 한국 출발 일본행 베이직 공항 구매 75,000원을 비교 예산으로 잡았습니다. 실제 항공사·운임·중량은 미확인입니다.",
+          "source": "https://www.jejuair.net/ko/linkService/boardingProcessGuide/prePurchaseBaggage.do"
+        }
+      ]
+    },
+    {
+      "dateId": "2027-01-20",
+      "stayId": "naha",
+      "segments": [
+        {
+          "hotelId": "gracery-naha",
+          "in": "2027-01-20",
+          "out": "2027-01-24",
+          "availability": "12월 4일 성인 2명·1실로 Agoda와 라쿠텐에 날짜를 넣어 조회했으나 객실 결과를 열 수 없었습니다. 공식 예약 화면에서도 해당 날짜의 재고와 요금은 미확인입니다. https://go-fujita-kanko.reservation.jp/ja/hotels/fkg045/searchInput",
+          "room": "스탠더드 더블 금연(18㎡, 더블 침대 1개) · 비교에 사용한 객실 유형",
+          "quote": "4박 결제 총액 미확인. 라쿠텐 공개 참고 19,960~41,340엔/실·박. 참고 플랜은 조식 불포함·소비세 포함, 2월 도입 숙박세 적용 전. Agoda의 조식·세금·수수료 포함 여부는 미확인입니다.",
+          "cancel": "해당 날짜의 무료취소 마감 및 위약금 미확인. 선택한 요금제 조건을 확인하세요.",
+          "datedURL": "https://www.agoda.com/hotel-gracery-naha/hotel/okinawa-main-island-jp.html?checkIn=2027-01-20&checkOut=2027-01-24&rooms=1&adults=2&children=0&currencyCode=JPY"
+        }
+      ],
+      "costs": [
+        {
+          "label": "두 사람 식사",
+          "low": 21700,
+          "high": 60560,
+          "currency": "JPY",
+          "note": "아침 4회·점심 3회·저녁 4회씩. 1인당 간단한 아침 500엔, 점심 950~2,200엔, 저녁 1,500~3,500엔으로 잡았습니다. 상단은 호텔 조식을 따로 사는 경우입니다. 나하 조식 뷔페는 2027년 1월부터 2,420엔(공식 https://en.gracery.com/naha/information/9478/). 점심은 모토부 상공회 소바 950엔(https://motobu.or.jp/wp-content/uploads/2025/11/0dba5df848b819b48f26b2eca4070386.pdf#page=3)과 수족관 카페 카레 2,200엔을 참고했습니다. 조식 포함 객실을 고르면 해당 아침값을 식비에서 빼세요.",
+          "source": "https://churaumi.okinawa/sp/en/area/restaurant/ocean-blue/"
+        },
+        {
+          "label": "렌터카 1대와 보장",
+          "low": 40810,
+          "high": 43010,
+          "currency": "JPY",
+          "note": "나하공항 인수·반납으로 약 96시간 이내 사용을 가정했습니다. 도요타 C1 통상료 첫 24시간 10,340엔·이후 24시간마다 8,690엔에 면책보상 1,100엔 또는 휴차료까지 면제하는 보장 1,650엔을 24시간마다 더했습니다. 공항점 셔틀과 도보 동선 기준으로 별도 버스·모노레일 운임은 0엔입니다. 보장 안내 https://rent.toyota.co.jp/global_eng/guide/insurance.html",
+          "source": "https://rent.toyota.co.jp/eng/pricelist.aspx?tab=B"
+        },
+        {
+          "label": "렌터카 주유",
+          "low": 2500,
+          "high": 3700,
+          "currency": "JPY",
+          "note": "저장된 차량 경로 약 289km, 연비 15~20km/L와 유가 170~190엔/L 가정. 2026년 11월 30일 현 평균 178.9엔/L를 참고해 반납 전 주유비를 잡았습니다.",
+          "source": "https://analytics-okinawa.jp/gasoline-weekly/"
+        },
+        {
+          "label": "렌터카 고속도로 통행료",
+          "low": 3480,
+          "high": 5380,
+          "currency": "JPY",
+          "note": "만자모 날은 나하↔야카, 수족관 날은 나하↔교다 두 왕복을 가정했습니다. 나하–야카 편도 ETC 700엔·일반 1,080엔, 나하–교다 편도 ETC 1,040엔·일반 1,610엔 기준입니다. 야카 요금표 https://en.driveplaza.com/dp/SearchQuickEN?arrivePlaceKana=YAKA&startPlaceKana=NAHA",
+          "source": "https://en.driveplaza.com/dp/SearchQuickEN?arrivePlaceKana=KYODA&startPlaceKana=NAHA"
+        },
+        {
+          "label": "렌터카 주차",
+          "low": 2800,
+          "high": 6600,
+          "currency": "JPY",
+          "note": "나하 4박의 제휴 주차 1회씩, 700~1,500엔씩 반영했습니다. 상단에는 비세 등에서 유료 주차장을 이용할 때 600엔을 예비비로 넣었습니다. 모토부 호텔과 해양박공원 주차는 무료입니다. 해양박공원 안내 https://oki-park.jp/kaiyohaku/en/acc/88",
+          "source": "https://gracery.com/naha/access/"
+        },
+        {
+          "label": "츄라우미 수족관",
+          "low": 4360,
+          "high": 4360,
+          "currency": "JPY",
+          "note": "성인 일반권 2,180엔 두 장. 해양박공원 일반 구역은 무료입니다.",
+          "source": "https://www.oki-churaumi.jp/en/guide/info/"
+        },
+        {
+          "label": "만자모 전망 구역",
+          "low": 200,
+          "high": 200,
+          "currency": "JPY",
+          "note": "공식 관람료 1인 100엔 두 사람 기준입니다.",
+          "source": "https://www.manzamo.jp/manzamou.php"
+        },
+        {
+          "label": "후쿠슈엔 정원",
+          "low": 400,
+          "high": 400,
+          "currency": "JPY",
+          "note": "1월 23일 낮 성인 입장료 200엔 두 장. 나미노우에 해변은 도보 산책 기준입니다.",
+          "source": "https://www.fksn-okinawa.jp/"
+        },
+        {
+          "label": "오는 편 공용 위탁가방 1개",
+          "low": 0,
+          "high": 40,
+          "currency": "USD",
+          "note": "원본에 가는 편 위탁 2개가 표시되며 허용 중량과 오는 편 포함 여부는 미확인입니다. 기본 허용량 안에서 이용하면 0입니다. 귀국편에 공용 15kg 한 개가 필요할 때 제주항공 베이직 온라인 사전구매 USD 40을 비교 예산으로 잡았습니다. 일본 출발은 현지 통화로 환산되며 실제 항공사·운임은 미확인입니다.",
+          "source": "https://www.jejuair.net/ko/linkService/boardingProcessGuide/prePurchaseBaggage.do"
+        }
+      ]
+    },
+    {
+      "dateId": "2027-01-20",
+      "stayId": "motobu",
+      "segments": [
+        {
+          "hotelId": "gracery-naha",
+          "in": "2027-01-20",
+          "out": "2027-01-21",
+          "availability": "12월 4일 성인 2명·1실로 Agoda와 라쿠텐에 날짜를 넣어 조회했으나 객실 결과를 열 수 없었습니다. 공식 예약 화면에서도 해당 날짜의 재고와 요금은 미확인입니다. https://go-fujita-kanko.reservation.jp/ja/hotels/fkg045/searchInput",
+          "room": "스탠더드 더블 금연(18㎡, 더블 침대 1개) · 비교에 사용한 객실 유형",
+          "quote": "1박 결제 총액 미확인. 라쿠텐 공개 참고 19,960~41,340엔/실·박. 참고 플랜은 조식 불포함·소비세 포함, 2월 도입 숙박세 적용 전. Agoda의 조식·세금·수수료 포함 여부는 미확인입니다.",
+          "cancel": "해당 날짜의 무료취소 마감 및 위약금 미확인. 선택한 요금제 조건을 확인하세요.",
+          "datedURL": "https://www.agoda.com/hotel-gracery-naha/hotel/okinawa-main-island-jp.html?checkIn=2027-01-20&checkOut=2027-01-21&rooms=1&adults=2&children=0&currencyCode=JPY"
+        },
+        {
+          "hotelId": "royal-view-churaumi",
+          "in": "2027-01-21",
+          "out": "2027-01-23",
+          "availability": "12월 4일 성인 2명·1실로 Agoda와 라쿠텐에 날짜를 넣어 조회했으나 객실 결과를 열 수 없었습니다. 공식 예약 화면에서도 해당 날짜의 재고와 요금은 미확인입니다. https://d-reserve.jp/GSEA001F01300/GSEA001A01?hotelCode=0000003146",
+          "room": "본관 스탠더드 트윈(28.5㎡) · 비교에 사용한 객실 유형",
+          "quote": "2박 결제 총액 미확인. 라쿠텐 2박 이상 플랜 공개 참고 11,080~36,820엔/실·박. 참고 플랜은 조식 불포함·소비세 포함, 2월 도입 숙박세 적용 전. Agoda의 조식·세금·수수료 포함 여부는 미확인입니다.",
+          "cancel": "해당 날짜의 무료취소 마감 및 위약금 미확인. 선택한 요금제 조건을 확인하세요.",
+          "datedURL": "https://www.agoda.com/centurion-hotel-and-resort-vintage-okinawa-churaumi/hotel/default-city-km.html?checkIn=2027-01-21&checkOut=2027-01-23&rooms=1&adults=2&children=0&currencyCode=JPY"
+        },
+        {
+          "hotelId": "gracery-naha",
+          "in": "2027-01-23",
+          "out": "2027-01-24",
+          "availability": "12월 4일 성인 2명·1실로 Agoda와 라쿠텐에 날짜를 넣어 조회했으나 객실 결과를 열 수 없었습니다. 공식 예약 화면에서도 해당 날짜의 재고와 요금은 미확인입니다. https://go-fujita-kanko.reservation.jp/ja/hotels/fkg045/searchInput",
+          "room": "스탠더드 더블 금연(18㎡, 더블 침대 1개) · 비교에 사용한 객실 유형",
+          "quote": "1박 결제 총액 미확인. 라쿠텐 공개 참고 19,960~41,340엔/실·박. 참고 플랜은 조식 불포함·소비세 포함, 2월 도입 숙박세 적용 전. Agoda의 조식·세금·수수료 포함 여부는 미확인입니다.",
+          "cancel": "해당 날짜의 무료취소 마감 및 위약금 미확인. 선택한 요금제 조건을 확인하세요.",
+          "datedURL": "https://www.agoda.com/hotel-gracery-naha/hotel/okinawa-main-island-jp.html?checkIn=2027-01-23&checkOut=2027-01-24&rooms=1&adults=2&children=0&currencyCode=JPY"
+        }
+      ],
+      "costs": [
+        {
+          "label": "두 사람 식사",
+          "low": 21700,
+          "high": 64080,
+          "currency": "JPY",
+          "note": "아침 4회·점심 3회·저녁 4회씩. 1인당 간단한 아침 500엔, 점심 950~2,200엔, 저녁 1,500~3,500엔으로 잡았습니다. 상단은 호텔 조식을 따로 사는 경우입니다. 나하 조식 뷔페는 2027년 1월부터 2,420엔(공식 https://en.gracery.com/naha/information/9478/), 모토부는 3,300엔(공식 https://royalview-churaumi.com/news/192/). 점심은 모토부 상공회 소바 950엔(https://motobu.or.jp/wp-content/uploads/2025/11/0dba5df848b819b48f26b2eca4070386.pdf#page=3)과 수족관 카페 카레 2,200엔을 참고했습니다. 조식 포함 객실을 고르면 해당 아침값을 식비에서 빼세요.",
+          "source": "https://churaumi.okinawa/sp/en/area/restaurant/ocean-blue/"
+        },
+        {
+          "label": "렌터카 1대와 보장",
+          "low": 40810,
+          "high": 43010,
+          "currency": "JPY",
+          "note": "나하공항 인수·반납으로 약 96시간 이내 사용을 가정했습니다. 도요타 C1 통상료 첫 24시간 10,340엔·이후 24시간마다 8,690엔에 면책보상 1,100엔 또는 휴차료까지 면제하는 보장 1,650엔을 24시간마다 더했습니다. 공항점 셔틀과 도보 동선 기준으로 별도 버스·모노레일 운임은 0엔입니다. 보장 안내 https://rent.toyota.co.jp/global_eng/guide/insurance.html",
+          "source": "https://rent.toyota.co.jp/eng/pricelist.aspx?tab=B"
+        },
+        {
+          "label": "렌터카 주유",
+          "low": 1700,
+          "high": 2500,
+          "currency": "JPY",
+          "note": "저장된 차량 경로 약 198km, 연비 15~20km/L와 유가 170~190엔/L 가정. 2026년 11월 30일 현 평균 178.9엔/L를 참고해 반납 전 주유비를 잡았습니다.",
+          "source": "https://analytics-okinawa.jp/gasoline-weekly/"
+        },
+        {
+          "label": "렌터카 고속도로 통행료",
+          "low": 1740,
+          "high": 2690,
+          "currency": "JPY",
+          "note": "만자모로 갈 때 나하→야카, 모토부로 갈 때 일반도로, 귀환할 때 교다→나하를 가정했습니다. 나하–야카 편도 ETC 700엔·일반 1,080엔, 나하–교다 편도 ETC 1,040엔·일반 1,610엔 기준입니다. 야카 요금표 https://en.driveplaza.com/dp/SearchQuickEN?arrivePlaceKana=YAKA&startPlaceKana=NAHA",
+          "source": "https://en.driveplaza.com/dp/SearchQuickEN?arrivePlaceKana=KYODA&startPlaceKana=NAHA"
+        },
+        {
+          "label": "렌터카 주차",
+          "low": 1400,
+          "high": 3600,
+          "currency": "JPY",
+          "note": "나하 2박의 제휴 주차 1회씩, 700~1,500엔씩 반영했습니다. 상단에는 비세 등에서 유료 주차장을 이용할 때 600엔을 예비비로 넣었습니다. 모토부 호텔과 해양박공원 주차는 무료입니다. 해양박공원 안내 https://oki-park.jp/kaiyohaku/en/acc/88",
+          "source": "https://gracery.com/naha/access/"
+        },
+        {
+          "label": "츄라우미 수족관",
+          "low": 4360,
+          "high": 4360,
+          "currency": "JPY",
+          "note": "성인 일반권 2,180엔 두 장. 해양박공원 일반 구역은 무료입니다.",
+          "source": "https://www.oki-churaumi.jp/en/guide/info/"
+        },
+        {
+          "label": "만자모 전망 구역",
+          "low": 200,
+          "high": 200,
+          "currency": "JPY",
+          "note": "공식 관람료 1인 100엔 두 사람 기준입니다.",
+          "source": "https://www.manzamo.jp/manzamou.php"
+        },
+        {
+          "label": "오는 편 공용 위탁가방 1개",
+          "low": 0,
+          "high": 40,
+          "currency": "USD",
+          "note": "원본에 가는 편 위탁 2개가 표시되며 허용 중량과 오는 편 포함 여부는 미확인입니다. 기본 허용량 안에서 이용하면 0입니다. 귀국편에 공용 15kg 한 개가 필요할 때 제주항공 베이직 온라인 사전구매 USD 40을 비교 예산으로 잡았습니다. 일본 출발은 현지 통화로 환산되며 실제 항공사·운임은 미확인입니다.",
+          "source": "https://www.jejuair.net/ko/linkService/boardingProcessGuide/prePurchaseBaggage.do"
+        }
+      ]
+    }
+  ]
+}

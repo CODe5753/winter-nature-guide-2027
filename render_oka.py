@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 import subprocess
 from stay_budget import attach
+from hotel_budget import hotels_for
 
 ROOT = Path(__file__).resolve().parent
 
@@ -14,6 +15,8 @@ def load(filename):
 
 def write_destination(code, source, title, subtitle):
     copy = load('guides/short-copy.json').get(code, {})
+    if code != 'demo':
+        copy['hotelPlans'] = hotels_for(code, load(source))
     if code not in ('oka', 'demo'):
         copy['budgets'] = attach(load(source), code)
     fallback = subprocess.check_output(

@@ -152,13 +152,16 @@ function Recommendation(date) {
 }
 
 function StayBudget(date, stay) {
+  const research = data.uiCopy?.hotelPlans?.[date.id]?.[stay.id];
+  const link=(u,t)=> /^https?:\/\//.test(u) ? `<a href="${escape(u)}">${escape(t)}</a>` : '';
+  const hotelSection = !research ? '' : `<div class="hotel-plan"><span>추천 숙소로 잡은 2인 예상 총비용</span><b>약 ${research.low}~${research.high}만 원</b><small>항공 표시가 + 아래 객실 + 식비와 현지 교통 등. 기존 소계에 더하는 금액이 아닙니다.</small>${research.segments.map(h=>`<div class="hotel-mini"><b>${escape(h.name)}</b><small>${escape(h.dates)} / ${h.n}박</small><span>${escape(h.range)} / ${escape(h.status)}</span>${link(h.url,'아고다에서 이 날짜 객실 보기')}</div>`).join('')}<details><summary>숙소 후기와 예상 총비용 산식</summary>${research.segments.map(h=>`<article><h4>${escape(h.name)}</h4><p>${escape(h.room)}</p><p>${escape(h.note)}</p><p>${escape(h.cancel)}</p><p><b>숙박 후기</b> ${escape(h.review)}</p><p><b>고려할 점</b> ${escape(h.drawback)}</p>${link(h.reviewSource,'후기 근거')} ${link(h.priceSource,'숙박 요금 근거')}</article>`).join('')}<p><b>두 사람 왕복 항공 표시가: ${escape(research.fare)}</b></p><dl>${research.items.map(i=>`<div class="budget-line"><dt>${escape(i.label)}</dt><dd><b>${escape(i.amount)}</b><small>${escape(i.note)}</small>${link(i.source,'산정 근거')}</dd></div>`).join('')}</dl><p>1박 표시가 × 실제 숙박일 수와 항목별 추정치를 더해 만 원 단위로 범위를 넓혀 표시했습니다. 현장 부과금과 실제 결제 환율은 다를 수 있습니다. ${link(research.fxSource,'환율 출처')} ${escape(research.fx)}</p></details></div>`;
   const b = stay.ledger;
   const rows = b ? b.items : [['항공 / 두 사람 왕복', won(date.flight.fare), 'Google 항공편 왕복 선택 화면 표시가'], ...stay.costs.map(p=>[p.label, range(p.range), '두 사람의 일정 전체 계획 예산'])];
   const total = b ? b.total : '2인 예상 합계 '+range(cost(date,stay));
   const lines = rows.map(([label,value,note])=>`<div class="budget-line"><dt>${escape(label)}</dt><dd><b>${escape(value)}</b><small>${escape(note)}</small></dd></div>`).join('');
   const scope = b ? `<small>포함: ${escape(b.counted)}</small><small>@: ${escape(b.missing)}</small><small>숙박: ${escape(b.head)}</small>` : '<small>항공 표시가 + 현지 비용 추정</small>';
   const option = b?.scenario ? `<p class="budget-option">${escape(b.scenario)}<br><b>${escape(b.scenarioSum)}</b></p>` : '';
-  return `<div class="metric cost stay-budget"><span>${b?'두 사람 비용 소계':'두 사람 예상 총액'}</span><strong>${b?escape(total):stay.costSummary}</strong>${scope}<details class="budget-open"><summary>비용 항목 보기</summary><div><p class="budget-total">${escape(total)}</p>${option}<dl>${lines}</dl><p class="quiet">${b?'다른 통화는 환산하지 않고 나란히 표시했습니다. 추가금과 최종 결제액은 미확인입니다.':'위탁수하물 예비비를 포함한 계획 범위입니다. 예약 견적이 아닙니다.'}</p><p class="quiet">항공 조회: 2026년 12월 3일</p>${b?`<p class="quiet">${escape(stay.cost)}</p>`:''}</div></details></div>`;
+  return `<div class="metric cost stay-budget">${hotelSection}<span>${b?'두 사람 비용 소계':'기존 일정의 계획 예산'}</span><strong>${b?escape(total):stay.costSummary}</strong>${scope}<details class="budget-open"><summary>비용 항목 보기</summary><div><p class="budget-total">${escape(total)}</p>${option}<dl>${lines}</dl><p class="quiet">${b?'다른 통화는 환산하지 않고 나란히 표시했습니다. 추가금과 최종 결제액은 미확인입니다.':'위탁수하물 예비비를 포함한 계획 범위입니다. 예약 견적이 아닙니다.'}</p><p class="quiet">항공 조회: 2026년 12월 3일</p>${b?`<p class="quiet">${escape(stay.cost)}</p>`:''}</div></details></div>`;
 }
 
 function StayCompare(date, stays, selected) {

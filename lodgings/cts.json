@@ -1,0 +1,385 @@
+{
+  "city": "홋카이도",
+  "hotels": [
+    {
+      "id": "jr-inn-sapporo",
+      "name": "JR 인 삿포로",
+      "area": "삿포로역 서쪽 개찰구에서 도보 약 4분",
+      "agoda": "https://www.agoda.com/jr-inn-sapporo/hotel/sapporo-jp.html",
+      "review": "아고다의 트윈 투숙객은 객실이 쾌적하고 넉넉했다고 평가했습니다. Booking.com 투숙객들은 JR역과 다이마루가 가까워 열차 이동과 식사에 편리했다고 했습니다.",
+      "drawback": "선로 쪽 객실에서 열차 소리가 들렸다는 후기가 있습니다. 트윈 연박 후기에서는 조식 구성이 매일 비슷했다는 의견도 나왔습니다.",
+      "reviewSource": "https://www.booking.com/hotel/jp/jr-inn-sapporo.en-gb.html",
+      "priceSource": "https://hotel.travel.rakuten.co.jp/hotelinfo/plan/72781",
+      "unit": "성인 2인 트윈 1실 1박",
+      "currency": "JPY",
+      "nightLow": 14850,
+      "nightHigh": 31680,
+      "rateNote": "라쿠텐의 날짜 미지정 금연 트윈 경조식 포함 플랜(1인 7,425~15,840엔, 소비세 포함)을 2인으로 환산한 예산 참고치입니다. 범위 상단을 넘을 수 있습니다. 삿포로시·홋카이도 숙박세는 이 가격대에서 2인 1박 600엔을 별도로 잡습니다. 공식 객실·조식 안내 https://www.jr-inn.jp/sapporo/en/ · 숙박세 https://www.city.sapporo.jp/s024/199049.html"
+    },
+    {
+      "id": "air-terminal-hotel",
+      "name": "에어 터미널 호텔",
+      "area": "신치토세공항 국내선 터미널 3층",
+      "agoda": "https://www.agoda.com/air-terminal-hotel/hotel/sapporo-jp.html",
+      "review": "아고다와 Klook 투숙객은 국내선 터미널 안에서 출발층과 식당가에 걸어갈 수 있어 이른 항공편 전날 묵기 편했다고 평가했습니다.",
+      "drawback": "Klook 금연 트윈 후기는 객실이 깨끗하지만 시설이 오래됐다고 평가했습니다. 공식 객실 안내상 26㎡ 일반 트윈은 주차장 방향입니다.",
+      "reviewSource": "https://www.klook.com/en-US/hotels/detail/280120-air-terminal-hotel/",
+      "priceSource": "https://hotel.travel.rakuten.co.jp/hotelinfo/plan/137428",
+      "unit": "성인 2인 트윈 1실 1박",
+      "currency": "JPY",
+      "nightLow": 25500,
+      "nightHigh": 31000,
+      "rateNote": "라쿠텐의 날짜 미지정 28일 전 예약 플랜 금연 트윈(1인 12,750~15,500엔, 소비세 포함)을 2인으로 환산한 예산 참고치입니다. 조식과 공항 온천 입장이 포함되며 온천은 운영시간에 이용합니다. 범위 상단을 넘을 수 있습니다. 이 가격대의 별도 숙박세는 2인 1박 200엔입니다. 공식 객실 안내 https://www.air-terminal-hotel.jp/eng/room/ · 숙박세 https://www.air-terminal-hotel.jp/detail.php?dp=20251008100444"
+    }
+  ],
+  "plans": [
+    {
+      "dateId": "2027-01-02",
+      "stayId": "sapporo-base",
+      "segments": [
+        {
+          "hotelId": "jr-inn-sapporo",
+          "in": "2027-01-02",
+          "out": "2027-01-05",
+          "availability": "아고다 날짜 지정 조회에서 객실 목록을 불러오지 못했습니다. 공식 예약 화면에 날짜 입력 항목이 있으나 이 구간의 금연 트윈 재고는 미확인입니다.",
+          "room": "공식 객실 기준 금연 트윈 26㎡, 폭 120cm 침대 2개, 경조식 06:30~09:30.",
+          "quote": "날짜 지정 총액 미확인. 날짜 미지정 라쿠텐 참고가는 2인 1실 1박 14,850~31,680엔(소비세 포함, 숙박세 별도).",
+          "cancel": "해당 구간의 무료취소 여부, 마감 시각 및 선결제 조건 미확인.",
+          "datedURL": "https://www.agoda.com/jr-inn-sapporo/hotel/sapporo-jp.html?checkIn=2027-01-02&checkOut=2027-01-05&adults=2&rooms=1&children=0&currencyCode=JPY"
+        }
+      ],
+      "costs": [
+        {
+          "label": "공항–삿포로 기본 JR 이동",
+          "low": 4920,
+          "high": 4920,
+          "currency": "JPY",
+          "note": "성인 2명 자유석. 1인 편도 1,230엔씩 입국일과 귀국일 두 번을 계산했습니다.",
+          "source": "https://www.jrhokkaido.co.jp/global/korean/ticket/regular/index.html"
+        },
+        {
+          "label": "시코쓰호 방문일 추가 JR 왕복",
+          "low": 0,
+          "high": 4920,
+          "currency": "JPY",
+          "note": "호수를 생략하면 0엔입니다. 방문하면 성인 2명이 삿포로역과 신치토세공항역을 자유석으로 왕복합니다.",
+          "source": "https://www.jrhokkaido.co.jp/global/korean/ticket/regular/index.html"
+        },
+        {
+          "label": "시코쓰호 노선버스 왕복",
+          "low": 0,
+          "high": 5040,
+          "currency": "JPY",
+          "note": "호수를 생략하면 0엔입니다. 방문하면 공항 국내선 28번 정류장 기준 성인 2명 왕복으로 1인 편도 1,260엔입니다.",
+          "source": "https://www.chuo-bus.co.jp/feature/dia-winter2026/pdf/chitose.pdf"
+        },
+        {
+          "label": "삿포로·공항·시코쓰호 식비",
+          "low": 13800,
+          "high": 27600,
+          "currency": "JPY",
+          "note": "두 사람 기준 일반식 4끼(1인 한 끼 1,000~1,800엔), 니조시장 덮밥 1끼(1,800~3,500엔), 호수 방문일 점심 또는 포장 1끼(700~1,600엔), 카페 1회(400~800엔)를 잡았습니다. 수프카레 GARAKU의 치킨 수프카레 1,480엔을 일반식 기준으로 삼았습니다. 아침은 호텔 포함분을 이용하고, 조식 시작 전에 출발할 때만 포장 아침 1인 최대 700엔을 더했습니다.",
+          "source": "https://s-garaku.com/menu.php"
+        },
+        {
+          "label": "기본 일정 입장료",
+          "low": 0,
+          "high": 0,
+          "currency": "JPY",
+          "note": "오도리 공원, 니조시장 통행과 시코쓰호 방문자센터 입장은 무료입니다.",
+          "source": "https://shikotsukovc.sakura.ne.jp/pv/English.pdf"
+        },
+        {
+          "label": "가는 편 위탁수하물 15kg 1개",
+          "low": 0,
+          "high": 75000,
+          "currency": "KRW",
+          "note": "두 사람이 쓸 캐리어 한 개를 인천→신치토세에서 위탁하는 예산입니다. 항공권에 15kg이 포함되면 추가 0원, 제주항공 베이직 최초 15kg은 온라인 사전 구매 40,000원 또는 현장 75,000원 참고입니다. 표시 운임에 포함됐는지는 미확인입니다.",
+          "source": "https://www.jejuair.net/ko/linkService/boardingProcessGuide/baggageFare.do"
+        },
+        {
+          "label": "오는 편 위탁수하물 15kg 1개",
+          "low": 0,
+          "high": 75,
+          "currency": "USD",
+          "note": "신치토세→인천 귀국편과 운임 포함 여부는 미확인입니다. 15kg 포함 시 추가 0, 제주항공 베이직을 고를 경우 최초 15kg 사전 USD 40 또는 공항 USD 75 상당이 참고 기준입니다. 일본 출발 결제 통화와 실제 부과액은 판매처에서 확인하세요.",
+          "source": "https://www.jejuair.net/ko/linkService/boardingProcessGuide/baggageFare.do"
+        }
+      ]
+    },
+    {
+      "dateId": "2027-01-02",
+      "stayId": "airport-night",
+      "segments": [
+        {
+          "hotelId": "jr-inn-sapporo",
+          "in": "2027-01-02",
+          "out": "2027-01-04",
+          "availability": "아고다 날짜 지정 조회에서 객실 목록을 불러오지 못했습니다. 공식 예약 화면에 날짜 입력 항목이 있으나 이 구간의 금연 트윈 재고는 미확인입니다.",
+          "room": "공식 객실 기준 금연 트윈 26㎡, 폭 120cm 침대 2개, 경조식 06:30~09:30.",
+          "quote": "날짜 지정 총액 미확인. 날짜 미지정 라쿠텐 참고가는 2인 1실 1박 14,850~31,680엔(소비세 포함, 숙박세 별도).",
+          "cancel": "해당 구간의 무료취소 여부, 마감 시각 및 선결제 조건 미확인.",
+          "datedURL": "https://www.agoda.com/jr-inn-sapporo/hotel/sapporo-jp.html?checkIn=2027-01-02&checkOut=2027-01-04&adults=2&rooms=1&children=0&currencyCode=JPY"
+        },
+        {
+          "hotelId": "air-terminal-hotel",
+          "in": "2027-01-04",
+          "out": "2027-01-05",
+          "availability": "아고다 날짜 지정 조회와 호텔 공식 예약 검색에서 해당 1박의 트윈 재고를 확인하지 못했습니다.",
+          "room": "공식 객실 기준 주차장 방향 금연 트윈 26㎡. 조식 뷔페 06:00~09:30(09:15 입장 마감) 및 공항 온천 입장 포함 플랜을 기준으로 삼았습니다.",
+          "quote": "날짜 지정 총액 미확인. 날짜 미지정 라쿠텐 참고가는 2인 1실 1박 25,500~31,000엔(소비세 포함, 숙박세 별도).",
+          "cancel": "해당 날짜 조건 미확인. 라쿠텐 참고 플랜은 3일 전부터 50%, 당일·노쇼 100%이므로 실제 예약 상품의 조건을 확인하세요.",
+          "datedURL": "https://www.agoda.com/air-terminal-hotel/hotel/sapporo-jp.html?checkIn=2027-01-04&checkOut=2027-01-05&adults=2&rooms=1&children=0&currencyCode=JPY"
+        }
+      ],
+      "costs": [
+        {
+          "label": "공항–삿포로 기본 JR 이동",
+          "low": 4920,
+          "high": 4920,
+          "currency": "JPY",
+          "note": "성인 2명 자유석. 1인 편도 1,230엔씩 입국일과 공항 호텔로 옮기는 날 두 번을 계산했습니다.",
+          "source": "https://www.jrhokkaido.co.jp/global/korean/ticket/regular/index.html"
+        },
+        {
+          "label": "시코쓰호 노선버스 왕복",
+          "low": 0,
+          "high": 5040,
+          "currency": "JPY",
+          "note": "호수를 생략하면 0엔입니다. 방문하면 공항 국내선 28번 정류장 기준 성인 2명 왕복으로 1인 편도 1,260엔입니다.",
+          "source": "https://www.chuo-bus.co.jp/feature/dia-winter2026/pdf/chitose.pdf"
+        },
+        {
+          "label": "국내선 터미널 짐 보관",
+          "low": 0,
+          "high": 600,
+          "currency": "JPY",
+          "note": "호수에 가는 동안 캐리어 한 개를 하루 맡깁니다. 세 변 합 120cm까지 400엔, 그보다 큰 일반 위탁 규격 캐리어는 600엔입니다. 보관을 이용하지 않으면 0엔입니다.",
+          "source": "https://www.hokkaido-airports.com/en/new-chitose/service/baggage/baggage-checkroom/"
+        },
+        {
+          "label": "삿포로·공항·시코쓰호 식비",
+          "low": 13800,
+          "high": 27600,
+          "currency": "JPY",
+          "note": "두 사람 기준 일반식 4끼(1인 한 끼 1,000~1,800엔), 니조시장 덮밥 1끼(1,800~3,500엔), 호수 방문일 점심 또는 포장 1끼(700~1,600엔), 카페 1회(400~800엔)를 잡았습니다. 수프카레 GARAKU의 치킨 수프카레 1,480엔을 일반식 기준으로 삼았습니다. 아침은 호텔 포함분을 이용하고, 조식 시작 전에 출발할 때만 포장 아침 1인 최대 700엔을 더했습니다.",
+          "source": "https://s-garaku.com/menu.php"
+        },
+        {
+          "label": "기본 일정 입장료",
+          "low": 0,
+          "high": 0,
+          "currency": "JPY",
+          "note": "오도리 공원, 니조시장 통행과 시코쓰호 방문자센터 입장은 무료입니다. 공항 온천은 해당 조식·온천 포함 플랜의 객실료에 반영했습니다.",
+          "source": "https://shikotsukovc.sakura.ne.jp/pv/English.pdf"
+        },
+        {
+          "label": "가는 편 위탁수하물 15kg 1개",
+          "low": 0,
+          "high": 75000,
+          "currency": "KRW",
+          "note": "두 사람이 쓸 캐리어 한 개를 인천→신치토세에서 위탁하는 예산입니다. 항공권에 15kg이 포함되면 추가 0원, 제주항공 베이직 최초 15kg은 온라인 사전 구매 40,000원 또는 현장 75,000원 참고입니다. 표시 운임에 포함됐는지는 미확인입니다.",
+          "source": "https://www.jejuair.net/ko/linkService/boardingProcessGuide/baggageFare.do"
+        },
+        {
+          "label": "오는 편 위탁수하물 15kg 1개",
+          "low": 0,
+          "high": 75,
+          "currency": "USD",
+          "note": "신치토세→인천 귀국편과 운임 포함 여부는 미확인입니다. 15kg 포함 시 추가 0, 제주항공 베이직을 고를 경우 최초 15kg 사전 USD 40 또는 공항 USD 75 상당이 참고 기준입니다. 일본 출발 결제 통화와 실제 부과액은 판매처에서 확인하세요.",
+          "source": "https://www.jejuair.net/ko/linkService/boardingProcessGuide/baggageFare.do"
+        }
+      ]
+    },
+    {
+      "dateId": "2027-01-07",
+      "stayId": "sapporo-base",
+      "segments": [
+        {
+          "hotelId": "jr-inn-sapporo",
+          "in": "2027-01-07",
+          "out": "2027-01-11",
+          "availability": "아고다 날짜 지정 조회에서 객실 목록을 불러오지 못했습니다. 공식 예약 화면에 날짜 입력 항목이 있으나 이 구간의 금연 트윈 재고는 미확인입니다.",
+          "room": "공식 객실 기준 금연 트윈 26㎡, 폭 120cm 침대 2개, 경조식 06:30~09:30.",
+          "quote": "날짜 지정 총액 미확인. 날짜 미지정 라쿠텐 참고가는 2인 1실 1박 14,850~31,680엔(소비세 포함, 숙박세 별도).",
+          "cancel": "해당 구간의 무료취소 여부, 마감 시각 및 선결제 조건 미확인.",
+          "datedURL": "https://www.agoda.com/jr-inn-sapporo/hotel/sapporo-jp.html?checkIn=2027-01-07&checkOut=2027-01-11&adults=2&rooms=1&children=0&currencyCode=JPY"
+        }
+      ],
+      "costs": [
+        {
+          "label": "공항–삿포로 기본 JR 이동",
+          "low": 4920,
+          "high": 4920,
+          "currency": "JPY",
+          "note": "성인 2명 자유석. 1인 편도 1,230엔씩 입국일과 귀국일 두 번을 계산했습니다.",
+          "source": "https://www.jrhokkaido.co.jp/global/korean/ticket/regular/index.html"
+        },
+        {
+          "label": "삿포로–오타루 JR 왕복",
+          "low": 3200,
+          "high": 3200,
+          "currency": "JPY",
+          "note": "성인 2명 자유석. 1인 편도 800엔으로 산카쿠시장·운하를 다녀오는 일정입니다.",
+          "source": "https://www.jrhokkaido.co.jp/global/korean/ticket/regular/index.html"
+        },
+        {
+          "label": "시코쓰호 방문일 추가 JR 왕복",
+          "low": 0,
+          "high": 4920,
+          "currency": "JPY",
+          "note": "호수를 생략하면 0엔입니다. 방문하면 성인 2명이 삿포로역과 신치토세공항역을 자유석으로 왕복합니다.",
+          "source": "https://www.jrhokkaido.co.jp/global/korean/ticket/regular/index.html"
+        },
+        {
+          "label": "시코쓰호 노선버스 왕복",
+          "low": 0,
+          "high": 5040,
+          "currency": "JPY",
+          "note": "호수를 생략하면 0엔입니다. 방문하면 공항 국내선 28번 정류장 기준 성인 2명 왕복으로 1인 편도 1,260엔입니다.",
+          "source": "https://www.chuo-bus.co.jp/feature/dia-winter2026/pdf/chitose.pdf"
+        },
+        {
+          "label": "삿포로·공항·시코쓰호 식비",
+          "low": 13800,
+          "high": 27600,
+          "currency": "JPY",
+          "note": "두 사람 기준 일반식 4끼(1인 한 끼 1,000~1,800엔), 니조시장 덮밥 1끼(1,800~3,500엔), 호수 방문일 점심 또는 포장 1끼(700~1,600엔), 카페 1회(400~800엔)를 잡았습니다. 수프카레 GARAKU의 치킨 수프카레 1,480엔을 일반식 기준으로 삼았습니다. 아침은 호텔 포함분을 이용하고, 조식 시작 전에 출발할 때만 포장 아침 1인 최대 700엔을 더했습니다.",
+          "source": "https://s-garaku.com/menu.php"
+        },
+        {
+          "label": "오타루 일정의 추가 식비",
+          "low": 6400,
+          "high": 11140,
+          "currency": "JPY",
+          "note": "2인 산카쿠시장 점심과 삿포로 복귀 후 저녁, 선택 카페 1회입니다. 타키나미 식당 덮밥 1인 2,200~2,970엔에 저녁 1,000~1,800엔과 카페 0~800엔을 잡았습니다.",
+          "source": "https://yakinamishokudo.foodre.jp/"
+        },
+        {
+          "label": "기본 일정 입장료",
+          "low": 0,
+          "high": 0,
+          "currency": "JPY",
+          "note": "오도리 공원, 니조시장 통행과 시코쓰호 방문자센터 입장은 무료입니다. 오타루 운하 산책과 산카쿠시장 통행도 무료입니다.",
+          "source": "https://shikotsukovc.sakura.ne.jp/pv/English.pdf"
+        },
+        {
+          "label": "가는 편 위탁수하물 15kg 1개",
+          "low": 0,
+          "high": 75000,
+          "currency": "KRW",
+          "note": "두 사람이 쓸 캐리어 한 개를 인천→신치토세에서 위탁하는 예산입니다. 항공권에 15kg이 포함되면 추가 0원, 제주항공 베이직 최초 15kg은 온라인 사전 구매 40,000원 또는 현장 75,000원 참고입니다. 표시 운임에 포함됐는지는 미확인입니다.",
+          "source": "https://www.jejuair.net/ko/linkService/boardingProcessGuide/baggageFare.do"
+        },
+        {
+          "label": "오는 편 위탁수하물 15kg 1개",
+          "low": 0,
+          "high": 75,
+          "currency": "USD",
+          "note": "신치토세→인천 귀국편과 운임 포함 여부는 미확인입니다. 15kg 포함 시 추가 0, 제주항공 베이직을 고를 경우 최초 15kg 사전 USD 40 또는 공항 USD 75 상당이 참고 기준입니다. 일본 출발 결제 통화와 실제 부과액은 판매처에서 확인하세요.",
+          "source": "https://www.jejuair.net/ko/linkService/boardingProcessGuide/baggageFare.do"
+        }
+      ]
+    },
+    {
+      "dateId": "2027-01-07",
+      "stayId": "airport-night",
+      "segments": [
+        {
+          "hotelId": "jr-inn-sapporo",
+          "in": "2027-01-07",
+          "out": "2027-01-10",
+          "availability": "아고다 날짜 지정 조회에서 객실 목록을 불러오지 못했습니다. 공식 예약 화면에 날짜 입력 항목이 있으나 이 구간의 금연 트윈 재고는 미확인입니다.",
+          "room": "공식 객실 기준 금연 트윈 26㎡, 폭 120cm 침대 2개, 경조식 06:30~09:30.",
+          "quote": "날짜 지정 총액 미확인. 날짜 미지정 라쿠텐 참고가는 2인 1실 1박 14,850~31,680엔(소비세 포함, 숙박세 별도).",
+          "cancel": "해당 구간의 무료취소 여부, 마감 시각 및 선결제 조건 미확인.",
+          "datedURL": "https://www.agoda.com/jr-inn-sapporo/hotel/sapporo-jp.html?checkIn=2027-01-07&checkOut=2027-01-10&adults=2&rooms=1&children=0&currencyCode=JPY"
+        },
+        {
+          "hotelId": "air-terminal-hotel",
+          "in": "2027-01-10",
+          "out": "2027-01-11",
+          "availability": "아고다 날짜 지정 조회와 호텔 공식 예약 검색에서 해당 1박의 트윈 재고를 확인하지 못했습니다.",
+          "room": "공식 객실 기준 주차장 방향 금연 트윈 26㎡. 조식 뷔페 06:00~09:30(09:15 입장 마감) 및 공항 온천 입장 포함 플랜을 기준으로 삼았습니다.",
+          "quote": "날짜 지정 총액 미확인. 날짜 미지정 라쿠텐 참고가는 2인 1실 1박 25,500~31,000엔(소비세 포함, 숙박세 별도).",
+          "cancel": "해당 날짜 조건 미확인. 라쿠텐 참고 플랜은 3일 전부터 50%, 당일·노쇼 100%이므로 실제 예약 상품의 조건을 확인하세요.",
+          "datedURL": "https://www.agoda.com/air-terminal-hotel/hotel/sapporo-jp.html?checkIn=2027-01-10&checkOut=2027-01-11&adults=2&rooms=1&children=0&currencyCode=JPY"
+        }
+      ],
+      "costs": [
+        {
+          "label": "공항–삿포로 기본 JR 이동",
+          "low": 4920,
+          "high": 4920,
+          "currency": "JPY",
+          "note": "성인 2명 자유석. 1인 편도 1,230엔씩 입국일과 공항 호텔로 옮기는 날 두 번을 계산했습니다.",
+          "source": "https://www.jrhokkaido.co.jp/global/korean/ticket/regular/index.html"
+        },
+        {
+          "label": "삿포로–오타루 JR 왕복",
+          "low": 3200,
+          "high": 3200,
+          "currency": "JPY",
+          "note": "성인 2명 자유석. 1인 편도 800엔으로 산카쿠시장·운하를 다녀오는 일정입니다.",
+          "source": "https://www.jrhokkaido.co.jp/global/korean/ticket/regular/index.html"
+        },
+        {
+          "label": "시코쓰호 노선버스 왕복",
+          "low": 0,
+          "high": 5040,
+          "currency": "JPY",
+          "note": "호수를 생략하면 0엔입니다. 방문하면 공항 국내선 28번 정류장 기준 성인 2명 왕복으로 1인 편도 1,260엔입니다.",
+          "source": "https://www.chuo-bus.co.jp/feature/dia-winter2026/pdf/chitose.pdf"
+        },
+        {
+          "label": "국내선 터미널 짐 보관",
+          "low": 0,
+          "high": 600,
+          "currency": "JPY",
+          "note": "호수에 가는 동안 캐리어 한 개를 하루 맡깁니다. 세 변 합 120cm까지 400엔, 그보다 큰 일반 위탁 규격 캐리어는 600엔입니다. 보관을 이용하지 않으면 0엔입니다.",
+          "source": "https://www.hokkaido-airports.com/en/new-chitose/service/baggage/baggage-checkroom/"
+        },
+        {
+          "label": "삿포로·공항·시코쓰호 식비",
+          "low": 13800,
+          "high": 27600,
+          "currency": "JPY",
+          "note": "두 사람 기준 일반식 4끼(1인 한 끼 1,000~1,800엔), 니조시장 덮밥 1끼(1,800~3,500엔), 호수 방문일 점심 또는 포장 1끼(700~1,600엔), 카페 1회(400~800엔)를 잡았습니다. 수프카레 GARAKU의 치킨 수프카레 1,480엔을 일반식 기준으로 삼았습니다. 아침은 호텔 포함분을 이용하고, 조식 시작 전에 출발할 때만 포장 아침 1인 최대 700엔을 더했습니다.",
+          "source": "https://s-garaku.com/menu.php"
+        },
+        {
+          "label": "오타루 일정의 추가 식비",
+          "low": 6400,
+          "high": 11140,
+          "currency": "JPY",
+          "note": "2인 산카쿠시장 점심과 삿포로 복귀 후 저녁, 선택 카페 1회입니다. 타키나미 식당 덮밥 1인 2,200~2,970엔에 저녁 1,000~1,800엔과 카페 0~800엔을 잡았습니다.",
+          "source": "https://yakinamishokudo.foodre.jp/"
+        },
+        {
+          "label": "기본 일정 입장료",
+          "low": 0,
+          "high": 0,
+          "currency": "JPY",
+          "note": "오도리 공원, 니조시장 통행과 시코쓰호 방문자센터 입장은 무료입니다. 오타루 운하 산책과 산카쿠시장 통행도 무료입니다. 공항 온천은 해당 조식·온천 포함 플랜의 객실료에 반영했습니다.",
+          "source": "https://shikotsukovc.sakura.ne.jp/pv/English.pdf"
+        },
+        {
+          "label": "가는 편 위탁수하물 15kg 1개",
+          "low": 0,
+          "high": 75000,
+          "currency": "KRW",
+          "note": "두 사람이 쓸 캐리어 한 개를 인천→신치토세에서 위탁하는 예산입니다. 항공권에 15kg이 포함되면 추가 0원, 제주항공 베이직 최초 15kg은 온라인 사전 구매 40,000원 또는 현장 75,000원 참고입니다. 표시 운임에 포함됐는지는 미확인입니다.",
+          "source": "https://www.jejuair.net/ko/linkService/boardingProcessGuide/baggageFare.do"
+        },
+        {
+          "label": "오는 편 위탁수하물 15kg 1개",
+          "low": 0,
+          "high": 75,
+          "currency": "USD",
+          "note": "신치토세→인천 귀국편과 운임 포함 여부는 미확인입니다. 15kg 포함 시 추가 0, 제주항공 베이직을 고를 경우 최초 15kg 사전 USD 40 또는 공항 USD 75 상당이 참고 기준입니다. 일본 출발 결제 통화와 실제 부과액은 판매처에서 확인하세요.",
+          "source": "https://www.jejuair.net/ko/linkService/boardingProcessGuide/baggageFare.do"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,333 @@
+{
+  "city": "푸꾸옥",
+  "hotels": [
+    {
+      "id": "seashells",
+      "name": "씨셸스 푸꾸옥 호텔 & 스파",
+      "area": "즈엉동 중심 해안 · 딘꺼우 사당 도보권",
+      "agoda": "https://www.agoda.com/en-in/seashells-phu-quoc-hotel-spa/hotel/phu-quoc-island-vn.html",
+      "review": "실투숙 후기에서 즈엉동 상점과 식당을 걸어서 다니기 편한 위치, 바다 쪽 수영장, 종류가 다양한 조식이 좋은 평가를 받았습니다.",
+      "drawback": "Trip.com의 확인된 투숙 후기에는 조식 시간에 사람이 몰려 야외 바다 전망 좌석을 잡기 어려웠다는 경험이 있습니다.",
+      "reviewSource": "https://sg.trip.com/hotels/phu-quoc-island-hotel-detail-10200862/seashells-phu-quoc-hotel-and-spa//",
+      "priceSource": "https://helloaxel.com/en/hotels/phu-quoc/seashells-phu-quoc-hotel-spa-hotel-1075419",
+      "unit": "성인 2인 객실 1실·1박",
+      "currency": "USD",
+      "nightLow": 392,
+      "nightHigh": 534,
+      "rateNote": "Axel 달력에 표시된 2027년 1월 4→5일·5→6일 392달러와 8→9일 534달러를 계획 비교에 사용했습니다. 각 1박의 참고값이며 연박에 같은 가격이 적용된다는 보장은 없습니다. 공식 영문 사이트의 날짜 미지정 특가는 3,024,000동부터로 조식과 예약제 공항 셔틀이 포함됩니다(https://www.seashellshotel.vn/en/). 공식 특가의 1월 적용 여부와 Axel 표시가의 조식·세금 조건은 확인되지 않았습니다. 공식 안내의 환급형 보증금은 1실 1박당 500,000동입니다."
+    },
+    {
+      "id": "la-veranda",
+      "name": "라 베란다 리조트 푸꾸옥 – 엠갤러리",
+      "area": "롱비치 북쪽 해변 · 쩐흥다오 거리",
+      "agoda": "https://www.agoda.com/la-veranda-resort-phu-quoc/hotel/phu-quoc-island-vn.html",
+      "review": "Agoda와 Booking.com의 실투숙 후기에서 정원으로 둘러싸인 조용한 해변, 편안한 객실, 세심한 직원 응대와 조식이 좋은 평가를 받았습니다.",
+      "drawback": "Agoda 투숙 후기에는 리조트 내 레스토랑과 스파가 주변 선택지보다 비쌌다는 경험이 있습니다. 호텔이 공개한 연말 페퍼트리 저녁 코스는 1인 65달러부터이며 세금과 봉사료가 별도입니다.",
+      "reviewSource": "https://www.booking.com/hotel/vn/test-grand-mercure-la-veranda-phu-quoc-do-not-book.html#tab-reviews",
+      "priceSource": "https://helloaxel.com/en/hotels/phu-quoc/la-veranda-resort-phu-quoc-mgallery-1410875",
+      "unit": "성인 2인 객실 1실·1박",
+      "currency": "USD",
+      "nightLow": 340,
+      "nightHigh": 512,
+      "rateNote": "2026년 12월 2일 갱신된 Axel의 1월 7~10일 3박 표시가 1,019달러와 같은 표에 인용된 Booking.com 표시가 1,534.60달러를 각각 3박으로 나눠 올림한 계획값입니다. 실제 예약가의 상한은 보장되지 않습니다. 공식 2026년 12월 상품은 디럭스 가든 2인 420달러부터이며 세금·봉사료 별도, 최소 3박, 조식·공항 왕복 이동 포함입니다(https://laverandaresorts.com/wp-content/uploads/2026/10/Festive-Brochure-2026-FN.pdf#page=3). 1월 객실의 조식과 세금 조건은 확인되지 않았습니다."
+    }
+  ],
+  "plans": [
+    {
+      "dateId": "jan07",
+      "stayId": "town",
+      "segments": [
+        {
+          "hotelId": "seashells",
+          "in": "2027-01-07",
+          "out": "2027-01-10",
+          "availability": "미확인. Agoda 날짜 지정 조회에서 객실 목록이 열리지 않았습니다. Booking.com은 자바스크립트 인증 화면을 표시했고 호텔 공식 예약 화면에서도 해당 날짜 재고를 읽을 수 없었습니다. 첫날 현지 도착과 마지막 날 체크아웃을 가정한 3박입니다.",
+          "room": "공식 객실 예: 클래식 시티뷰 더블 또는 트윈. 공식 객실 안내에 2인 조식과 공항 셔틀이 포함됩니다. 해당 날짜 Agoda 상품의 객실·조식은 미확인입니다.",
+          "quote": "성인 2인 3박 결제액 미확인. 최신 Axel 표는 1월 7~9일 2박 1,009달러와 9~10일 1박 517달러를 각각 표시했습니다. 같은 객실의 연박 요금과 세금·봉사료는 미확인입니다.",
+          "cancel": "미확인. 선택한 객실 요금제에서 무료 취소 기한과 환불·선결제 조건을 확인해야 합니다.",
+          "datedURL": "https://www.agoda.com/en-in/seashells-phu-quoc-hotel-spa/hotel/phu-quoc-island-vn.html?checkIn=2027-01-07&checkOut=2027-01-10&adults=2&rooms=1&children=0"
+        }
+      ],
+      "costs": [
+        {
+          "label": "현지 식사 · 성인 2인",
+          "low": 800000,
+          "high": 2400000,
+          "currency": "VND",
+          "note": "도착일 저녁과 온종일 머무는 날의 점심·저녁 5회, 상단에는 출국일 공항 또는 시내 식사 1회를 더했습니다. Gánh Ngon 공개 메뉴의 1인 밥·면 70,000~169,000동을 바탕으로 음료·간단한 곁들임까지 1인 한 끼 80,000~200,000동으로 잡았습니다. 숙소 조식 포함을 가정했으며 조식 미포함 상품과 리조트 코스 요리는 별도입니다.",
+          "source": "https://ganhngon.com/en/thuc-don-en/"
+        },
+        {
+          "label": "사오 해변 왕복 차량 · 2인 합계",
+          "low": 630000,
+          "high": 850000,
+          "currency": "VND",
+          "note": "즈엉동에서 편도 약 26km. Grab 푸꾸옥 4인승 기본 2km 24,545동, 이후 1km당 11,782동과 분당 295동으로 왕복을 추산했습니다. 상단에는 호출 할증이나 귀환 예약 여유를 잡았습니다.",
+          "source": "https://www.grab.com/vn/en/blog/bang-thong-tin-cac-dich-vu-tren-ung-dung-grab/"
+        },
+        {
+          "label": "공항 왕복 · 셔틀 대체비",
+          "low": 0,
+          "high": 440000,
+          "currency": "VND",
+          "note": "호텔의 예약제 공용 셔틀을 양쪽 모두 이용하면 0동입니다. 시간상 두 구간 모두 택시가 필요하면 푸꾸옥공항~시내 베트남항공 안내 18만~22만 동/편도를 예비비로 적용합니다. 기존 일정의 공항 택시 예산과 한 번만 합산합니다.",
+          "source": "https://www.vietnamairlines.com/my/en/plan-book/travel/destination/vietnam/phu-quoc"
+        },
+        {
+          "label": "딘꺼우 사당·강변 산책",
+          "low": 0,
+          "high": 0,
+          "currency": "VND",
+          "note": "딘꺼우 사당 입장은 무료입니다. 강변 산책을 포함했고 공양물과 기념품은 별도입니다.",
+          "source": "https://vinpearl.com/en/dinh-cau-temple-phu-quoc"
+        },
+        {
+          "label": "사오 해변 · 선택 시설 이용",
+          "low": 0,
+          "high": 299000,
+          "currency": "VND",
+          "note": "공용 해변 산책만 하면 0동으로 계획합니다. 상단은 현지 업소의 2인 선베드·샤워·음료·과일 묶음 공개가입니다. 묶음은 한 번만 계산하며 식사 예산에는 이 음료·과일을 포함하지 않았습니다.",
+          "source": "https://saophuquoc.com/en/mua-voucher/"
+        },
+        {
+          "label": "공동 위탁 짐 15kg 한 개 · 왕복 추가분",
+          "low": 0,
+          "high": 1640000,
+          "currency": "VND",
+          "note": "항공사와 운임이 미확정입니다. 한 명의 운임에 15kg 이상이 양편 포함되면 추가금 0동입니다. 미포함이면 비엣젯 한국–베트남 직항의 20kg 사전구매 예시인 편도 680,000~820,000동을 같은 가방 한 개에 두 번 적용해 왕복 1,360,000~1,640,000동으로 잡았습니다. 공항 구매는 더 비쌀 수 있으며 실제 편명·운임의 포함량에 따라 차액만 반영합니다.",
+          "source": "https://newweb.vietjetair.com/en/pages/fee-and-charges-1599130343851"
+        }
+      ]
+    },
+    {
+      "dateId": "jan07",
+      "stayId": "beach",
+      "segments": [
+        {
+          "hotelId": "la-veranda",
+          "in": "2027-01-07",
+          "out": "2027-01-10",
+          "availability": "미확인. Agoda 날짜 지정 조회에서 객실 목록이 열리지 않았습니다. Booking.com은 자바스크립트 인증 화면을 표시했고 Accor 공식 페이지에서는 객실 종류와 날짜 입력 양식까지 확인했습니다. 첫날 현지 도착과 마지막 날 체크아웃을 가정한 3박입니다.",
+          "room": "공식 객실 예: 디럭스 가든 더블 또는 트윈. 2026년 12월 공식 상품에 2인 조식이 포함됩니다. 해당 날짜 객실과 조식 포함 여부는 미확인입니다.",
+          "quote": "12월 2일 갱신 Axel 표의 성인 2인·1실·3박은 1,019달러, 표에 인용된 동기간 Booking.com은 1,534.60달러입니다. 표시가를 확인했으며 객실 재고, 조식·세금 포함 여부와 결제액은 미확인입니다.",
+          "cancel": "미확인. 선택한 객실 요금제에서 무료 취소 기한과 환불·선결제 조건을 확인해야 합니다.",
+          "datedURL": "https://www.agoda.com/la-veranda-resort-phu-quoc/hotel/phu-quoc-island-vn.html?checkIn=2027-01-07&checkOut=2027-01-10&adults=2&rooms=1&children=0"
+        }
+      ],
+      "costs": [
+        {
+          "label": "현지 식사 · 성인 2인",
+          "low": 800000,
+          "high": 2400000,
+          "currency": "VND",
+          "note": "도착일 저녁과 온종일 머무는 날의 점심·저녁 5회, 상단에는 출국일 공항 또는 시내 식사 1회를 더했습니다. Gánh Ngon 공개 메뉴의 1인 밥·면 70,000~169,000동을 바탕으로 음료·간단한 곁들임까지 1인 한 끼 80,000~200,000동으로 잡았습니다. 숙소 조식 포함을 가정했으며 조식 미포함 상품과 리조트 코스 요리는 별도입니다.",
+          "source": "https://ganhngon.com/en/thuc-don-en/"
+        },
+        {
+          "label": "사오 해변 왕복 차량 · 2인 합계",
+          "low": 550000,
+          "high": 750000,
+          "currency": "VND",
+          "note": "롱비치 북쪽에서 편도 약 22km로 가정. Grab 푸꾸옥 4인승 기본 2km 24,545동, 이후 1km당 11,782동과 분당 295동으로 왕복을 추산했습니다. 상단에는 호출 할증이나 귀환 예약 여유를 잡았습니다.",
+          "source": "https://www.grab.com/vn/en/blog/bang-thong-tin-cac-dich-vu-tren-ung-dung-grab/"
+        },
+        {
+          "label": "롱비치 ↔ 즈엉동 강변 · 왕복 차량",
+          "low": 80000,
+          "high": 120000,
+          "currency": "VND",
+          "note": "딘꺼우 사당과 박당 거리 강변 방문일에 4인승 1대로 왕복합니다. 편도 약 3km·10분에 푸꾸옥 Grab 요율을 적용하고 호출 변동분을 반영했습니다.",
+          "source": "https://www.grab.com/vn/en/blog/bang-thong-tin-cac-dich-vu-tren-ung-dung-grab/"
+        },
+        {
+          "label": "공항 왕복 · 셔틀 대체비",
+          "low": 0,
+          "high": 440000,
+          "currency": "VND",
+          "note": "Accor가 안내한 06:00~22:00 무료 공용 셔틀을 양쪽 모두 이용하면 0동입니다. 시간상 두 구간 모두 택시가 필요하면 푸꾸옥공항~시내 베트남항공 안내 18만~22만 동/편도를 예비비로 적용합니다. 기존 일정의 공항 택시 예산과 한 번만 합산합니다.",
+          "source": "https://www.vietnamairlines.com/my/en/plan-book/travel/destination/vietnam/phu-quoc"
+        },
+        {
+          "label": "딘꺼우 사당·강변 산책",
+          "low": 0,
+          "high": 0,
+          "currency": "VND",
+          "note": "딘꺼우 사당 입장은 무료입니다. 강변 산책을 포함했고 공양물과 기념품은 별도입니다.",
+          "source": "https://vinpearl.com/en/dinh-cau-temple-phu-quoc"
+        },
+        {
+          "label": "사오 해변 · 선택 시설 이용",
+          "low": 0,
+          "high": 299000,
+          "currency": "VND",
+          "note": "공용 해변 산책만 하면 0동으로 계획합니다. 상단은 현지 업소의 2인 선베드·샤워·음료·과일 묶음 공개가입니다. 묶음은 한 번만 계산하며 식사 예산에는 이 음료·과일을 포함하지 않았습니다.",
+          "source": "https://saophuquoc.com/en/mua-voucher/"
+        },
+        {
+          "label": "공동 위탁 짐 15kg 한 개 · 왕복 추가분",
+          "low": 0,
+          "high": 1640000,
+          "currency": "VND",
+          "note": "항공사와 운임이 미확정입니다. 한 명의 운임에 15kg 이상이 양편 포함되면 추가금 0동입니다. 미포함이면 비엣젯 한국–베트남 직항의 20kg 사전구매 예시인 편도 680,000~820,000동을 같은 가방 한 개에 두 번 적용해 왕복 1,360,000~1,640,000동으로 잡았습니다. 공항 구매는 더 비쌀 수 있으며 실제 편명·운임의 포함량에 따라 차액만 반영합니다.",
+          "source": "https://newweb.vietjetair.com/en/pages/fee-and-charges-1599130343851"
+        }
+      ]
+    },
+    {
+      "dateId": "jan02",
+      "stayId": "town",
+      "segments": [
+        {
+          "hotelId": "seashells",
+          "in": "2027-01-02",
+          "out": "2027-01-06",
+          "availability": "미확인. Agoda 날짜 지정 조회에서 객실 목록이 열리지 않았습니다. Booking.com은 자바스크립트 인증 화면을 표시했고 호텔 공식 예약 화면에서도 해당 날짜 재고를 읽을 수 없었습니다. 첫날 현지 도착과 마지막 날 체크아웃을 가정한 4박입니다.",
+          "room": "공식 객실 예: 클래식 시티뷰 더블 또는 트윈. 공식 객실 안내에 2인 조식과 공항 셔틀이 포함됩니다. 해당 날짜 Agoda 상품의 객실·조식은 미확인입니다.",
+          "quote": "성인 2인 4박 결제액 미확인. 최신 Axel 표에는 이 연박의 행이 없고, 일정 일부인 1월 4~6일 2박 표시액은 784달러였습니다. 4박 전체 견적과 세금·봉사료는 미확인입니다.",
+          "cancel": "미확인. 선택한 객실 요금제에서 무료 취소 기한과 환불·선결제 조건을 확인해야 합니다.",
+          "datedURL": "https://www.agoda.com/en-in/seashells-phu-quoc-hotel-spa/hotel/phu-quoc-island-vn.html?checkIn=2027-01-02&checkOut=2027-01-06&adults=2&rooms=1&children=0"
+        }
+      ],
+      "costs": [
+        {
+          "label": "현지 식사 · 성인 2인",
+          "low": 1120000,
+          "high": 3200000,
+          "currency": "VND",
+          "note": "도착일 저녁과 온종일 머무는 날의 점심·저녁 7회, 상단에는 출국일 공항 또는 시내 식사 1회를 더했습니다. Gánh Ngon 공개 메뉴의 1인 밥·면 70,000~169,000동을 바탕으로 음료·간단한 곁들임까지 1인 한 끼 80,000~200,000동으로 잡았습니다. 숙소 조식 포함을 가정했으며 조식 미포함 상품과 리조트 코스 요리는 별도입니다.",
+          "source": "https://ganhngon.com/en/thuc-don-en/"
+        },
+        {
+          "label": "사오 해변 왕복 차량 · 2인 합계",
+          "low": 630000,
+          "high": 850000,
+          "currency": "VND",
+          "note": "즈엉동에서 편도 약 26km. Grab 푸꾸옥 4인승 기본 2km 24,545동, 이후 1km당 11,782동과 분당 295동으로 왕복을 추산했습니다. 상단에는 호출 할증이나 귀환 예약 여유를 잡았습니다.",
+          "source": "https://www.grab.com/vn/en/blog/bang-thong-tin-cac-dich-vu-tren-ung-dung-grab/"
+        },
+        {
+          "label": "카이호안 판매장 · 왕복 차량",
+          "low": 60000,
+          "high": 100000,
+          "currency": "VND",
+          "note": "1월 5일 판매장 왕복 1회로, 즈엉동 숙소에서 편도 약 2~3km를 가정해 Grab 4인승 요율로 계산했습니다. 시식·구매 및 별도 견학료는 예산에 넣지 않았으며, 판매장 안쪽 관람 가능 여부와 요금은 미확인입니다.",
+          "source": "https://www.grab.com/vn/en/blog/bang-thong-tin-cac-dich-vu-tren-ung-dung-grab/"
+        },
+        {
+          "label": "공항 왕복 · 셔틀 대체비",
+          "low": 0,
+          "high": 440000,
+          "currency": "VND",
+          "note": "호텔의 예약제 공용 셔틀을 양쪽 모두 이용하면 0동입니다. 시간상 두 구간 모두 택시가 필요하면 푸꾸옥공항~시내 베트남항공 안내 18만~22만 동/편도를 예비비로 적용합니다. 기존 일정의 공항 택시 예산과 한 번만 합산합니다.",
+          "source": "https://www.vietnamairlines.com/my/en/plan-book/travel/destination/vietnam/phu-quoc"
+        },
+        {
+          "label": "딘꺼우 사당·강변 산책",
+          "low": 0,
+          "high": 0,
+          "currency": "VND",
+          "note": "딘꺼우 사당 입장은 무료입니다. 강변 산책을 포함했고 공양물과 기념품은 별도입니다.",
+          "source": "https://vinpearl.com/en/dinh-cau-temple-phu-quoc"
+        },
+        {
+          "label": "사오 해변 · 선택 시설 이용",
+          "low": 0,
+          "high": 299000,
+          "currency": "VND",
+          "note": "공용 해변 산책만 하면 0동으로 계획합니다. 상단은 현지 업소의 2인 선베드·샤워·음료·과일 묶음 공개가입니다. 묶음은 한 번만 계산하며 식사 예산에는 이 음료·과일을 포함하지 않았습니다.",
+          "source": "https://saophuquoc.com/en/mua-voucher/"
+        },
+        {
+          "label": "공동 위탁 짐 15kg 한 개 · 왕복 추가분",
+          "low": 0,
+          "high": 1640000,
+          "currency": "VND",
+          "note": "항공사와 운임이 미확정입니다. 한 명의 운임에 15kg 이상이 양편 포함되면 추가금 0동입니다. 미포함이면 비엣젯 한국–베트남 직항의 20kg 사전구매 예시인 편도 680,000~820,000동을 같은 가방 한 개에 두 번 적용해 왕복 1,360,000~1,640,000동으로 잡았습니다. 공항 구매는 더 비쌀 수 있으며 실제 편명·운임의 포함량에 따라 차액만 반영합니다.",
+          "source": "https://newweb.vietjetair.com/en/pages/fee-and-charges-1599130343851"
+        }
+      ]
+    },
+    {
+      "dateId": "jan02",
+      "stayId": "beach",
+      "segments": [
+        {
+          "hotelId": "la-veranda",
+          "in": "2027-01-02",
+          "out": "2027-01-06",
+          "availability": "미확인. Agoda 날짜 지정 조회에서 객실 목록이 열리지 않았습니다. Booking.com은 자바스크립트 인증 화면을 표시했고 Accor 공식 페이지에서는 객실 종류와 날짜 입력 양식까지 확인했습니다. 첫날 현지 도착과 마지막 날 체크아웃을 가정한 4박입니다.",
+          "room": "공식 객실 예: 디럭스 가든 더블 또는 트윈. 2026년 12월 공식 상품에 2인 조식이 포함됩니다. 해당 날짜 객실과 조식 포함 여부는 미확인입니다.",
+          "quote": "성인 2인 4박 결제액 미확인. 12월 2일 갱신 Axel 표에는 1월 2~5일 3박 1,341달러까지만 표시됐습니다. 빠진 1박과 4박 총액, 세금·봉사료는 미확인입니다.",
+          "cancel": "미확인. 선택한 객실 요금제에서 무료 취소 기한과 환불·선결제 조건을 확인해야 합니다.",
+          "datedURL": "https://www.agoda.com/la-veranda-resort-phu-quoc/hotel/phu-quoc-island-vn.html?checkIn=2027-01-02&checkOut=2027-01-06&adults=2&rooms=1&children=0"
+        }
+      ],
+      "costs": [
+        {
+          "label": "현지 식사 · 성인 2인",
+          "low": 1120000,
+          "high": 3200000,
+          "currency": "VND",
+          "note": "도착일 저녁과 온종일 머무는 날의 점심·저녁 7회, 상단에는 출국일 공항 또는 시내 식사 1회를 더했습니다. Gánh Ngon 공개 메뉴의 1인 밥·면 70,000~169,000동을 바탕으로 음료·간단한 곁들임까지 1인 한 끼 80,000~200,000동으로 잡았습니다. 숙소 조식 포함을 가정했으며 조식 미포함 상품과 리조트 코스 요리는 별도입니다.",
+          "source": "https://ganhngon.com/en/thuc-don-en/"
+        },
+        {
+          "label": "사오 해변 왕복 차량 · 2인 합계",
+          "low": 550000,
+          "high": 750000,
+          "currency": "VND",
+          "note": "롱비치 북쪽에서 편도 약 22km로 가정. Grab 푸꾸옥 4인승 기본 2km 24,545동, 이후 1km당 11,782동과 분당 295동으로 왕복을 추산했습니다. 상단에는 호출 할증이나 귀환 예약 여유를 잡았습니다.",
+          "source": "https://www.grab.com/vn/en/blog/bang-thong-tin-cac-dich-vu-tren-ung-dung-grab/"
+        },
+        {
+          "label": "롱비치 ↔ 즈엉동 강변 · 왕복 차량",
+          "low": 80000,
+          "high": 120000,
+          "currency": "VND",
+          "note": "딘꺼우 사당과 박당 거리 강변 방문일에 4인승 1대로 왕복합니다. 편도 약 3km·10분에 푸꾸옥 Grab 요율을 적용하고 호출 변동분을 반영했습니다.",
+          "source": "https://www.grab.com/vn/en/blog/bang-thong-tin-cac-dich-vu-tren-ung-dung-grab/"
+        },
+        {
+          "label": "카이호안 판매장 · 왕복 차량",
+          "low": 80000,
+          "high": 120000,
+          "currency": "VND",
+          "note": "1월 5일 판매장 왕복 1회로, 롱비치 숙소에서 편도 약 3~4km를 가정해 Grab 4인승 요율로 계산했습니다. 시식·구매 및 별도 견학료는 예산에 넣지 않았으며, 판매장 안쪽 관람 가능 여부와 요금은 미확인입니다.",
+          "source": "https://www.grab.com/vn/en/blog/bang-thong-tin-cac-dich-vu-tren-ung-dung-grab/"
+        },
+        {
+          "label": "공항 왕복 · 셔틀 대체비",
+          "low": 0,
+          "high": 440000,
+          "currency": "VND",
+          "note": "Accor가 안내한 06:00~22:00 무료 공용 셔틀을 양쪽 모두 이용하면 0동입니다. 시간상 두 구간 모두 택시가 필요하면 푸꾸옥공항~시내 베트남항공 안내 18만~22만 동/편도를 예비비로 적용합니다. 기존 일정의 공항 택시 예산과 한 번만 합산합니다.",
+          "source": "https://www.vietnamairlines.com/my/en/plan-book/travel/destination/vietnam/phu-quoc"
+        },
+        {
+          "label": "딘꺼우 사당·강변 산책",
+          "low": 0,
+          "high": 0,
+          "currency": "VND",
+          "note": "딘꺼우 사당 입장은 무료입니다. 강변 산책을 포함했고 공양물과 기념품은 별도입니다.",
+          "source": "https://vinpearl.com/en/dinh-cau-temple-phu-quoc"
+        },
+        {
+          "label": "사오 해변 · 선택 시설 이용",
+          "low": 0,
+          "high": 299000,
+          "currency": "VND",
+          "note": "공용 해변 산책만 하면 0동으로 계획합니다. 상단은 현지 업소의 2인 선베드·샤워·음료·과일 묶음 공개가입니다. 묶음은 한 번만 계산하며 식사 예산에는 이 음료·과일을 포함하지 않았습니다.",
+          "source": "https://saophuquoc.com/en/mua-voucher/"
+        },
+        {
+          "label": "공동 위탁 짐 15kg 한 개 · 왕복 추가분",
+          "low": 0,
+          "high": 1640000,
+          "currency": "VND",
+          "note": "항공사와 운임이 미확정입니다. 한 명의 운임에 15kg 이상이 양편 포함되면 추가금 0동입니다. 미포함이면 비엣젯 한국–베트남 직항의 20kg 사전구매 예시인 편도 680,000~820,000동을 같은 가방 한 개에 두 번 적용해 왕복 1,360,000~1,640,000동으로 잡았습니다. 공항 구매는 더 비쌀 수 있으며 실제 편명·운임의 포함량에 따라 차액만 반영합니다.",
+          "source": "https://newweb.vietjetair.com/en/pages/fee-and-charges-1599130343851"
+        }
+      ]
+    }
+  ]
+}

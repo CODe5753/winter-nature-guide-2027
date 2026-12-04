@@ -1,0 +1,325 @@
+{
+  "city": "가오슝",
+  "hotels": [
+    {
+      "id": "brio-hotel",
+      "name": "브리오 호텔 (Brio Hotel)",
+      "area": "중앙공원역 3번 출구에서 도보 약 1분",
+      "agoda": "https://www.agoda.com/brio-hotel/hotel/kaohsiung-tw.html",
+      "review": "Agoda 실투숙 후기는 시간대별로 바뀌는 라운지 간식과 객실 미니바를 좋게 봤습니다. 별도 검증 후기에서도 지하철역과 식당이 가까운 점을 꼽았습니다.",
+      "drawback": "검증 후기 중 객실 문 닫는 소리와 옆방 또는 위층 소리에 잠을 깼다는 사례가 있습니다. 기본 퀸룸은 맞은편 건물 방향입니다.",
+      "reviewSource": "https://www.traveloka.com/en-au/hotel/taiwan/brio-hotel-4000001029630",
+      "priceSource": "https://www.expedia.com.tw/en/Kaohsiung-Hotels-Brio-Hotel.h27100831.Hotel-Information",
+      "unit": "성인 2인 객실 1실 1박",
+      "currency": "TWD",
+      "nightLow": 3555,
+      "nightHigh": 6708,
+      "rateNote": "예산 참고값입니다. 하단은 Expedia의 다른 날짜(9월 15~16일) 숙소 표시가 3,555대만달러(세금·수수료 포함, 객실 유형과 조식 조건 미확인)입니다. 상단은 호텔의 기본 퀸룸 정가 6,708대만달러입니다. 두 값 모두 2월 결제 견적이 아니며 정가는 실제 지불액의 상한을 보장하지 않습니다. 공식 객실·정가 안내 https://www.briohotel.com/en/room/ins.php?index_id=53"
+    },
+    {
+      "id": "grand-hotel-kaohsiung",
+      "name": "가오슝 그랜드 호텔 (The Grand Hotel Kaohsiung)",
+      "area": "냐오쑹구 청칭호 옆",
+      "agoda": "https://www.agoda.com/the-grand-hotel-kaohsiung/hotel/kaohsiung-tw.html",
+      "review": "Agoda 실투숙객은 큰 침대가 있는 넓은 객실과 발코니를 좋게 봤습니다. 별도 검증 후기에서도 객실이 넓고 전망이 좋았다는 평이 있습니다.",
+      "drawback": "검증 후기에는 시설이 오래돼 콘센트 사용이 불편했다는 사례가 있습니다. 구산 선착장과 공항 이동은 이 일정에서 택시를 이용합니다.",
+      "reviewSource": "https://www.expedia.com.tw/en/Kaohsiung-Hotels-The-Grand-Hotel-Kaohsiung.h12775293.Hotel-Information?rfrr=HOT.HIS.question.link.click",
+      "priceSource": "https://grand-hotel.org/FileUpload/Pdf/2026ITF%E6%97%85%E5%B1%95%E5%9C%93%E5%B1%B1%E7%A5%A8%E5%88%B8%E4%BD%BF%E7%94%A8%E8%A6%8F%E7%AF%841002_docx.pdf#page=6",
+      "unit": "성인 2인 객실 1실 1박",
+      "currency": "TWD",
+      "nightLow": 4890,
+      "nightHigh": 5890,
+      "rateNote": "예산 참고값은 호텔 공식 2026 ITF 숙박권 제13항의 시내 전망 2인 1실과 조·석식 각 2인분 기준입니다. 일~금 4,890대만달러, 토요일·국정 공휴일·공식 연휴는 1,000대만달러 추가입니다. 온라인 여행박람회 판매는 2026년 11월 16일 종료됐습니다. 기존 숙박권은 2027년 6월 30일까지 조건부 사용 가능하며 원본과 사전 객실 배정이 필요합니다. 신규 구매 가능 여부, 세금 포함 최종액과 일반 객실 결제가는 미확인입니다. 5,890대만달러는 실제 객실료의 상한을 보장하지 않습니다. 숙박권 없이 비교할 때 호텔의 슈피리어 시내 전망 2인실 공개 정가는 15,000대만달러에 10% 별도입니다. 해당 날짜 판매가와 조·석식 포함 여부는 미확인입니다. 공식 객실 안내 https://www.grand-hotel.org/EN/official/room-detail.aspx?gh=KH&id=5&pid=5"
+    }
+  ],
+  "plans": [
+    {
+      "dateId": "khh-feb12",
+      "stayId": "central-park",
+      "segments": [
+        {
+          "hotelId": "brio-hotel",
+          "in": "2027-02-12",
+          "out": "2027-02-15",
+          "availability": "2026년 12월 4일 성인 2명, 객실 1실로 Agoda에서 해당 3박을 조회했으나 날짜가 포함된 페이지에 접근할 수 없었습니다. Booking.com의 동일 날짜 조회도 자바스크립트 인증 화면에서 멈췄습니다. 호텔 공식 예약 화면에도 접근이 제한됐습니다. 객실 재고 미확인.",
+          "room": "비교 객실은 공식 Shadow Light Exquisite Queen, 퀸 침대 1개·20.5㎡·성인 2인입니다. 현지식 아침을 예산에 반영했습니다.",
+          "quote": "세금과 조식 조건을 확인할 수 있는 해당 날짜의 Agoda 견적은 미확인입니다. 다른 날짜의 Expedia 표시가와 호텔 정가를 참고하면 단순 3박 환산은 10,665~20,124대만달러입니다.",
+          "cancel": "Agoda 무료 취소 마감과 위약금 미확인. 호텔 직판 공개 규정은 14일 전 취소 시 위약금 없음으로 안내하며, Agoda 상품 조건은 결제 화면에서 확인해야 합니다.",
+          "datedURL": "https://www.agoda.com/brio-hotel/hotel/kaohsiung-tw.html?checkIn=2027-02-12&checkOut=2027-02-15&adults=2&rooms=1&children=0&currencyCode=TWD"
+        }
+      ],
+      "costs": [
+        {
+          "label": "아침 식사",
+          "low": 300,
+          "high": 600,
+          "currency": "TWD",
+          "note": "2인 기준, 아침 3회에 1인당 50~100대만달러. 두유·전병이나 토스트 등 현지식 기준입니다. 새벽 귀국일 간편식 포함.",
+          "source": "https://www.ubereats.com/tw-en/store/%E5%B9%B8%E7%A6%8F%E6%97%A9%E5%8D%88%E9%A4%90-%E6%96%B0%E8%88%88%E5%BA%97/eRwa6KvcWE69mAky7cpV1A"
+        },
+        {
+          "label": "시내 점심·저녁",
+          "low": 1200,
+          "high": 2000,
+          "currency": "TWD",
+          "note": "2인 기준. 옌청 점심 1회와 시내 저녁 3회에 1인 150~250대만달러씩 반영했습니다. 치진 점심은 별도입니다. 가오슝 식당 공개 메뉴의 우육면 190대만달러와 곁들임 포함 세트 215대만달러를 참고했습니다.",
+          "source": "https://www.ubereats.com/tw/store/%E7%BE%8E%E5%91%B3%E7%89%9B%E8%82%89%E9%BA%B5/urX29HHbTMyeEnvqS9iJTQ"
+        },
+        {
+          "label": "치진 해산물 점심",
+          "low": 400,
+          "high": 750,
+          "currency": "TWD",
+          "note": "2인 기준. 현지 해산물집 공개 메뉴를 참고해 해산물과 곁들임 2~3가지를 나눠 먹는 비용입니다. 시가 요리는 선택에 따라 추가됩니다.",
+          "source": "https://www.seashore.com.tw/our-menu/%E5%A4%9A%E8%AA%9E%E9%BB%9E%E8%8F%9C%E5%96%AE/"
+        },
+        {
+          "label": "공항·시내 지하철",
+          "low": 180,
+          "high": 180,
+          "currency": "TWD",
+          "note": "성인 2명 단권 기준. 공항↔중앙공원 1인 편도 30대만달러 입국 1회, 중앙공원↔하마싱 20대만달러 2회, 중앙공원→옌청푸 20대만달러 1회. 보얼 관람 후 숙소까지 도보입니다.",
+          "source": "https://www.krtc.com.tw/eng/Ticket/ticket_more?id=4a269a933f384976bd8bc1125871a20a"
+        },
+        {
+          "label": "새벽 공항 택시",
+          "low": 290,
+          "high": 420,
+          "currency": "TWD",
+          "note": "브리오 호텔에서 국제선 터미널까지 2인 차량 1대 약 8~9km 가정. 시 교통국의 야간 미터(23:00~06:00)와 지연·배차 여유를 반영했습니다. 예약 요금은 미확인입니다.",
+          "source": "https://www.tbkc.gov.tw/Service/PublicTransport/Taxis?ID=c8f17830-2ef6-411f-9f1d-58639ce807ca"
+        },
+        {
+          "label": "구산·치진 페리 왕복",
+          "low": 120,
+          "high": 120,
+          "currency": "TWD",
+          "note": "성인 보행자 편도 30대만달러 × 2인 × 2회. 운항 당일 현장 요금 기준.",
+          "source": "https://kcs.kcg.gov.tw/Content_List.aspx?n=CEB8223A978AD32D"
+        },
+        {
+          "label": "보얼 전시와 항구 산책",
+          "low": 0,
+          "high": 160,
+          "currency": "TWD",
+          "note": "야외 산책과 무료 전시를 이용하면 0대만달러. 보얼 당대관 일반 단일 전시를 선택하면 80대만달러 × 2인입니다. 별도 기획전은 전시별 요금이 적용됩니다.",
+          "source": "https://pier2.org/ticket/"
+        },
+        {
+          "label": "공용 위탁 가방 15kg 1개 왕복 · 무료 허용 시",
+          "low": 0,
+          "high": 0,
+          "currency": "KRW",
+          "note": "기존 선택 화면에 양방향 첫 위탁 가방 무료 표시가 있습니다. 중화항공 아시아 단거리 일반석 공개 규정은 가방당 23kg입니다. 양방향 발권 조건에서 한 사람에게 15kg 이상이 포함되는 경우의 추가금이며, 실제 허용량이나 유료일 때의 추가금은 미확인입니다.",
+          "source": "https://www.china-airlines.com/us/en/prepare-for-the-fly/information/baggage/checked-baggage"
+        }
+      ]
+    },
+    {
+      "dateId": "khh-feb12",
+      "stayId": "chengqing-lake",
+      "segments": [
+        {
+          "hotelId": "grand-hotel-kaohsiung",
+          "in": "2027-02-12",
+          "out": "2027-02-15",
+          "availability": "2026년 12월 4일 성인 2명, 객실 1실로 Agoda에서 해당 3박을 조회했으나 날짜가 포함된 페이지에 접근할 수 없었습니다. Booking.com의 동일 날짜 조회도 자바스크립트 인증 화면에서 멈췄습니다. 객실 재고 미확인.",
+          "room": "비교 객실은 공식 숙박권의 시내 전망 2인 객실입니다. 숙박권은 1박당 조식·석식 각 2인분을 포함합니다. 2월 15일 새벽 출발로 마지막 조식은 현장 이용이 어려우며 포장 가능 여부는 미확인입니다.",
+          "quote": "해당 날짜 Agoda 총액과 식사·세금 조건은 미확인입니다. 기존 숙박권 3장 14,670대만달러에 2월 13일 토요일 1박 추가금 1,000대만달러를 더하면 3박 15,670대만달러입니다. 숙박권 확보와 연속 객실 배정이 전제입니다.",
+          "cancel": "Agoda 예약 취소 조건 미확인. 공식 숙박권을 반품할 때는 전권과 원본 영수증·결제 증빙이 필요하고 3% 수수료가 있습니다. 숙박권으로 배정한 객실의 변경·취소 조건은 미확인입니다.",
+          "datedURL": "https://www.agoda.com/the-grand-hotel-kaohsiung/hotel/kaohsiung-tw.html?checkIn=2027-02-12&checkOut=2027-02-15&adults=2&rooms=1&children=0&currencyCode=TWD"
+        }
+      ],
+      "costs": [
+        {
+          "label": "청칭호 주변 점심·간편식",
+          "low": 400,
+          "high": 820,
+          "currency": "TWD",
+          "note": "숙박권 사용을 전제로 2인 호숫가 점심 300~600대만달러와 새벽 귀국일 간편식 100~220대만달러를 반영했습니다. 숙박권에 포함되는 다른 조식·석식은 별도 합산하지 않습니다.",
+          "source": "https://www.grand-hotel.org/TW/official/news-detail.aspx?gh=kh&id=2727"
+        },
+        {
+          "label": "치진 해산물 점심",
+          "low": 400,
+          "high": 750,
+          "currency": "TWD",
+          "note": "2인 기준. 현지 해산물집 공개 메뉴를 참고해 해산물과 곁들임 2~3가지를 나눠 먹는 비용입니다. 시가 요리는 선택에 따라 추가됩니다.",
+          "source": "https://www.seashore.com.tw/our-menu/%E5%A4%9A%E8%AA%9E%E9%BB%9E%E8%8F%9C%E5%96%AE/"
+        },
+        {
+          "label": "공항 왕복·구산 왕복 택시",
+          "low": 1375,
+          "high": 1770,
+          "currency": "TWD",
+          "note": "성인 2인이 차량 1대로 총 4회 이동합니다. 공항↔호텔 편도 약 12~14km, 호텔↔구산 편도 약 9~11km로 잡고 시 교통국 미터 운임과 대기 여유를 반영했습니다. 입국 공항 승강장 할증 50대만달러 포함. 귀국은 03:50 목표로 야간 할증 적용. 실제 배차·정액 요금은 미확인입니다.",
+          "source": "https://www.tbkc.gov.tw/Service/PublicTransport/Taxis?ID=c8f17830-2ef6-411f-9f1d-58639ce807ca"
+        },
+        {
+          "label": "구산·치진 페리 왕복",
+          "low": 120,
+          "high": 120,
+          "currency": "TWD",
+          "note": "성인 보행자 편도 30대만달러 × 2인 × 2회. 운항 당일 현장 요금 기준.",
+          "source": "https://kcs.kcg.gov.tw/Content_List.aspx?n=CEB8223A978AD32D"
+        },
+        {
+          "label": "청칭호·치진 도보 관람",
+          "low": 0,
+          "high": 0,
+          "currency": "TWD",
+          "note": "청칭호 풍경구 도보 입장과 치진 옛거리·해안 산책 기준입니다. 청칭호의 해양 전시관은 별도 유료이며 일정에서 제외했습니다.",
+          "source": "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/466/relfile/78090/486933/28c06e8f-1967-42aa-a087-64b24c1266ae.pdf#page=1"
+        },
+        {
+          "label": "공용 위탁 가방 15kg 1개 왕복 · 무료 허용 시",
+          "low": 0,
+          "high": 0,
+          "currency": "KRW",
+          "note": "기존 선택 화면에 양방향 첫 위탁 가방 무료 표시가 있습니다. 중화항공 아시아 단거리 일반석 공개 규정은 가방당 23kg입니다. 양방향 발권 조건에서 한 사람에게 15kg 이상이 포함되는 경우의 추가금이며, 실제 허용량이나 유료일 때의 추가금은 미확인입니다.",
+          "source": "https://www.china-airlines.com/us/en/prepare-for-the-fly/information/baggage/checked-baggage"
+        }
+      ]
+    },
+    {
+      "dateId": "khh-feb25",
+      "stayId": "central-park",
+      "segments": [
+        {
+          "hotelId": "brio-hotel",
+          "in": "2027-02-25",
+          "out": "2027-02-28",
+          "availability": "2026년 12월 4일 성인 2명, 객실 1실로 Agoda에서 해당 3박을 조회했으나 날짜가 포함된 페이지에 접근할 수 없었습니다. Booking.com의 동일 날짜 조회도 자바스크립트 인증 화면에서 멈췄습니다. 호텔 공식 예약 화면에도 접근이 제한됐습니다. 객실 재고 미확인.",
+          "room": "비교 객실은 공식 Shadow Light Exquisite Queen, 퀸 침대 1개·20.5㎡·성인 2인입니다. 현지식 아침을 예산에 반영했습니다.",
+          "quote": "세금과 조식 조건을 확인할 수 있는 해당 날짜의 Agoda 견적은 미확인입니다. 다른 날짜의 Expedia 표시가와 호텔 정가를 참고하면 단순 3박 환산은 10,665~20,124대만달러입니다.",
+          "cancel": "Agoda 무료 취소 마감과 위약금 미확인. 호텔 직판 공개 규정은 14일 전 취소 시 위약금 없음으로 안내하며, Agoda 상품 조건은 결제 화면에서 확인해야 합니다.",
+          "datedURL": "https://www.agoda.com/brio-hotel/hotel/kaohsiung-tw.html?checkIn=2027-02-25&checkOut=2027-02-28&adults=2&rooms=1&children=0&currencyCode=TWD"
+        }
+      ],
+      "costs": [
+        {
+          "label": "아침 식사",
+          "low": 300,
+          "high": 600,
+          "currency": "TWD",
+          "note": "2인 기준, 아침 3회에 1인당 50~100대만달러. 두유·전병이나 토스트 등 현지식 기준입니다.",
+          "source": "https://www.ubereats.com/tw-en/store/%E5%B9%B8%E7%A6%8F%E6%97%A9%E5%8D%88%E9%A4%90-%E6%96%B0%E8%88%88%E5%BA%97/eRwa6KvcWE69mAky7cpV1A"
+        },
+        {
+          "label": "시내 점심·저녁",
+          "low": 1500,
+          "high": 2500,
+          "currency": "TWD",
+          "note": "2인 기준. 옌청 점심과 귀국 전 점심 2회와 시내 저녁 3회에 1인 150~250대만달러씩 반영했습니다. 치진 점심은 별도입니다. 가오슝 식당 공개 메뉴의 우육면 190대만달러와 곁들임 포함 세트 215대만달러를 참고했습니다.",
+          "source": "https://www.ubereats.com/tw/store/%E7%BE%8E%E5%91%B3%E7%89%9B%E8%82%89%E9%BA%B5/urX29HHbTMyeEnvqS9iJTQ"
+        },
+        {
+          "label": "치진 해산물 점심",
+          "low": 400,
+          "high": 750,
+          "currency": "TWD",
+          "note": "2인 기준. 현지 해산물집 공개 메뉴를 참고해 해산물과 곁들임 2~3가지를 나눠 먹는 비용입니다. 시가 요리는 선택에 따라 추가됩니다.",
+          "source": "https://www.seashore.com.tw/our-menu/%E5%A4%9A%E8%AA%9E%E9%BB%9E%E8%8F%9C%E5%96%AE/"
+        },
+        {
+          "label": "공항·시내 지하철",
+          "low": 240,
+          "high": 240,
+          "currency": "TWD",
+          "note": "성인 2명 단권 기준. 공항↔중앙공원 1인 편도 30대만달러 왕복 2회, 중앙공원↔하마싱 20대만달러 2회, 중앙공원→옌청푸 20대만달러 1회. 보얼 관람 후 숙소까지 도보입니다.",
+          "source": "https://www.krtc.com.tw/eng/Ticket/ticket_more?id=4a269a933f384976bd8bc1125871a20a"
+        },
+        {
+          "label": "구산·치진 페리 왕복",
+          "low": 120,
+          "high": 120,
+          "currency": "TWD",
+          "note": "성인 보행자 편도 30대만달러 × 2인 × 2회. 운항 당일 현장 요금 기준.",
+          "source": "https://kcs.kcg.gov.tw/Content_List.aspx?n=CEB8223A978AD32D"
+        },
+        {
+          "label": "보얼 전시와 항구 산책",
+          "low": 0,
+          "high": 160,
+          "currency": "TWD",
+          "note": "야외 산책과 무료 전시를 이용하면 0대만달러. 보얼 당대관 일반 단일 전시를 선택하면 80대만달러 × 2인입니다. 별도 기획전은 전시별 요금이 적용됩니다.",
+          "source": "https://pier2.org/ticket/"
+        },
+        {
+          "label": "공용 위탁 가방 15kg 1개 왕복 · 무료 허용 시",
+          "low": 0,
+          "high": 0,
+          "currency": "KRW",
+          "note": "기존 항공 자료에 출국편 TW671이 기록돼 있습니다. 티웨이 대만 노선은 스마트 운임 15kg, 일반 운임 20kg, 이벤트 운임 무료 제공 없음으로 안내합니다. 양방향에 15kg 이상 포함되면 추가금 0원이며, 선택 운임의 포함 여부와 유료일 때의 왕복 추가금은 미확인입니다.",
+          "source": "https://www.twayairline.com/app/serviceInfo/contents/1148.html"
+        }
+      ]
+    },
+    {
+      "dateId": "khh-feb25",
+      "stayId": "chengqing-lake",
+      "segments": [
+        {
+          "hotelId": "grand-hotel-kaohsiung",
+          "in": "2027-02-25",
+          "out": "2027-02-28",
+          "availability": "2026년 12월 4일 성인 2명, 객실 1실로 Agoda에서 해당 3박을 조회했으나 날짜가 포함된 페이지에 접근할 수 없었습니다. Booking.com의 동일 날짜 조회도 자바스크립트 인증 화면에서 멈췄습니다. 객실 재고 미확인.",
+          "room": "비교 객실은 공식 숙박권의 시내 전망 2인 객실입니다. 숙박권은 1박당 조식·석식 각 2인분을 포함합니다.",
+          "quote": "해당 날짜 Agoda 총액과 식사·세금 조건은 미확인입니다. 기존 숙박권 3장 14,670대만달러에 2월 27일 토요일이자 평화기념일 연휴 첫날 1박 추가금 1,000대만달러를 더하면 3박 15,670대만달러입니다. 숙박권 확보와 연속 객실 배정이 전제입니다.",
+          "cancel": "Agoda 예약 취소 조건 미확인. 공식 숙박권을 반품할 때는 전권과 원본 영수증·결제 증빙이 필요하고 3% 수수료가 있습니다. 숙박권으로 배정한 객실의 변경·취소 조건은 미확인입니다.",
+          "datedURL": "https://www.agoda.com/the-grand-hotel-kaohsiung/hotel/kaohsiung-tw.html?checkIn=2027-02-25&checkOut=2027-02-28&adults=2&rooms=1&children=0&currencyCode=TWD"
+        }
+      ],
+      "costs": [
+        {
+          "label": "청칭호 주변 점심·간편식",
+          "low": 600,
+          "high": 1300,
+          "currency": "TWD",
+          "note": "숙박권 사용을 전제로 2인 호숫가 점심과 귀국 전 점심 2회 기준입니다. 현지 간단식과 호텔 내 식당 선택에 따른 차이를 반영했습니다. 숙박권의 조식·석식은 별도 합산하지 않습니다.",
+          "source": "https://www.grand-hotel.org/TW/official/news-detail.aspx?gh=kh&id=2727"
+        },
+        {
+          "label": "치진 해산물 점심",
+          "low": 400,
+          "high": 750,
+          "currency": "TWD",
+          "note": "2인 기준. 현지 해산물집 공개 메뉴를 참고해 해산물과 곁들임 2~3가지를 나눠 먹는 비용입니다. 시가 요리는 선택에 따라 추가됩니다.",
+          "source": "https://www.seashore.com.tw/our-menu/%E5%A4%9A%E8%AA%9E%E9%BB%9E%E8%8F%9C%E5%96%AE/"
+        },
+        {
+          "label": "공항 왕복·구산 왕복 택시",
+          "low": 1320,
+          "high": 1690,
+          "currency": "TWD",
+          "note": "성인 2인이 차량 1대로 총 4회 이동합니다. 공항↔호텔 편도 약 12~14km, 호텔↔구산 편도 약 9~11km로 잡고 시 교통국 미터 운임과 대기 여유를 반영했습니다. 입국 공항 승강장 할증 50대만달러 포함. 귀국은 12:45 목표로 주간 운임 적용. 실제 배차·정액 요금은 미확인입니다.",
+          "source": "https://www.tbkc.gov.tw/Service/PublicTransport/Taxis?ID=c8f17830-2ef6-411f-9f1d-58639ce807ca"
+        },
+        {
+          "label": "구산·치진 페리 왕복",
+          "low": 120,
+          "high": 120,
+          "currency": "TWD",
+          "note": "성인 보행자 편도 30대만달러 × 2인 × 2회. 운항 당일 현장 요금 기준.",
+          "source": "https://kcs.kcg.gov.tw/Content_List.aspx?n=CEB8223A978AD32D"
+        },
+        {
+          "label": "청칭호·치진 도보 관람",
+          "low": 0,
+          "high": 0,
+          "currency": "TWD",
+          "note": "청칭호 풍경구 도보 입장과 치진 옛거리·해안 산책 기준입니다. 청칭호의 해양 전시관은 별도 유료이며 일정에서 제외했습니다.",
+          "source": "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/466/relfile/78090/486933/28c06e8f-1967-42aa-a087-64b24c1266ae.pdf#page=1"
+        },
+        {
+          "label": "공용 위탁 가방 15kg 1개 왕복 · 무료 허용 시",
+          "low": 0,
+          "high": 0,
+          "currency": "KRW",
+          "note": "기존 항공 자료에 출국편 TW671이 기록돼 있습니다. 티웨이 대만 노선은 스마트 운임 15kg, 일반 운임 20kg, 이벤트 운임 무료 제공 없음으로 안내합니다. 양방향에 15kg 이상 포함되면 추가금 0원이며, 선택 운임의 포함 여부와 유료일 때의 왕복 추가금은 미확인입니다.",
+          "source": "https://www.twayairline.com/app/serviceInfo/contents/1148.html"
+        }
+      ]
+    }
+  ]
+}
